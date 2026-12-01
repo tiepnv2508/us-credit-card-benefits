@@ -54,6 +54,7 @@
         "category": "groceries",
         "rate": 3,
         "channel": "any",
+        "merchants": "Promo rate, posted through 12/31/2026",
         "endDate": "2026-12-31",
         "note": "3X on purchases posted by 12/31/2026; 2X after (standing row)."
       },
@@ -67,6 +68,7 @@
         "category": "dining",
         "rate": 3,
         "channel": "any",
+        "merchants": "Promo rate, posted through 12/31/2026",
         "endDate": "2026-12-31",
         "note": "Includes takeout and eligible delivery. 3X on purchases posted by 12/31/2026; 2X after (standing row)."
       },

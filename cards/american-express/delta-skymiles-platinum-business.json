@@ -275,6 +275,21 @@
       "matchKeywords": [],
       "matchVerified": false,
       "notes": "Non-Medallion Basic Card Members join the Complimentary Upgrade list after Medallion Members and Reserve Card Members."
+    },
+    {
+      "id": "hertz-status",
+      "name": "Hertz Five Star",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": true,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Complimentary Hertz Five Star status; link a U.S. Hertz Gold+ account to your SkyMiles profile and enroll."
     }
   ]
 }
