@@ -15,12 +15,12 @@
     "amount": 250,
     "spend": 3000,
     "days": 180,
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "b628058009b9f1a24093028750e18112"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://us.etrade.com/l/morgan-stanley-blue-cash-preferred",
     "https://www.forbes.com/advisor/credit-cards/reviews/morgan-stanley-blue-cash-preferred-american-express-credit-card/",
@@ -30,7 +30,7 @@
   "earn": {
     "unit": "cashback_percent",
     "baseRate": 1,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "groceries",
@@ -41,7 +41,7 @@
           "period": "year"
         },
         "merchants": "U.S. supermarkets",
-        "note": "Then 1%."
+        "note": "Per calendar year, then 1%."
       },
       {
         "category": "streaming",
@@ -59,7 +59,7 @@
         "category": "transit",
         "rate": 3,
         "channel": "any",
-        "note": "Includes taxis/rideshare, parking, tolls, trains, buses and more."
+        "note": "Trains, taxis, rideshare, ferries, tolls, parking, buses and subways; airfare, car rental and cruises excluded."
       },
       {
         "category": "rideshare",
@@ -105,7 +105,7 @@
         "stanley"
       ],
       "matchVerified": false,
-      "notes": "$100 statement credit after $15,000 of eligible purchases in a calendar year. Descriptor not verified."
+      "notes": "$100 statement credit after $15,000 of eligible purchases in a calendar year (Jan 1-Dec 31, so the first year may be shorter). Descriptor not verified."
     }
   ]
 }

@@ -11,7 +11,7 @@
   "discontinued": false,
   "url": "https://www.citi.com/credit-cards/wayfair-credit-cards",
   "imageUrl": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/wayfair-credit-cards/wayfair-credit-cards1_306x192.png",
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://www.citi.com/credit-cards/wayfair-credit-cards",
     "https://www.citi.com/credit-cards/view-all-credit-cards"
@@ -28,8 +28,24 @@
         "note": "5%, not 7%, on purchases using promotional financing."
       }
     ],
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "notes": "Store card. Paid as Wayfair Rewards."
   },
-  "benefits": []
+  "benefits": [
+    {
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "type": "perk",
+      "id": "wayfair-rewards-membership",
+      "name": "Wayfair Rewards membership",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "shopping",
+      "notes": "Automatic enrollment in the Wayfair Rewards program; membership fees due while the card account is open are waived."
+    }
+  ]
 }

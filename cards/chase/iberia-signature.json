@@ -15,20 +15,21 @@
     "amount": 75000,
     "spend": 5000,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "60c2e7b4bc2e526bf38dac5be5f4433c"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://creditcards.chase.com/travel-credit-cards/avios/iberia",
-    "https://www.instacart.com/p/chase-cobrands"
+    "https://www.instacart.com/p/chase-cobrands",
+    "https://creditcards.chase.com/avios/iberia"
   ],
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "brand",
@@ -62,7 +63,7 @@
       },
       "matchKeywords": [],
       "matchVerified": false,
-      "notes": "$1,000 discount voucher (two tickets on the same Iberia flight) after $30,000 in purchases in a calendar year."
+      "notes": "$1,000 discount voucher (two tickets on the same Iberia flight) after $30,000 in purchases in a calendar year. Shown on the Chase cardmember page (creditcards.chase.com/avios/iberia); no longer listed on the application page as of 2026-12-01."
     },
     {
       "id": "anniversary-avios",
@@ -78,6 +79,21 @@
       "matchKeywords": [],
       "matchVerified": false,
       "notes": "2,500 Avios each cardmember anniversary."
+    },
+    {
+      "id": "flight-discount",
+      "name": "10% off Iberia flights",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "10% off the fare (not taxes/fees) on round-trip Iberia-operated flights booked at iberia.com/Chase10 with the card; up to 9 passengers on the same booking. Cardmember must travel."
     },
     {
       "id": "instacart-credit",

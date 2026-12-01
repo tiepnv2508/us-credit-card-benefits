@@ -41,12 +41,27 @@ export async function fetchHtml(url, ms = 30000) {
       signal: ctrl.signal,
     });
     const body = await res.text();
-    return res.ok ? { html: body } : { why: `HTTP ${res.status}` };
+    if (res.ok) return { html: body };
+    // Some sites (alaskaair.com) answer Node's fetch with 403/406 but serve
+    // curl the same page with the same user agent; try curl once.
+    const viaCurl = await curlHtml(url, ms);
+    return viaCurl ?? { why: `HTTP ${res.status}` };
   } catch (e) {
     return { why: e.name === 'AbortError' ? 'timeout' : `error: ${e.message}` };
   } finally {
     clearTimeout(t);
   }
+}
+
+function curlHtml(url, ms) {
+  return new Promise((resolve) => {
+    execFile(
+      'curl',
+      ['-sL', '--fail', '--compressed', '-m', String(Math.ceil(ms / 1000)), '-A', UA, '-H', 'Accept-Language: en-US', url],
+      { maxBuffer: 64 * 1024 * 1024 },
+      (err, stdout) => resolve(!err && stdout && stdout.length > 2000 ? { html: stdout } : null),
+    );
+  });
 }
 
 export function findChrome() {
@@ -74,7 +89,7 @@ function dump(chrome, url, clock, ms) {
       ['--headless=new', '--disable-gpu', '--no-sandbox', `--user-data-dir=${profile}`, `--user-agent=${UA}`, clock, '--dump-dom', url],
       { timeout: ms, maxBuffer: 64 * 1024 * 1024 },
       (err, stdout) => {
-        rmSync(profile, { recursive: true, force: true });
+        try { rmSync(profile, { recursive: true, force: true, maxRetries: 5, retryDelay: 300 }); } catch {} // Chrome may still be writing after a timeout kill
         if (stdout && stdout.length > 20000) resolve({ html: stdout });
         else resolve({ why: err ? `render failed: ${err.killed ? 'timeout' : err.code ?? err.message}` : 'render returned an empty page' });
       },
@@ -175,7 +190,7 @@ export function liveHtml(url, { seconds = 45, ready = () => false, click = null 
       } catch {}
       proc.kill();
       await sleep(400);
-      rmSync(profile, { recursive: true, force: true });
+      try { rmSync(profile, { recursive: true, force: true, maxRetries: 5, retryDelay: 300 }); } catch {} // Chrome may still be writing after a timeout kill
     }
   };
   const next = chain.then(run, run);

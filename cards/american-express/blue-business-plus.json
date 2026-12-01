@@ -16,12 +16,12 @@
     "spend": 5000,
     "days": 90,
     "details": "As high as 50,000; your offer may be lower.",
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "a851f08b98f839a01a7e8fa367d8b8be"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-blue-business-plus-credit-card-amex/",
     "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/bluebusinessplus-credit-card/42732-9-0",
@@ -30,7 +30,7 @@
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "other",
@@ -46,7 +46,7 @@
         "category": "travel",
         "rate": 2,
         "channel": "issuer_portal",
-        "merchants": "AmexTravel.com",
+        "merchants": "Flights, prepaid hotels/car rentals, cruises and Airbnb on AmexTravel.com or Amex Travel App",
         "note": "Stays 2X and does not count toward the $50,000."
       }
     ]

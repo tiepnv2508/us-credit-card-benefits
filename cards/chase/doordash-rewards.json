@@ -11,14 +11,14 @@
   "discontinued": false,
   "url": "https://creditcards.chase.com/cash-back-credit-cards/doordash",
   "imageUrl": "https://creditcards.chase.com/bcs/api/images/file/public-card-marketplace/card-art/doordash.png",
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://creditcards.chase.com/cash-back-credit-cards/doordash"
   ],
   "earn": {
     "unit": "cashback_percent",
     "baseRate": 1,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "brand",

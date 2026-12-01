@@ -15,22 +15,22 @@
     "amount": 200000,
     "spend": 30000,
     "days": 180,
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "5d8c589d1e7c1294d04fa6e4a2685624"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://creditcards.chase.com/business-credit-cards/sapphire/reserve",
-    "https://www.doctorofcredit.com/chase-sapphire-reserve-for-business-increases-the-edit-credit-to-1000-per-year-4-x-250/",
+    "https://www.chase.com/sapphire-cards/business/reserve",
     "https://thepointsguy.com/news/new-and-enhanced-hotel-credits-for-sapphire-reserve-cards/",
     "https://help.doordash.com/consumers/s/article/Chase-Partnership?language=en_US"
   ],
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "notes": "Purchases covered by the $300 travel credit or The Edit credit earn no points.",
     "rates": [
       {
@@ -134,8 +134,8 @@
         "workspace"
       ],
       "matchVerified": false,
-      "notes": "Purchases made directly with Google Workspace.",
-      "endDate": "2027-12-31"
+      "notes": "Up to $200 per calendar year on purchases made directly with Google Workspace, through 12/31/2029.",
+      "endDate": "2029-12-31"
     },
     {
       "id": "ziprecruiter-credit",

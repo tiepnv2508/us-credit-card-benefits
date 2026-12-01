@@ -15,20 +15,21 @@
     "amount": 75000,
     "spend": 5000,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "7b06f0b6a307509b71862ffa5933ef0b"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://creditcards.chase.com/travel-credit-cards/avios/british-airways",
-    "https://www.instacart.com/p/chase-cobrands"
+    "https://www.instacart.com/p/chase-cobrands",
+    "https://creditcards.chase.com/avios/britishairways"
   ],
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "brand",
@@ -95,6 +96,21 @@
       "matchKeywords": [],
       "matchVerified": false,
       "notes": "2,500 Avios each cardmember anniversary."
+    },
+    {
+      "id": "flight-discount",
+      "name": "10% off British Airways flights",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "10% off new bookings on BA-operated flights from the US to London and beyond, booked at ba.com/Chase10 with code BACHASE10 and paid with the card in USD. Cardmember must travel."
     },
     {
       "id": "instacart-credit",

@@ -15,21 +15,20 @@
     "amount": 100000,
     "spend": 6000,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "77e3ef2fc9c35498ba1a3f46a63235cb"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
-    "https://thepointsguy.com/news/new-and-enhanced-hotel-credits-for-sapphire-reserve-cards/",
-    "https://frequentmiler.com/new-sapphire-reserve-benefit-for-2026-a-250-credit-for-select-chase-travel%E2%84%A0-hotels/"
+    "https://www.chase.com/sapphire-cards/personal/reserve"
   ],
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "notes": "Purchases covered by the $300 travel credit or The Edit credit earn no points.",
     "rates": [
       {
@@ -127,7 +126,7 @@
       "descriptorExamples": [
         "HOTEL CREDIT $250/YEAR"
       ],
-      "notes": "2026 only: prepaid 2+ night stays booked through Chase Travel at IHG, Montage, Pendry, Omni, Virgin, Minor or Pan Pacific hotels. Stackable with The Edit credit. Not shown on the current Chase page (2026-11-01 check); kept because it ran through 12/31/2026.",
+      "notes": "Through 12/31/2026: up to $250 on prepaid 2+ night stays booked through Chase Travel at IHG, Montage, Pendry, Omni, Virgin, Minor or Pan Pacific hotels (Chase Sapphire Reserve benefits page). Stackable with The Edit credit; qualifying purchases earn no points.",
       "endDate": "2026-12-31"
     },
     {
@@ -417,7 +416,7 @@
       },
       "matchKeywords": [],
       "matchVerified": false,
-      "notes": "Southwest Rapid Rewards A-List status after $75,000 in purchases in a calendar year; link your Rapid Rewards account."
+      "notes": "Southwest Rapid Rewards A-List status after $75,000 in purchases in a calendar year, for the rest of that year and through the following calendar year; link your Rapid Rewards account."
     }
   ]
 }

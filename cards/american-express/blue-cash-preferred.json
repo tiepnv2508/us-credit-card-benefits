@@ -16,22 +16,23 @@
     "spend": 3000,
     "days": 180,
     "details": "Statement credit.",
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "04abf9273e03fbe626fe80a9ffd53523"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://upgradedpoints.com/news/amex-blue-cash-cards-disney-streaming-credit/",
     "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/",
     "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/blue-cash-preferred-credit-card/28810-10-0",
-    "https://www.americanexpress.com/us/credit-cards/card-application/apply/rsvp/terms/blue-cash-preferred-credit-card?showBenefitTerms=true"
+    "https://www.americanexpress.com/us/credit-cards/card-application/apply/rsvp/terms/blue-cash-preferred-credit-card?showBenefitTerms=true",
+    "https://www.americanexpress.com/en-us/credit-cards/apply/terms/personal/blue-cash-preferred-credit-card/25200-10-0"
   ],
   "earn": {
     "unit": "cashback_percent",
     "baseRate": 1,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "groceries",
@@ -42,7 +43,7 @@
           "period": "year"
         },
         "merchants": "U.S. supermarkets",
-        "note": "Then 1%."
+        "note": "Per calendar year, then 1%."
       },
       {
         "category": "streaming",
@@ -60,7 +61,7 @@
         "category": "transit",
         "rate": 3,
         "channel": "any",
-        "note": "Includes taxis/rideshare, parking, tolls, trains, buses and more."
+        "note": "Trains, taxis, rideshare, ferries, tolls, parking, buses and subways; airfare, car rental and cruises excluded."
       },
       {
         "category": "rideshare",

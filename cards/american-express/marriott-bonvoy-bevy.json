@@ -15,12 +15,12 @@
     "amount": 85000,
     "spend": 5000,
     "days": 180,
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "653b14a655f4edc9bfc0332e9370e139"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-bevy/",
     "https://upgradedpoints.com/credit-cards/reviews/marriott-bonvoy-bevy-card/",
@@ -29,13 +29,13 @@
   "earn": {
     "unit": "points",
     "baseRate": 2,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "brand",
         "rate": 6,
-        "channel": "any",
-        "merchants": "Hotels participating in Marriott Bonvoy"
+        "channel": "direct",
+        "merchants": "Charged directly with Marriott Bonvoy hotels and Marriott-branded stores"
       },
       {
         "category": "dining",
@@ -56,7 +56,7 @@
           "amount": 15000,
           "period": "year"
         },
-        "merchants": "U.S. supermarkets",
+        "merchants": "U.S. supermarkets (not superstores, warehouse clubs or meal kits)",
         "note": "$15,000 cap is combined across restaurants and U.S. supermarkets per calendar year, then 2X."
       }
     ]
@@ -108,6 +108,21 @@
       "matchKeywords": [],
       "matchVerified": false,
       "notes": "15 Elite Night Credits each calendar year."
+    },
+    {
+      "id": "bonus-points-per-stay",
+      "name": "1,000 bonus points per stay",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "hotel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Up to 1,000 Marriott Bonvoy bonus points per eligible paid stay booked directly with Marriott (Basic Card Member)."
     }
   ]
 }

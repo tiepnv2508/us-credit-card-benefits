@@ -15,12 +15,12 @@
     "amount": 200,
     "spend": 1500,
     "days": 180,
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "06b9a384d710e73db7f0ded7613c9c4b"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://www.citi.com/credit-cards/citi-double-cash-credit-card"
   ],
@@ -47,7 +47,7 @@
         "merchants": "Attractions booked through Citi Travel"
       }
     ],
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "notes": "1% when you buy + 1% as you pay for those purchases, paid as ThankYou Points. Citi Travel bookings earn 3% more, 5% in total. No caps or categories to enroll in."
   },
   "benefits": []

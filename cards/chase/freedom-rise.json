@@ -11,14 +11,14 @@
   "discontinued": false,
   "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/rise",
   "imageUrl": "https://www.chase.com/content/dam/unified-assets/card-art/chase-freedom/freedom-rise/card_freedomRise_V.png",
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://creditcards.chase.com/cash-back-credit-cards/freedom/rise"
   ],
   "earn": {
     "unit": "cashback_percent",
     "baseRate": 1.5,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "rideshare",

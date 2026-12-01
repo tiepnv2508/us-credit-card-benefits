@@ -16,12 +16,12 @@
     "spend": 8000,
     "days": 180,
     "details": "As high as 100,000; your offer may be lower.",
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "cafe43d37256bec116dff4be6cced2cf"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
     "https://upgradedpoints.com/news/amex-gold-easier-to-use-benefits-refresh/",
@@ -30,7 +30,7 @@
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "dining",
@@ -41,7 +41,7 @@
           "period": "year"
         },
         "merchants": "Restaurants worldwide",
-        "note": "Per calendar year, then 1X."
+        "note": "Per calendar year, then 1X. Excludes restaurants inside hotels/venues, bars, nightclubs, bakeries, caterers."
       },
       {
         "category": "groceries",
@@ -52,7 +52,7 @@
           "period": "year"
         },
         "merchants": "U.S. supermarkets",
-        "note": "Per calendar year, then 1X."
+        "note": "Per calendar year, then 1X. Superstores, warehouse clubs, convenience stores and meal-kit delivery are not supermarkets."
       },
       {
         "category": "hotels",
@@ -77,6 +77,13 @@
         "rate": 2,
         "channel": "issuer_portal",
         "merchants": "Prepaid car rentals on AmexTravel.com or Amex Travel App"
+      },
+      {
+        "category": "hotels",
+        "rate": 2,
+        "channel": "issuer_portal",
+        "merchants": "Prepaid short-term rentals with Airbnb via AmexTravel.com or Amex Travel App",
+        "note": "Airbnb account must be linked to the Amex online account."
       },
       {
         "category": "travel",
@@ -137,7 +144,7 @@
       "descriptorExamples": [
         "AMEX RESY CREDIT"
       ],
-      "notes": "Up to $50 Jan-Jun and $50 Jul-Dec at U.S. Resy restaurants."
+      "notes": "Up to $50 Jan-Jun and $50 Jul-Dec at U.S. Resy restaurants; since Sep 15, 2026 also purchases made directly on exploretock.com / the Tock app for U.S. establishments."
     },
     {
       "id": "dunkin-credit",

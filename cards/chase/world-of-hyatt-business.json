@@ -15,12 +15,12 @@
     "amount": 70000,
     "spend": 7000,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "0d9d833e7298ab0f1892a4035686fa06"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://creditcards.chase.com/business-credit-cards/world-of-hyatt/hyatt-business-card",
     "https://www.instacart.com/p/chase-cobrands",
@@ -29,7 +29,7 @@
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "notes": "2X applies automatically to the 3 listed categories with the most spend each calendar quarter, so no single category is guaranteed; others stay at 1X.",
     "rates": [
       {
@@ -98,7 +98,7 @@
       "enrollmentRequired": true,
       "matchKeywords": [],
       "matchVerified": false,
-      "notes": "$10 off one non-restaurant DoorDash order each calendar quarter while enrolled in DashPass via the card (12 months complimentary, then paid). Offer runs through 12/31/2027 (activate DashPass by then).",
+      "notes": "$10 off one non-restaurant DoorDash order each calendar quarter if DashPass was first activated with the card 2/1/2025-8/31/2026; activations 9/1/2026-12/31/2027 get it each calendar month instead. Runs through 12/31/2027.",
       "endDate": "2027-12-31"
     },
     {
@@ -114,7 +114,25 @@
       "autoApplied": true,
       "matchKeywords": [],
       "matchVerified": false,
-      "notes": "World of Hyatt Discoverist status for the authorizing officer while the account is open, plus 5 Discoverist Upgrade Awards to gift status to 5 employees. Also 5 tier-qualifying night credits for every $10,000 in purchases each calendar year."
+      "notes": "World of Hyatt Discoverist status for the authorizing officer while the account is open, plus 5 Discoverist Upgrade Awards to gift status to 5 employees."
+    },
+    {
+      "id": "tier-qualifying-nights-spend",
+      "name": "Tier-qualifying night credits (spend)",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "hotel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "unlockSpend": {
+        "amount": 10000,
+        "window": "calendar"
+      },
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "5 World of Hyatt Tier-Qualifying Night credits for the authorizing officer for every $10,000 in purchases (you and employees) each calendar year."
     },
     {
       "id": "redemption-bonus",

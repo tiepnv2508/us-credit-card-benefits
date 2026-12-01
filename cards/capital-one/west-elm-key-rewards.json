@@ -1,0 +1,77 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "capitalone-west-elm-key-rewards",
+  "name": "West Elm Key Rewards Visa",
+  "issuer": "CAPITAL_ONE",
+  "network": "visa",
+  "isBusiness": false,
+  "currency": "USD",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.capitalone.com/credit-cards/westelm/",
+  "imageUrl": "https://ecm.capitalone.com/WCM/card/products/we_ca_cb_rgb.png",
+  "lastVerified": "2026-12-01",
+  "sources": [
+    "https://www.capitalone.com/credit-cards/westelm/",
+    "https://www.capitalone.com/credit-cards/"
+  ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 1,
+    "lastVerified": "2026-12-01",
+    "notes": "Earns Key Rewards, redeemable at Williams-Sonoma, Inc. brands. New card members earn 10% at the brands for the first 30 days.",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 5,
+        "channel": "any",
+        "merchants": "Williams Sonoma, Pottery Barn (incl. Kids, Teen), West Elm, Rejuvenation, Mark & Graham",
+        "note": "Excludes GreenRow and Dormify. No rewards on 12-month promotional financing purchases."
+      },
+      {
+        "category": "groceries",
+        "rate": 4,
+        "channel": "any",
+        "note": "Gas stations, convenience stores, warehouse clubs, discount and super stores earn 1%."
+      },
+      {
+        "category": "dining",
+        "rate": 4,
+        "channel": "any",
+        "note": "Restaurants and food delivery services."
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "inApp": false,
+      "enrollmentRequired": false,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "type": "perk",
+      "id": "birthday-reward",
+      "name": "$25 birthday reward",
+      "value": 25,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "shopping",
+      "notes": "$25 Key Rewards certificate in your birthday month, if you made a purchase in the prior 12 months; redeem within 30 days."
+    },
+    {
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "type": "perk",
+      "id": "ws-free-shipping",
+      "name": "Free shipping at Williams Sonoma",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "shopping",
+      "notes": "Contiguous 48 states, eligible items, when paying with the card directly (not digital wallets or PayPal)."
+    }
+  ]
+}

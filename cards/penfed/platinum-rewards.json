@@ -10,6 +10,12 @@
   "afWaivedFirstYear": false,
   "discontinued": false,
   "url": "https://www.penfed.org/credit-cards/platinum-rewards-visa",
+  "signupBonus": {
+    "amount": 15000,
+    "spend": 1500,
+    "days": 90,
+    "asOf": "2026-12-01"
+  },
   "legacyIds": [
     "2743ba5aabdadc15aa6bd046f1b71a5c"
   ],

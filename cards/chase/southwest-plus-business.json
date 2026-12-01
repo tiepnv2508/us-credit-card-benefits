@@ -11,7 +11,7 @@
   "discontinued": true,
   "url": "https://creditcards.chase.com/southwest/plus-business-credit-card",
   "imageUrl": "https://creditcards.chase.com/content/dam/jpmc-ecm/cccswa/2026/a600-0059/cards/plus_biz_reflect.png",
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://creditcards.chase.com/southwest/plus-business-credit-card",
     "https://media.chase.com/news/chase-southwest-introduce-new-card-benefits",
@@ -48,7 +48,8 @@
       "autoApplied": true,
       "matchKeywords": [],
       "matchVerified": false,
-      "notes": "10,000 Companion Pass qualifying points each calendar year."
+      "notes": "10,000 Companion Pass qualifying points each calendar year. Ends 12/31/2026: Chase's card terms (read 2026-12-01) say only points posted to your Rapid Rewards account by 12/31/2026 count toward Companion Pass (for the rest of 2026 and through 2027).",
+      "endDate": "2026-12-31"
     },
     {
       "id": "flight-discount",
@@ -92,7 +93,7 @@
       "enrollmentRequired": true,
       "matchKeywords": [],
       "matchVerified": false,
-      "notes": "$10 off one non-restaurant DoorDash order each calendar quarter while enrolled in DashPass via the card (12 months complimentary, then paid). Offer runs through 12/31/2027 (activate DashPass by then).",
+      "notes": "$10 off one non-restaurant DoorDash order each calendar quarter if DashPass was first activated with the card 2/1/2025-8/31/2026; activations 9/1/2026-12/31/2027 get it each calendar month instead. Runs through 12/31/2027.",
       "endDate": "2027-12-31"
     },
     {
@@ -155,12 +156,27 @@
       "matchVerified": false,
       "notes": "12 months of complimentary DashPass when first activated with the card by 12/31/2027, then auto-renews at the paid rate until cancelled. Activation window 2/1/2025-12/31/2027.",
       "endDate": "2027-12-31"
+    },
+    {
+      "id": "group-5-boarding",
+      "name": "Group 5 boarding",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Primary cardmember and up to 8 passengers on the same reservation board no later than Group 5 on Southwest-operated flights (earlier if tier status, fare or seat qualifies). Allow up to 14 days after approval."
     }
   ],
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "brand",

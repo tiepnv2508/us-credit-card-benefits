@@ -9,15 +9,61 @@
   "annualFee": 0,
   "afWaivedFirstYear": false,
   "discontinued": false,
-  "url": "https://www.rakuten.com/american-express-card/",
+  "url": "https://rakuten.imprint.co/",
   "notes": "Issued by First Electronic Bank under license from American Express (not by Amex itself).",
+  "signupBonus": {
+    "amount": 100,
+    "spend": 1000,
+    "days": 90,
+    "details": "Cash back bonus, posted to your Rakuten account after the 90-day period.",
+    "asOf": "2026-12-01"
+  },
   "legacyIds": [
     "6ca9fd6caab5364f72928dd5ba04bb58"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://www.rakuten.com/american-express-card/",
-    "https://www.rakuten.com/blog/rakuten-american-express-credit-card/"
+    "https://www.rakuten.com/blog/rakuten-american-express-credit-card/",
+    "https://rakuten.imprint.co/",
+    "https://media-assets.imprint.co/partners/rak/legal/rewards-terms-en"
   ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 1,
+    "lastVerified": "2026-12-01",
+    "notes": "Card must be linked to an active Rakuten account (and added to the Rakuten wallet for dining/in-store offers).",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 4,
+        "channel": "any",
+        "merchants": "Eligible Rakuten purchases (online and in-store) through your linked Rakuten account",
+        "cap": {
+          "amount": 10000,
+          "period": "year"
+        },
+        "note": "Extra 4% on top of Rakuten Cash Back; then 1%. BNPL, most travel and coupon-only merchants earn 1%."
+      },
+      {
+        "category": "dining",
+        "rate": 10,
+        "channel": "any",
+        "merchants": "Rakuten Dining Program restaurants",
+        "note": "Total of 10%: extra 5% from the card plus the 5% Rakuten Dining Cash Back. Not counted toward the $10,000 cap."
+      },
+      {
+        "category": "groceries",
+        "rate": 2,
+        "channel": "any"
+      },
+      {
+        "category": "dining",
+        "rate": 2,
+        "channel": "any",
+        "merchants": "Restaurants"
+      }
+    ]
+  },
   "benefits": []
 }
