@@ -74,7 +74,7 @@ function dump(chrome, url, clock, ms) {
       ['--headless=new', '--disable-gpu', '--no-sandbox', `--user-data-dir=${profile}`, `--user-agent=${UA}`, clock, '--dump-dom', url],
       { timeout: ms, maxBuffer: 64 * 1024 * 1024 },
       (err, stdout) => {
-        rmSync(profile, { recursive: true, force: true });
+        try { rmSync(profile, { recursive: true, force: true, maxRetries: 5, retryDelay: 300 }); } catch {} // Chrome may still be writing after a timeout kill
         if (stdout && stdout.length > 20000) resolve({ html: stdout });
         else resolve({ why: err ? `render failed: ${err.killed ? 'timeout' : err.code ?? err.message}` : 'render returned an empty page' });
       },
@@ -175,7 +175,7 @@ export function liveHtml(url, { seconds = 45, ready = () => false, click = null 
       } catch {}
       proc.kill();
       await sleep(400);
-      rmSync(profile, { recursive: true, force: true });
+      try { rmSync(profile, { recursive: true, force: true, maxRetries: 5, retryDelay: 300 }); } catch {} // Chrome may still be writing after a timeout kill
     }
   };
   const next = chain.then(run, run);

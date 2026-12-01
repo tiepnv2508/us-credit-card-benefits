@@ -15,20 +15,20 @@
     "amount": 75000,
     "spend": 5000,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "57f8a819c3bb4c6aa494016703281f35"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
-    "https://www.doctorofcredit.com/chase-sapphire-preferred-adds-100-hotel-credit-3x-gas-tsa-ge-benefit-appletv-more-same-95-fee/"
+    "https://www.chase.com/sapphire-cards/personal/preferred"
   ],
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "notes": "Purchases covered by the $100 Chase Travel hotel credit earn no points.",
     "rates": [
       {

@@ -16,19 +16,19 @@
     "spend": 500,
     "days": 90,
     "details": "$200 bonus, tracked as 20,000 points.",
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "6ba7f561f6a4f7f2934bec25bd9a3130"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex"
   ],
   "earn": {
     "unit": "cashback_percent",
     "baseRate": 1,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "rotating",

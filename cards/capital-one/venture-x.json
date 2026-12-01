@@ -15,12 +15,12 @@
     "amount": 75000,
     "spend": 4000,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "9aa036266b8cc7e7512a630efdecae0b"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://www.capitalone.com/credit-cards/venture-x/",
     "https://www.capitalone.com/learn-grow/more-than-money/all-about-venture-x/",
@@ -29,7 +29,7 @@
   "earn": {
     "unit": "miles",
     "baseRate": 2,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "notes": "Vacation rentals booked through Capital One Travel earn 5X.",
     "rates": [
       {
@@ -54,7 +54,8 @@
         "category": "entertainment",
         "rate": 5,
         "channel": "issuer_portal",
-        "merchants": "Capital One Entertainment purchases only"
+        "merchants": "Capital One Entertainment purchases only",
+        "note": "Tickets bought on the Capital One Entertainment platform only; cardholder-exclusive pre-sale tickets and Capital One Hall/Arena ticketing excluded."
       }
     ]
   },
@@ -71,7 +72,7 @@
       "frequency": "annual",
       "alignment": "anniversary",
       "category": "travel",
-      "notes": "Bookings through Capital One Travel; applied at portal checkout."
+      "notes": "Bookings through Capital One Travel; applied at portal checkout. Each credit expires on the next account anniversary."
     },
     {
       "inApp": false,
@@ -100,7 +101,8 @@
       "value": null,
       "frequency": "annual",
       "alignment": "anniversary",
-      "category": "lounge"
+      "category": "lounge",
+      "notes": "Primary cardholder only."
     },
     {
       "inApp": false,
@@ -114,7 +116,8 @@
       "value": null,
       "frequency": "annual",
       "alignment": "anniversary",
-      "category": "lounge"
+      "category": "lounge",
+      "notes": "Primary cardholder only."
     },
     {
       "inApp": false,

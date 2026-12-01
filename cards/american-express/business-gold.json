@@ -16,12 +16,12 @@
     "spend": 15000,
     "days": 90,
     "details": "As high as 200,000; your offer may be lower.",
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "191f603ca5af9306d5db0fb208e9a646"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
     "https://www.uscreditcardguide.com/amex-business-gold-rewards-card/",
@@ -32,7 +32,7 @@
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "notes": "4X applies automatically to the top 2 of 6 eligible categories each billing cycle, not to all six.",
     "rates": [
       {
@@ -44,7 +44,7 @@
           "period": "year"
         },
         "merchants": "U.S. media providers, select media (online, TV, radio)",
-        "note": "Only if among your top 2 of 6 categories that billing cycle. $150,000 cap is combined per calendar year, then 1X. Select merchants only from 2027-02-17."
+        "note": "Only if among your top 2 of 6 categories that billing cycle. $150,000 combined cap per calendar year, then 1X. From 2027-02-17 only Meta, Google, Amazon, Microsoft, GoDaddy, Yelp."
       },
       {
         "category": "other",
@@ -108,19 +108,33 @@
           "period": "year"
         },
         "merchants": "Monthly wireless service bought directly from a U.S. provider",
-        "note": "Only if among your top 2 of 6 categories that billing cycle. $150,000 cap is combined per calendar year, then 1X. Select merchants only from 2027-02-17."
+        "note": "Only if among your top 2 of 6 categories that billing cycle. $150,000 combined cap per calendar year, then 1X. From 2027-02-17 only Verizon, AT&T, T-Mobile and other listed carriers."
       },
       {
         "category": "flights",
         "rate": 3,
         "channel": "issuer_portal",
-        "merchants": "AmexTravel.com"
+        "merchants": "AmexTravel.com or Amex Travel App"
       },
       {
         "category": "hotels",
         "rate": 3,
         "channel": "issuer_portal",
-        "merchants": "Prepaid hotels on AmexTravel.com"
+        "merchants": "Prepaid hotels on AmexTravel.com, Amex Travel App or by phone with Amex Travel"
+      },
+      {
+        "category": "car_rental",
+        "rate": 2,
+        "channel": "issuer_portal",
+        "merchants": "Prepaid car rentals on AmexTravel.com or Amex Travel App",
+        "note": "From the Membership Rewards 2X American Express Travel terms."
+      },
+      {
+        "category": "travel",
+        "rate": 2,
+        "channel": "issuer_portal",
+        "merchants": "Cruises (AmexTravel.com) and prepaid Airbnb stays on AmexTravel.com or Amex Travel App",
+        "note": "From the Membership Rewards 2X American Express Travel terms."
       }
     ]
   },

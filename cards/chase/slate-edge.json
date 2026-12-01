@@ -8,12 +8,13 @@
   "currency": "USD",
   "annualFee": 0,
   "afWaivedFirstYear": false,
-  "discontinued": false,
+  "discontinued": true,
   "url": "https://creditcards.chase.com/credit-building-credit-cards/slate/edge",
   "lastVerified": "2026-11-01",
   "sources": [
     "https://creditcards.chase.com/credit-building-credit-cards/slate/edge",
-    "https://help.doordash.com/consumers/s/article/Chase-Partnership?language=en_US"
+    "https://help.doordash.com/consumers/s/article/Chase-Partnership?language=en_US",
+    "https://creditcards.chase.com/all-credit-cards"
   ],
   "benefits": [
     {
@@ -47,5 +48,6 @@
       "notes": "6 months of complimentary DashPass when first activated with the card by 12/31/2027, then auto-renews at the paid rate until cancelled. Activation window 2/1/2025-12/31/2027.",
       "endDate": "2027-12-31"
     }
-  ]
+  ],
+  "notes": "No longer offered: missing from Chase's all-cards listing (42 cards) and its product page redirects to the Chase credit cards homepage (checked 2026-12-01)."
 }

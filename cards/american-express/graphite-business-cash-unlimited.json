@@ -10,16 +10,18 @@
   "afWaivedFirstYear": false,
   "discontinued": false,
   "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/graphite-business-cash-unlimited-card/",
-  "lastVerified": "2026-11-01",
+  "imageUrl": "https://icm.aexp-static.com/Internet/Acquisition/US_en/AppContent/OneSite/open/category/cardarts/graphite.png",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/graphite-business-cash-unlimited-card/",
     "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/graphite-business-card/73055-9-0",
-    "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/"
+    "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/",
+    "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/graphite-business-card/45094-9-0"
   ],
   "earn": {
     "unit": "cashback_percent",
     "baseRate": 2,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "notes": "Cash back is received as Reward Dollars. Purchases eligible for more than one rate earn only the highest rate.",
     "rates": [
       {
@@ -32,7 +34,7 @@
         "category": "hotels",
         "rate": 5,
         "channel": "issuer_portal",
-        "merchants": "Prepaid hotels booked through American Express Travel"
+        "merchants": "Prepaid hotels via American Express Travel (online, app or by phone)"
       }
     ]
   },
@@ -57,9 +59,10 @@
     }
   ],
   "signupBonus": {
-    "amount": 1500,
+    "amount": 2000,
     "spend": 50000,
     "days": 180,
-    "asOf": "2026-11-14"
+    "details": "As high as $2,000; your offer may be lower. Cash back as Reward Dollars.",
+    "asOf": "2026-12-01"
   }
 }

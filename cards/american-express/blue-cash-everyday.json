@@ -16,22 +16,24 @@
     "spend": 2000,
     "days": 180,
     "details": "Statement credit.",
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "6980c320c341292b63273e4362601aa8"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://upgradedpoints.com/credit-cards/reviews/blue-cash-everyday-card-american-express/benefits/",
     "https://upgradedpoints.com/news/amex-blue-cash-cards-disney-streaming-credit/",
     "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/blue-cash-everyday-credit-card/25330-10-0",
-    "https://www.americanexpress.com/us/credit-cards/card-application/apply/rsvp/terms/blue-cash-everyday-credit-card?showBenefitTerms=true"
+    "https://www.americanexpress.com/us/credit-cards/card-application/apply/rsvp/terms/blue-cash-everyday-credit-card?showBenefitTerms=true",
+    "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/",
+    "https://www.americanexpress.com/en-us/credit-cards/apply/terms/personal/blue-cash-everyday-credit-card/25200-10-0"
   ],
   "earn": {
     "unit": "cashback_percent",
     "baseRate": 1,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "groceries",
@@ -42,7 +44,7 @@
           "period": "year"
         },
         "merchants": "U.S. supermarkets",
-        "note": "Then 1%. Cap is per category."
+        "note": "Per calendar year, then 1%. Cap is per category."
       },
       {
         "category": "online_retail",
@@ -53,7 +55,7 @@
           "period": "year"
         },
         "merchants": "U.S. online retail purchases",
-        "note": "Then 1%. Cap is per category."
+        "note": "Per calendar year, then 1%. Cap is per category. Online purchases of physical goods from U.S. retailers; no travel, restaurants or services."
       },
       {
         "category": "gas",
@@ -64,7 +66,7 @@
           "period": "year"
         },
         "merchants": "U.S. gas stations",
-        "note": "Then 1%. Cap is per category."
+        "note": "Per calendar year, then 1%. Cap is per category. Superstores/supermarkets/warehouse clubs selling gas excluded."
       }
     ]
   },
@@ -83,7 +85,7 @@
         "disney"
       ],
       "matchVerified": false,
-      "notes": "Monthly subscriptions at DisneyPlus.com, Hulu.com or Stream.ESPN.com (incl. bundles); no minimum spend."
+      "notes": "Monthly or annual subscriptions at DisneyPlus.com, Hulu.com or Stream.ESPN.com (incl. bundles); an annual subscription earns one $7 credit in the month bought. No minimum spend."
     },
     {
       "id": "home-chef-credit",
@@ -100,7 +102,7 @@
         "chef"
       ],
       "matchVerified": false,
-      "notes": "Up to $15/month on a Home Chef meal-kit subscription bought online at homechef.com/blue-cash-everyday (48 contiguous states + DC); enrollment required. Still in the card benefit terms but not shown on the current product page; unconfirmed."
+      "notes": "Up to $15/month on a Home Chef meal-kit subscription bought online at homechef.com/blue-cash-everyday (48 contiguous states + DC); enrollment required. In the card's benefit terms (read 2026-12-01) but not shown on the product page."
     }
   ]
 }

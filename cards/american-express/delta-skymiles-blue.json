@@ -15,12 +15,12 @@
     "amount": 10000,
     "spend": 1000,
     "days": 180,
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "90436ebe63417596fbc6cb5b7e5a2e8c"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-blue-american-express-card/",
     "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/delta-skymiles-blue-american-express-card/26129-10-0",
@@ -29,21 +29,37 @@
   "earn": {
     "unit": "miles",
     "baseRate": 1,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "brand",
         "rate": 2,
         "channel": "direct",
-        "merchants": "Eligible purchases made directly with Delta"
+        "merchants": "Purchases made directly with Delta (incl. Delta Vacations, in-flight food and drink)"
       },
       {
         "category": "dining",
         "rate": 2,
         "channel": "any",
-        "note": "Restaurants, including takeout and delivery in the U.S."
+        "note": "Restaurants worldwide, including takeout and delivery in the U.S."
       }
     ]
   },
-  "benefits": []
+  "benefits": [
+    {
+      "id": "inflight-savings",
+      "name": "20% back on in-flight purchases",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "20% back as a statement credit on Delta in-flight food and beverage purchases and pre-purchased meals on Delta-operated flights."
+    }
+  ]
 }

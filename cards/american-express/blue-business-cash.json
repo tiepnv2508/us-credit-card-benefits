@@ -16,12 +16,12 @@
     "spend": 5000,
     "days": 90,
     "details": "As high as $500; your offer may be lower. Statement credit.",
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "a37efd1da4e7f0d468c87d3b6f021250"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/",
     "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/bluebusinesscash-credit-card/42732-9-0",
@@ -30,7 +30,7 @@
   "earn": {
     "unit": "cashback_percent",
     "baseRate": 1,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "other",

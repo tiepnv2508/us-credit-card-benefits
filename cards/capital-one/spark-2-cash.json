@@ -10,20 +10,20 @@
   "afWaivedFirstYear": true,
   "discontinued": false,
   "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash/",
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://www.capitalone.com/small-business/credit-cards/spark-cash/"
   ],
   "earn": {
     "unit": "cashback_percent",
     "baseRate": 2,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "hotels",
         "rate": 5,
         "channel": "issuer_portal",
-        "note": "Capital One Business Travel only."
+        "note": "Also vacation rentals (page FAQ). Capital One Business Travel only."
       },
       {
         "category": "car_rental",
@@ -38,6 +38,6 @@
     "amount": 1000,
     "spend": 10000,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   }
 }

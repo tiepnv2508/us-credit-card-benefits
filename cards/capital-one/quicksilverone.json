@@ -10,14 +10,14 @@
   "afWaivedFirstYear": false,
   "discontinued": false,
   "url": "https://www.capitalone.com/credit-cards/quicksilverone/",
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://www.capitalone.com/credit-cards/quicksilverone/"
   ],
   "earn": {
     "unit": "cashback_percent",
     "baseRate": 1.5,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": []
   },
   "benefits": []
