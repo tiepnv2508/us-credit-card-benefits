@@ -358,8 +358,8 @@
   },
   "bilt-blue": {
     "url": "https://img.bilt.com/43819/1790799681-bilt-tahoe.webp",
-    "sha256": "a04f6264f12aaacd072828676f39509a2ab236b6c176fff095542b661e8947f4",
-    "bytes": 101363,
+    "sha256": "d0b57b7d055624b1d5345da09300c8b92c2a6c8a20e140a1650cc82cab92d8d8",
+    "bytes": 101355,
     "width": 500,
     "height": 317
   },
@@ -372,8 +372,8 @@
   },
   "bilt-palladium": {
     "url": "https://img.bilt.com/43819/1790799681-bilt-aspen.webp",
-    "sha256": "2abf7a7aeab3d917f657384870508193ec02c02102f50436666846791a3d5a75",
-    "bytes": 79591,
+    "sha256": "123da03ab42045e2629b03e540f2dc09d5364c47fcf5b2de472a751c8366a69f",
+    "bytes": 79302,
     "width": 500,
     "height": 317
   },
