@@ -1,0 +1,76 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "capitalone-savor-student",
+  "name": "Savor Student",
+  "issuer": "CAPITAL_ONE",
+  "network": null,
+  "isBusiness": false,
+  "currency": "USD",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.capitalone.com/credit-cards/savor-student/",
+  "notes": "For students.",
+  "imageUrl": "https://ecm.capitalone.com/WCM/card/products/new-savor-card-art/mobile.png",
+  "signupBonus": {
+    "amount": 50,
+    "spend": 100,
+    "days": 90,
+    "asOf": "2026-12-01"
+  },
+  "lastVerified": "2026-12-01",
+  "sources": [
+    "https://www.capitalone.com/credit-cards/savor-student/",
+    "https://www.capitalone.com/credit-cards/"
+  ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 1,
+    "lastVerified": "2026-12-01",
+    "rates": [
+      {
+        "category": "dining",
+        "rate": 3,
+        "channel": "any"
+      },
+      {
+        "category": "groceries",
+        "rate": 3,
+        "channel": "any",
+        "note": "Superstores like Walmart and Target are excluded."
+      },
+      {
+        "category": "entertainment",
+        "rate": 3,
+        "channel": "any",
+        "note": "Tickets at theaters, live events, parks, zoos etc. Golf, collegiate sports, cable, digital streaming and memberships excluded."
+      },
+      {
+        "category": "streaming",
+        "rate": 3,
+        "channel": "any",
+        "note": "Eligible music and video streaming services such as Netflix, Hulu and Disney+; Prime Video, AT&T TV, Verizon FIOS On Demand, audiobooks and fitness programming excluded."
+      },
+      {
+        "category": "entertainment",
+        "rate": 8,
+        "channel": "issuer_portal",
+        "merchants": "Capital One Entertainment purchases only",
+        "note": "Tickets bought on the Capital One Entertainment platform only; Capital One Hall/Arena ticketing excluded."
+      },
+      {
+        "category": "hotels",
+        "rate": 5,
+        "channel": "issuer_portal",
+        "note": "Also vacation rentals. Capital One Travel only."
+      },
+      {
+        "category": "car_rental",
+        "rate": 5,
+        "channel": "issuer_portal",
+        "note": "Capital One Travel only."
+      }
+    ]
+  },
+  "benefits": []
+}

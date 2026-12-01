@@ -15,12 +15,12 @@
     "amount": 75000,
     "spend": 6000,
     "days": 180,
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "1129280627d633940e575deabdaa105f"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://www.marriott.com/credit-cards/marriott-bonvoy-business-american-express-card.mi",
     "https://onemileatatime.com/reviews/credit-cards/american-express/marriott-bonvoy-business-card/",
@@ -30,13 +30,13 @@
   "earn": {
     "unit": "points",
     "baseRate": 2,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "brand",
         "rate": 6,
-        "channel": "any",
-        "merchants": "Hotels participating in Marriott Bonvoy"
+        "channel": "direct",
+        "merchants": "Charged directly with Marriott Bonvoy hotels and Marriott-branded stores"
       },
       {
         "category": "dining",
@@ -54,13 +54,13 @@
         "category": "phone_internet",
         "rate": 4,
         "channel": "any",
-        "merchants": "Wireless telephone services bought directly from U.S. providers"
+        "merchants": "Wireless telephone services bought directly from U.S. providers (excludes Google Fi)"
       },
       {
         "category": "shipping",
         "rate": 4,
         "channel": "any",
-        "merchants": "U.S. purchases for shipping"
+        "merchants": "U.S. merchants for shipping"
       }
     ]
   },
@@ -125,6 +125,21 @@
       "matchKeywords": [],
       "matchVerified": false,
       "notes": "15 Elite Night Credits each calendar year."
+    },
+    {
+      "id": "room-rate-discount",
+      "name": "7% off Marriott room rates",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "hotel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Amex Business Card Rate: total 7% off the Standard Flexible Room Rate when booked directly through an eligible Marriott channel at participating properties."
     }
   ]
 }

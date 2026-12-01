@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "capitalone-cabelas-club",
+  "name": "Cabela's CLUB Card",
+  "issuer": "CAPITAL_ONE",
+  "network": "mastercard",
+  "isBusiness": false,
+  "currency": "USD",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.capitalone.com/credit-cards/cabelas/",
+  "notes": "CLUB Points redeemable at Bass Pro Shops and Cabela's. Bass Pro/Cabela's purchases earn 2% (Classic), 3% (Silver, $10,000 annual spend) or 5% (Black, $25,000 annual spend); the page does not state the rate elsewhere.",
+  "imageUrl": "https://ecm.capitalone.com/WCM/card/products/cabelas_card_art_2023/mobile.png",
+  "lastVerified": "2026-12-01",
+  "sources": [
+    "https://www.capitalone.com/credit-cards/cabelas/",
+    "https://www.capitalone.com/credit-cards/"
+  ],
+  "benefits": []
+}

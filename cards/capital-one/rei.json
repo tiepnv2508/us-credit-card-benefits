@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "capitalone-rei",
+  "name": "REI Co-op Mastercard",
+  "issuer": "CAPITAL_ONE",
+  "network": "mastercard",
+  "isBusiness": false,
+  "currency": "USD",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.capitalone.com/credit-cards/rei/",
+  "notes": "For REI Co-op members.",
+  "imageUrl": "https://ecm.capitalone.com/WCM/card/pages/rei/rei-co-op-mastercard.png",
+  "lastVerified": "2026-12-01",
+  "sources": [
+    "https://www.capitalone.com/credit-cards/rei/",
+    "https://www.capitalone.com/credit-cards/"
+  ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 1.5,
+    "lastVerified": "2026-12-01",
+    "notes": "Earns REI Co-op Mastercard Rewards, redeemable at REI. A yearly Cardmember Double Rewards event pays 10% on REI purchases.",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 5,
+        "channel": "any",
+        "merchants": "REI stores and REI.com; also REI Cooperative Action Fund donations"
+      }
+    ]
+  },
+  "benefits": []
+}

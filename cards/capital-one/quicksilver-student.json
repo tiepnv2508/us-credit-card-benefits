@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "capitalone-quicksilver-student",
+  "name": "Quicksilver Student",
+  "issuer": "CAPITAL_ONE",
+  "network": null,
+  "isBusiness": false,
+  "currency": "USD",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.capitalone.com/credit-cards/quicksilver-student/",
+  "notes": "For students.",
+  "imageUrl": "https://ecm.capitalone.com/WCM/card/products/qs_cardart_prim_1290x812_2.png",
+  "signupBonus": {
+    "amount": 50,
+    "spend": 100,
+    "days": 90,
+    "asOf": "2026-12-01"
+  },
+  "lastVerified": "2026-12-01",
+  "sources": [
+    "https://www.capitalone.com/credit-cards/quicksilver-student/",
+    "https://www.capitalone.com/credit-cards/"
+  ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 1.5,
+    "lastVerified": "2026-12-01",
+    "rates": []
+  },
+  "benefits": []
+}
