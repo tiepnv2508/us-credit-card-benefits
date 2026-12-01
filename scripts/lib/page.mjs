@@ -41,12 +41,27 @@ export async function fetchHtml(url, ms = 30000) {
       signal: ctrl.signal,
     });
     const body = await res.text();
-    return res.ok ? { html: body } : { why: `HTTP ${res.status}` };
+    if (res.ok) return { html: body };
+    // Some sites (alaskaair.com) answer Node's fetch with 403/406 but serve
+    // curl the same page with the same user agent; try curl once.
+    const viaCurl = await curlHtml(url, ms);
+    return viaCurl ?? { why: `HTTP ${res.status}` };
   } catch (e) {
     return { why: e.name === 'AbortError' ? 'timeout' : `error: ${e.message}` };
   } finally {
     clearTimeout(t);
   }
+}
+
+function curlHtml(url, ms) {
+  return new Promise((resolve) => {
+    execFile(
+      'curl',
+      ['-sL', '--fail', '--compressed', '-m', String(Math.ceil(ms / 1000)), '-A', UA, '-H', 'Accept-Language: en-US', url],
+      { maxBuffer: 64 * 1024 * 1024 },
+      (err, stdout) => resolve(!err && stdout && stdout.length > 2000 ? { html: stdout } : null),
+    );
+  });
 }
 
 export function findChrome() {
