@@ -12,12 +12,11 @@
   "url": "https://www.alaskaair.com/atmosrewards/content/credit-cards",
   "imageUrl": "https://news.alaskaair.com/wp-content/uploads/2025/08/AS-Atmos-Summit-Card.png",
   "signupBonus": {
-    "amount": 100000,
-    "spend": 6000,
+    "amount": 80000,
+    "spend": 4000,
     "days": 90,
-    "details": "Plus a 25,000-point Global Companion Award.",
-    "asOf": "2026-11-14",
-    "source": "https://frequentmiler.com/best-credit-card-offers/"
+    "details": "Plus a 25,000-point Global Companion Award. Online-only offer.",
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "2878b32104d7bf242496a8af56f33952"
@@ -27,7 +26,8 @@
     "https://www.bankofamerica.com/credit-cards/products/alaska-airlines-infinite-credit-card/",
     "https://upgradedpoints.com/credit-cards/reviews/atmos-rewards-summit-visa-infinite-card/",
     "https://www.nerdwallet.com/credit-cards/learn/benefits-of-the-atmos-rewards-summit-card",
-    "https://www.bankofamerica.com/credit-cards/terms-and-conditions/?campaignid=4081112&productoffercode=S2&locale=en_US"
+    "https://www.bankofamerica.com/credit-cards/terms-and-conditions/?campaignid=4081112&productoffercode=S2&locale=en_US",
+    "https://www.alaskaair.com/atmosrewards/content/credit-cards"
   ],
   "earn": {
     "unit": "points",

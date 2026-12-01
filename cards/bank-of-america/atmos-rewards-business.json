@@ -12,11 +12,11 @@
   "url": "https://www.bankofamerica.com/smallbusiness/credit-cards/products/alaska-airlines-business-credit-card/",
   "imageUrl": "https://news.alaskaair.com/wp-content/uploads/2025/08/AS-Atmos-Business-Card.png",
   "signupBonus": {
-    "amount": 70000,
-    "spend": 4000,
+    "amount": 90000,
+    "spend": 6000,
     "days": 90,
-    "details": "Plus a $99 Companion Fare (plus taxes and fees from $23). Limited-time online offer.",
-    "asOf": "2026-11-14"
+    "details": "Limited-time online offer.",
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "9e42d6cf9c6dcfda0cf7d5f5f015285d"
