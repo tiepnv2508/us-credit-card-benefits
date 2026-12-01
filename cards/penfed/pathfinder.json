@@ -31,17 +31,9 @@
       "category": "travel",
       "inApp": false,
       "enrollmentRequired": false,
-      "matchKeywords": [
-        "alaska",
-        "delta",
-        "frontier",
-        "hawaiian",
-        "jetblue",
-        "southwest",
-        "united"
-      ],
+      "matchKeywords": [],
       "matchVerified": false,
-      "notes": "Up to $100 per calendar year for incidental fees (bags, seat upgrades, onboard food/drink, Wi-Fi, lounge) charged at Alaska, American, Delta, Frontier, Hawaiian, JetBlue, Southwest or United. Tickets, miles and gift cards excluded. Keywords are the airline names since the credit descriptor is unverified."
+      "notes": "Up to $100 per calendar year for incidental fees (bags, seat upgrades, onboard food/drink, Wi-Fi, lounge) charged at Alaska, American, Delta, Frontier, Hawaiian, JetBlue, Southwest or United. Tickets, miles and gift cards excluded. Credits post within about 10 days of the fee. No matchKeywords: PenFed's terms (\"$100 Annual Airline Ancillary Fee Credit\", revised 10/2025) do not say how the statement credit is described, and bare airline names would also match airline refunds."
     },
     {
       "id": "global-entry-precheck",
@@ -82,6 +74,6 @@
     "amount": 50000,
     "spend": 3000,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   }
 }

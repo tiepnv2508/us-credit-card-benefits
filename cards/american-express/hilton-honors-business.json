@@ -83,7 +83,7 @@
       "autoApplied": true,
       "matchKeywords": [],
       "matchVerified": false,
-      "notes": "Complimentary Gold status for the Basic Card Member. Diamond after $40,000 in a calendar year is tracked separately (diamond-status-40k)."
+      "notes": "Complimentary Gold status for the Basic Card Member. Upgrade to Diamond through the end of the next calendar year after $40,000 of eligible purchases in a calendar year."
     },
     {
       "id": "national-executive-status",
@@ -98,24 +98,6 @@
       "autoApplied": true,
       "matchKeywords": [],
       "matchVerified": false
-    },
-    {
-      "id": "diamond-status-40k",
-      "name": "Hilton Diamond after $40K spend",
-      "type": "perk",
-      "value": null,
-      "frequency": "annual",
-      "alignment": "calendar",
-      "category": "hotel",
-      "inApp": false,
-      "enrollmentRequired": false,
-      "unlockSpend": {
-        "amount": 40000,
-        "window": "calendar"
-      },
-      "matchKeywords": [],
-      "matchVerified": false,
-      "notes": "Upgrade to Hilton Honors Diamond status through the end of the next calendar year after $40,000 of eligible purchases in a calendar year."
     }
   ]
 }
