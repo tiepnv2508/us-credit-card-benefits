@@ -10,6 +10,12 @@
   "afWaivedFirstYear": false,
   "discontinued": false,
   "url": "https://pay.cathaypacific.com/en_US/offers/uscreditcard.html",
+  "signupBonus": {
+    "amount": 38000,
+    "spend": 3000,
+    "days": 90,
+    "asOf": "2026-12-01"
+  },
   "legacyIds": [
     "0d2caa1705cde187692a28873930c605"
   ],
