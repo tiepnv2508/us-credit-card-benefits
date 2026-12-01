@@ -16,12 +16,12 @@
     "spend": 6000,
     "days": 180,
     "details": "Limited-time offer, ends 1/13/27.",
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "59c1e4c423d078c91e9b7c51d72e893d"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://www.hilton.com/en/hilton-honors/credit-cards/",
     "https://upgradedpoints.com/news/hilton-honors-aspire-surpass-card-changes/",
@@ -31,7 +31,7 @@
   "earn": {
     "unit": "points",
     "baseRate": 3,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "brand",
@@ -43,25 +43,25 @@
         "category": "flights",
         "rate": 7,
         "channel": "direct",
-        "merchants": "Booked directly with airlines"
+        "merchants": "Scheduled flights booked directly with passenger airlines"
       },
       {
         "category": "flights",
         "rate": 7,
         "channel": "issuer_portal",
-        "merchants": "American Express Travel"
+        "merchants": "AmexTravel.com or Amex Travel App"
       },
       {
         "category": "car_rental",
         "rate": 7,
         "channel": "direct",
-        "merchants": "Directly from select car rental companies"
+        "merchants": "Directly from select major car rental companies"
       },
       {
         "category": "dining",
         "rate": 7,
         "channel": "any",
-        "merchants": "U.S. restaurants"
+        "merchants": "U.S. restaurants, including takeout and delivery"
       }
     ]
   },

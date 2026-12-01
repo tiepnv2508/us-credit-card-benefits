@@ -15,12 +15,13 @@
     "amount": 90000,
     "spend": 5000,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01",
+    "details": "Plus 10,000 bonus miles after adding an authorized user in the first 3 months (up to 100,000 miles total)."
   },
   "legacyIds": [
     "d2517ce6b72999e14f50c399347100ed"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://creditcards.chase.com/travel-credit-cards/united/club-infinite",
     "https://www2.theexplorercard.com/rewards-cards/club-card",
@@ -32,7 +33,7 @@
   "earn": {
     "unit": "miles",
     "baseRate": 1,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "brand",
@@ -337,6 +338,21 @@
       "matchVerified": false,
       "notes": "12 months of complimentary DashPass when first activated with the card by 12/31/2027, then auto-renews at the paid rate until cancelled. Source: DoorDash Chase co-brand terms; the United card page does not mention DashPass.",
       "endDate": "2027-12-31"
+    },
+    {
+      "id": "award-pricing",
+      "name": "Cardmember award pricing",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "At least 10% fewer miles on United / United Express award flights than members without an eligible card (at least 15% with MileagePlus Premier status); booked with the primary cardmember's MileagePlus account. Not for Money + Miles."
     }
   ]
 }

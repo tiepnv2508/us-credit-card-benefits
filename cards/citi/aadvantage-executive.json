@@ -15,12 +15,12 @@
     "amount": 80000,
     "spend": 8000,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "3543149f6555df6f7e4974923c55d853"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://creditcards.aa.com/citi-executive-card-american-airlines-direct/",
     "https://thepointsguy.com/news/citi-aadvantage-executive-mastercard-refresh-2026/",
@@ -52,7 +52,7 @@
         "note": "5X after $150,000 in purchases in a calendar year, for the rest of that year."
       }
     ],
-    "lastVerified": "2026-11-01"
+    "lastVerified": "2026-12-01"
   },
   "benefits": [
     {
@@ -212,6 +212,35 @@
       "category": "travel",
       "endDate": "2028-08-31",
       "notes": "Complimentary Avis President's Club status through Aug 31, 2028; primary cardmember must enroll via the AAdvantage Rewards page and have an Avis Preferred account."
+    },
+    {
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "type": "perk",
+      "id": "free-checked-bag",
+      "name": "Free first checked bag",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "notes": "First checked bag free on domestic American Airlines itineraries for the primary cardmember and up to 8 companions on the same reservation (AAdvantage number on the reservation)."
+    },
+    {
+      "inApp": false,
+      "enrollmentRequired": false,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "type": "perk",
+      "id": "loyalty-points-bonus",
+      "name": "Loyalty Points bonus",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "bonus",
+      "notes": "10,000 bonus Loyalty Points each time the primary cardmember reaches 50,000, 90,000, 165,000 and 240,000 Loyalty Points in the status qualification year (Mar-Feb); up to 40,000 per year. Gated by Loyalty Points earned, not by card spend."
     }
   ]
 }

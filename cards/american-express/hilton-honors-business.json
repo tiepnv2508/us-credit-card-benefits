@@ -16,12 +16,12 @@
     "spend": 8000,
     "days": 180,
     "details": "Plus a Free Night Reward. Limited-time offer, ends 1/13/27.",
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "434df114291a974c876d58cf79158376"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://www.hilton.com/en/hilton-honors/credit-cards/",
     "https://upgradedpoints.com/news/hilton-honors-aspire-surpass-card-changes/",
@@ -33,7 +33,7 @@
   "earn": {
     "unit": "points",
     "baseRate": 3,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "brand",
@@ -68,7 +68,7 @@
         "hilton"
       ],
       "matchVerified": false,
-      "notes": "Eligible purchases made directly with a Hilton property."
+      "notes": "Up to $60 per calendar quarter on eligible purchases made directly with a property in the Hilton portfolio, including bookings and incidentals."
     },
     {
       "id": "gold-status",
@@ -83,7 +83,7 @@
       "autoApplied": true,
       "matchKeywords": [],
       "matchVerified": false,
-      "notes": "Diamond status after $40,000 in a calendar year."
+      "notes": "Complimentary Gold status for the Basic Card Member. Diamond after $40,000 in a calendar year is tracked separately (diamond-status-40k)."
     },
     {
       "id": "national-executive-status",
@@ -98,6 +98,24 @@
       "autoApplied": true,
       "matchKeywords": [],
       "matchVerified": false
+    },
+    {
+      "id": "diamond-status-40k",
+      "name": "Hilton Diamond after $40K spend",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "hotel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "unlockSpend": {
+        "amount": 40000,
+        "window": "calendar"
+      },
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Upgrade to Hilton Honors Diamond status through the end of the next calendar year after $40,000 of eligible purchases in a calendar year."
     }
   ]
 }

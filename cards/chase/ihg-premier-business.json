@@ -12,15 +12,16 @@
   "url": "https://creditcards.chase.com/business-credit-cards/IHG/business-premier",
   "imageUrl": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/ihg-one-rewards-biz-card2026.png",
   "signupBonus": {
-    "amount": 190000,
-    "spend": 5000,
+    "amount": 150000,
+    "spend": 4000,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01",
+    "details": "Plus 10,000 bonus points after adding an employee card in the first 3 months."
   },
   "legacyIds": [
     "bc82fb7022c639f90b9378410127b9e6"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://creditcards.chase.com/business-credit-cards/IHG/business-premier",
     "https://frequentmiler.com/all-the-existing-ihg-credit-cards-have-been-refreshed-here-are-the-changes/",
@@ -30,7 +31,7 @@
   "earn": {
     "unit": "points",
     "baseRate": 3,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "brand",
@@ -227,7 +228,7 @@
       },
       "matchKeywords": [],
       "matchVerified": false,
-      "notes": "20,000 bonus points after $25,000 in purchases each calendar year."
+      "notes": "20,000 bonus points plus 5 Elite Night Credits after $25,000 in purchases each calendar year (the 5 ENC are on top of the 2 ENC earned per $5,000 spent)."
     },
     {
       "id": "platinum-elite-auto",
@@ -257,7 +258,7 @@
       "autoApplied": true,
       "matchKeywords": [],
       "matchVerified": false,
-      "notes": "15 Elite Night Credits at account opening, then deposited by Feb 1 each calendar year while the account is open. Also 2 ENC per $5,000 spent."
+      "notes": "15 Elite Night Credits at account opening, then deposited by Feb 1 each calendar year while the account is open. Also 2 ENC per $5,000 spent (plus 5 ENC after $25,000, see spend perk)."
     },
     {
       "id": "diamond-elite-status",

@@ -15,12 +15,12 @@
     "amount": 75000,
     "spend": 6000,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "19c94f90056968ebde2882f7bb0f1010"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://www.citi.com/credit-cards/citi-strata-elite-credit-card",
     "https://thepointsguy.com/credit-cards/citi-strata-elite-statement-credits",
@@ -69,7 +69,7 @@
         "merchants": "Any other time (outside Citi Nights)"
       }
     ],
-    "lastVerified": "2026-11-01"
+    "lastVerified": "2026-12-01"
   },
   "benefits": [
     {
@@ -180,6 +180,20 @@
       "alignment": "anniversary",
       "category": "bonus",
       "notes": "Only with a Citigold relationship. Citigold: $145 statement credit each year; Citigold Private Client: $595 first year, then $145. Posts within 3 billing cycles after the $595 annual fee is charged."
+    },
+    {
+      "inApp": false,
+      "enrollmentRequired": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "type": "perk",
+      "id": "fashioned-access",
+      "name": "Death & Co Fashioned access",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "dining",
+      "notes": "Complimentary access to Death & Co's Fashioned cocktail/lifestyle platform for primary and authorized users 21+; register at deathandcompany.com/citi with the card as payment method."
     }
   ]
 }

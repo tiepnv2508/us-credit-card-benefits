@@ -11,7 +11,7 @@
   "discontinued": false,
   "url": "https://www.citi.com/credit-cards/citi-tractor-supply-credit-cards",
   "imageUrl": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/citi-tractor-supply-credit-cards/citi-tractor-supply-credit-cards1_306x192.png",
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://www.citi.com/credit-cards/citi-tractor-supply-credit-cards",
     "https://www.citi.com/credit-cards/view-all-credit-cards"
@@ -43,8 +43,24 @@
         "merchants": "Veterinary services"
       }
     ],
-    "lastVerified": "2026-10-31",
+    "lastVerified": "2026-12-01",
     "notes": "5 points per $1 = 5% in Rewards, redeemable at Tractor Supply."
   },
-  "benefits": []
+  "benefits": [
+    {
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "type": "perk",
+      "id": "preferred-plus-neighbor",
+      "name": "Preferred Plus Neighbor status",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "shopping",
+      "notes": "Cardmembers are automatically Preferred Plus Neighbor, the highest Neighbor's Club level at Tractor Supply."
+    }
+  ]
 }
