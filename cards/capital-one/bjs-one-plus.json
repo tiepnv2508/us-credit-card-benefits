@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "capitalone-bjs-one-plus",
+  "name": "BJ's One+ Mastercard",
+  "issuer": "CAPITAL_ONE",
+  "network": "mastercard",
+  "isBusiness": false,
+  "currency": "USD",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.capitalone.com/credit-cards/bjs-wholesale-club/",
+  "notes": "Requires a BJ's membership.",
+  "imageUrl": "https://ecm.capitalone.com/WCM/card/products/www-bj-one-plus-mc-240x151.png",
+  "lastVerified": "2026-12-01",
+  "sources": [
+    "https://www.capitalone.com/credit-cards/bjs-wholesale-club/",
+    "https://www.capitalone.com/credit-cards/"
+  ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 2,
+    "lastVerified": "2026-12-01",
+    "notes": "Rewards redeemable at BJ's ($10 minimum). BJ's Gas does not earn rewards.",
+    "rates": [
+      {
+        "category": "wholesale_clubs",
+        "rate": 5,
+        "channel": "any",
+        "merchants": "BJ's in-club registers, BJs.com and the BJ's app",
+        "note": "Excludes BJ's Gas, alcohol, tobacco, gift cards, membership fees, BJ's Travel and others."
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "type": "perk",
+      "id": "bjs-gas-discount",
+      "name": "15¢/gallon off at BJ's Gas",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "shopping",
+      "notes": "Instant 15¢ off each gallon at BJ's Gas when you pay with the card and scan your membership card."
+    }
+  ]
+}

@@ -16,12 +16,12 @@
     "spend": 20000,
     "days": 90,
     "details": "As high as 300,000; your offer may be lower.",
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "656a6a4296d40de4c62cc3ec888e5018"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
     "https://www.uscreditcardguide.com/amex-business-platinum-card/",
@@ -34,19 +34,19 @@
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "flights",
         "rate": 5,
         "channel": "issuer_portal",
-        "merchants": "AmexTravel.com"
+        "merchants": "Scheduled flights on AmexTravel.com or Amex Travel App"
       },
       {
         "category": "hotels",
         "rate": 5,
         "channel": "issuer_portal",
-        "merchants": "Prepaid hotels through American Express Travel, including FHR and The Hotel Collection"
+        "merchants": "Prepaid hotels (incl. FHR, The Hotel Collection) and prepaid Airbnb stays via American Express Travel"
       },
       {
         "category": "travel",
@@ -97,7 +97,7 @@
           "period": "year"
         },
         "merchants": "U.S. shipping providers",
-        "note": "$2 million cap is combined per calendar year. Highest eligible bonus only. Select merchants only from 2027-02-17."
+        "note": "$2 million cap is combined per calendar year. Highest eligible bonus only. From 2027-02-17 only UPS, FedEx, USPS, Auctane, DHL, Worldwide Express, Old Dominion."
       }
     ]
   },
@@ -412,6 +412,36 @@
       "autoApplied": true,
       "matchKeywords": [],
       "matchVerified": false
+    },
+    {
+      "id": "car-rental-status",
+      "name": "Car rental elite status",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": true,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Complimentary status with Avis, Hertz (President's Circle) and National Emerald Club; enroll each program through your Amex account."
+    },
+    {
+      "id": "leaders-club-status",
+      "name": "Leaders Club Sterling status",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "hotel",
+      "inApp": false,
+      "enrollmentRequired": true,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "The Leading Hotels of the World."
     }
   ]
 }

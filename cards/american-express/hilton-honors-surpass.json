@@ -16,12 +16,12 @@
     "spend": 3000,
     "days": 180,
     "details": "Plus a Free Night Reward. Limited-time offer, ends 1/13/27.",
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "f6c6aa50b533b758df7be5151d805571"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://www.hilton.com/en/hilton-honors/credit-cards/",
     "https://upgradedpoints.com/news/hilton-honors-aspire-surpass-card-changes/",
@@ -31,7 +31,7 @@
   "earn": {
     "unit": "points",
     "baseRate": 3,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "brand",
@@ -43,25 +43,27 @@
         "category": "dining",
         "rate": 6,
         "channel": "any",
-        "merchants": "U.S. restaurants"
+        "merchants": "U.S. restaurants, including takeout and delivery"
       },
       {
         "category": "groceries",
         "rate": 6,
         "channel": "any",
-        "merchants": "U.S. supermarkets"
+        "merchants": "U.S. supermarkets",
+        "note": "Superstores and warehouse clubs excluded."
       },
       {
         "category": "gas",
         "rate": 6,
         "channel": "any",
-        "merchants": "U.S. gas stations"
+        "merchants": "U.S. gas stations",
+        "note": "Superstores and warehouse clubs excluded."
       },
       {
         "category": "online_retail",
         "rate": 4,
         "channel": "any",
-        "merchants": "U.S. online retail purchases"
+        "merchants": "U.S. online retail purchases of physical goods"
       }
     ]
   },
@@ -80,7 +82,7 @@
         "hilton"
       ],
       "matchVerified": false,
-      "notes": "Eligible purchases made directly with a Hilton property."
+      "notes": "Up to $50 per calendar quarter on eligible purchases made directly with a property in the Hilton portfolio, including bookings and incidentals."
     },
     {
       "id": "free-night-15k",
@@ -113,7 +115,7 @@
       "autoApplied": true,
       "matchKeywords": [],
       "matchVerified": false,
-      "notes": "Diamond status after $40,000 in a calendar year."
+      "notes": "Complimentary Gold status for the Basic Card Member. Upgrade to Diamond through the end of the next calendar year after $40,000 of eligible purchases in a calendar year."
     },
     {
       "id": "national-executive-status",

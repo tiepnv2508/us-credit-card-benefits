@@ -16,28 +16,29 @@
     "spend": 5000,
     "days": 180,
     "details": "As high as 125,000; your offer may be lower.",
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "2a3949c2232cf6646a59531728264a5c"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://upgradedpoints.com/credit-cards/american-express-delta-credit-cards/",
     "https://news.delta.com/more-travel-value-added-delta-skymiles-cards-no-increase-annual-fees",
     "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/delta-skymiles-reserve-american-express-card/26129-10-0",
-    "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/delta-skymiles-reserve-american-express-card/25330-10-0"
+    "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/delta-skymiles-reserve-american-express-card/25330-10-0",
+    "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-reserve-american-express-card/"
   ],
   "earn": {
     "unit": "miles",
     "baseRate": 1,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "brand",
         "rate": 3,
         "channel": "direct",
-        "merchants": "Delta purchases, including Delta flights and Delta Vacations"
+        "merchants": "Purchases made directly with Delta, including Delta flights, Delta Vacations and in-flight food and drink"
       }
     ]
   },
@@ -72,7 +73,7 @@
         "resy"
       ],
       "matchVerified": false,
-      "notes": "U.S. Resy restaurants."
+      "notes": "Up to $20 per month at U.S. Resy restaurants; since Sep 15, 2026 also purchases made directly on exploretock.com / the Tock app for U.S. establishments."
     },
     {
       "id": "rideshare-credit",
@@ -136,7 +137,7 @@
       "autoApplied": true,
       "matchKeywords": [],
       "matchVerified": false,
-      "notes": "15 Sky Club visits per year (issued at account opening and each Feb 1, expire Jan 31); unlimited after $75,000 calendar-year spend; Centurion Lounge, Sidecar and Escape Lounge access when flying Delta."
+      "notes": "15 Sky Club visits per year (issued at account opening and each Feb 1, expire Jan 31); unlimited after $75,000 calendar-year spend; Centurion Lounge, Sidecar and Escape Lounge access when flying a same-day Delta flight booked with an Amex card."
     },
     {
       "id": "sky-club-guest-passes",
@@ -181,6 +182,96 @@
       "matchKeywords": [],
       "matchVerified": false,
       "notes": "First checked bag free on Delta flights (up to 9 on the reservation); second bag free on domestic Delta-operated flights since June 2026."
+    },
+    {
+      "id": "takeoff-15",
+      "name": "TakeOff 15 award discount",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "At least 15% off the miles portion of Delta award tickets booked on delta.com or the Fly Delta app (Delta-operated itineraries). Basic Card Member only."
+    },
+    {
+      "id": "priority-boarding",
+      "name": "Zone 5 Priority Boarding",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "On Delta and Delta Connection flights when your SkyMiles number is on the reservation; up to 9 passengers on the reservation. Basic Card Member only."
+    },
+    {
+      "id": "inflight-savings",
+      "name": "20% back on in-flight purchases",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "20% back as a statement credit on Delta in-flight food and beverage purchases and pre-purchased meals on Delta-operated flights."
+    },
+    {
+      "id": "mqd-boost",
+      "name": "MQD Boost",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "1 Medallion Qualification Dollar for each $10 of purchases in a Qualification Year (calendar year), counted toward next year's Medallion Status."
+    },
+    {
+      "id": "complimentary-upgrades",
+      "name": "Complimentary Upgrade List",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Non-Medallion Basic Card Members with an eligible ticket are added to the Complimentary Upgrade list after Medallion Members; Upgrade Priority over others with the same Medallion tier, product, fare and Million Miler milestone."
+    },
+    {
+      "id": "hertz-status",
+      "name": "Hertz President's Circle",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": true,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Complimentary Hertz President's Circle status; link a U.S. Hertz Gold+ account to your SkyMiles profile and enroll at delta.com/hertz. Basic Card Member only."
     }
   ]
 }

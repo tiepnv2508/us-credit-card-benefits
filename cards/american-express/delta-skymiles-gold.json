@@ -16,40 +16,42 @@
     "spend": 2000,
     "days": 180,
     "details": "As high as 80,000; your offer may be lower.",
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "99d4ec3c5bcd51b70b83b4b792af3ef6"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://upgradedpoints.com/credit-cards/american-express-delta-credit-cards/",
     "https://news.delta.com/more-travel-value-added-delta-skymiles-cards-no-increase-annual-fees",
     "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/delta-skymiles-gold-american-express-card/91101-10-0",
-    "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/delta-skymiles-gold-american-express-card/25330-10-0"
+    "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/delta-skymiles-gold-american-express-card/25330-10-0",
+    "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card/"
   ],
   "earn": {
     "unit": "miles",
     "baseRate": 1,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "brand",
         "rate": 2,
         "channel": "direct",
-        "merchants": "Eligible purchases made directly with Delta"
+        "merchants": "Purchases made directly with Delta (incl. Delta Vacations, Delta Stays, in-flight food and drink)"
       },
       {
         "category": "dining",
         "rate": 2,
         "channel": "any",
-        "note": "Restaurants, including takeout and delivery in the U.S."
+        "note": "Restaurants worldwide, including takeout and delivery in the U.S."
       },
       {
         "category": "groceries",
         "rate": 2,
         "channel": "any",
-        "merchants": "U.S. supermarkets"
+        "merchants": "U.S. supermarkets",
+        "note": "Superstores, warehouse clubs, convenience stores and meal-kit delivery are not supermarkets."
       }
     ]
   },
@@ -84,7 +86,7 @@
         "rideshare"
       ],
       "matchVerified": false,
-      "notes": "U.S. rideshare purchases with select providers (Uber, Lyft, Curb, Alto). Available after the first card renewal (added June 2026)."
+      "notes": "U.S. rideshare purchases with select providers (Uber, Lyft, Curb, Alto). Available starting 12 months after account opening (immediately for holders who switched from Delta Platinum or Reserve)."
     },
     {
       "id": "delta-flight-credit",
@@ -118,6 +120,51 @@
       "matchKeywords": [],
       "matchVerified": false,
       "notes": "First checked bag free on Delta flights (up to 9 on the reservation); second bag free on domestic Delta-operated flights since June 2026."
+    },
+    {
+      "id": "takeoff-15",
+      "name": "TakeOff 15 award discount",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "At least 15% off the miles portion of Delta award tickets booked on delta.com or the Fly Delta app (Delta-operated itineraries). Basic Card Member only."
+    },
+    {
+      "id": "priority-boarding",
+      "name": "Zone 5 Priority Boarding",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "On Delta and Delta Connection flights when your SkyMiles number is on the reservation; up to 9 passengers on the reservation. Basic Card Member only."
+    },
+    {
+      "id": "inflight-savings",
+      "name": "20% back on in-flight purchases",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "20% back as a statement credit on Delta in-flight food and beverage purchases and pre-purchased meals on Delta-operated flights."
     }
   ]
 }

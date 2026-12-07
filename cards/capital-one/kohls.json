@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "capitalone-kohls",
+  "name": "Kohl's Rewards Visa",
+  "issuer": "CAPITAL_ONE",
+  "network": "visa",
+  "isBusiness": false,
+  "currency": "USD",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.capitalone.com/credit-cards/kohls/",
+  "notes": "Applicants are considered for both the Kohl's Rewards Visa and the store-only Kohl's Credit Card. Card members who spend $600 a calendar year at Kohl's get MVC status (monthly free shipping).",
+  "imageUrl": "https://ecm.capitalone.com/WCM/card/products/kohls_visa_sig_master_rgb_300x189.png",
+  "lastVerified": "2026-12-01",
+  "sources": [
+    "https://www.capitalone.com/credit-cards/kohls/",
+    "https://www.capitalone.com/credit-cards/"
+  ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 1,
+    "lastVerified": "2026-12-01",
+    "notes": "Kohl's rewards convert to Kohl's Cash in $5 increments on the 1st of the next month; Kohl's Cash must be used within 30 days.",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 7.5,
+        "channel": "any",
+        "merchants": "Kohl's stores and Kohls.com (excluding gift cards)"
+      },
+      {
+        "category": "gas",
+        "rate": 3,
+        "channel": "any"
+      },
+      {
+        "category": "groceries",
+        "rate": 2,
+        "channel": "any",
+        "note": "Discount stores, superstores, warehouse clubs and convenience stores earn 1%."
+      }
+    ]
+  },
+  "benefits": []
+}

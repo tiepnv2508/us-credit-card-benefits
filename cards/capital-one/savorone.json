@@ -10,14 +10,14 @@
   "afWaivedFirstYear": false,
   "discontinued": false,
   "url": "https://www.capitalone.com/credit-cards/savorone/",
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://www.capitalone.com/credit-cards/savorone/"
   ],
   "earn": {
     "unit": "cashback_percent",
     "baseRate": 1,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "dining",
@@ -40,13 +40,14 @@
         "category": "streaming",
         "rate": 3,
         "channel": "any",
-        "note": "Popular streaming services; Capital One does not list eligible services on the card page."
+        "note": "Eligible music and video streaming services such as Netflix, Hulu and Disney+; Prime Video, AT&T TV, Verizon FIOS On Demand, audiobook subscriptions and fitness programming excluded."
       },
       {
         "category": "entertainment",
         "rate": 8,
         "channel": "issuer_portal",
-        "merchants": "Capital One Entertainment purchases only"
+        "merchants": "Capital One Entertainment purchases only",
+        "note": "Tickets bought on the Capital One Entertainment platform only; Capital One Hall/Arena ticketing excluded."
       },
       {
         "category": "hotels",

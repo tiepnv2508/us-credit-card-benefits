@@ -15,12 +15,13 @@
     "amount": 40000,
     "spend": 1000,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01",
+    "details": "Plus 10,000 bonus miles after adding an authorized user in the first 3 months (up to 50,000 miles total)."
   },
   "legacyIds": [
     "4071699fe4b21cafb02cf8b2c9c57c86"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://creditcards.chase.com/travel-credit-cards/united/united-gateway",
     "https://www.theexplorercard.com/rewards-cards/gateway-card",
@@ -29,7 +30,7 @@
   "earn": {
     "unit": "miles",
     "baseRate": 1,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "brand",
@@ -137,7 +138,7 @@
       },
       "matchKeywords": [],
       "matchVerified": false,
-      "notes": "Save 10% or more on flights booked with miles after spending $10,000 in a calendar year."
+      "notes": "Save 10% or more on United / United Express flights booked with miles (15% with Premier status) after spending $10,000 in a calendar year; valid for the rest of that year and all of the next."
     }
   ]
 }

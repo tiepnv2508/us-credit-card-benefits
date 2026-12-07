@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "capitalone-platinum-secured",
+  "name": "Platinum Secured",
+  "issuer": "CAPITAL_ONE",
+  "network": null,
+  "isBusiness": false,
+  "currency": "USD",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.capitalone.com/credit-cards/platinum-secured/",
+  "notes": "Secured card: $49, $99 or $200 minimum refundable deposit, set by creditworthiness. No rewards.",
+  "imageUrl": "https://ecm.capitalone.com/WCM/card/products/plat_cardart_prim_323x203/mobile.png",
+  "lastVerified": "2026-12-01",
+  "sources": [
+    "https://www.capitalone.com/credit-cards/platinum-secured/",
+    "https://www.capitalone.com/credit-cards/"
+  ],
+  "benefits": []
+}

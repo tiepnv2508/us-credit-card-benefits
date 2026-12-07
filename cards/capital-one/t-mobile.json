@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "capitalone-t-mobile",
+  "name": "T-Mobile Visa",
+  "issuer": "CAPITAL_ONE",
+  "network": "visa",
+  "isBusiness": false,
+  "currency": "USD",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.capitalone.com/credit-cards/t-mobile/",
+  "notes": "Only for T-Mobile postpaid wireless customers.",
+  "imageUrl": "https://ecm.capitalone.com/WCM/card/pages/t-mobile-set/t-mobile-card-art.png",
+  "lastVerified": "2026-12-01",
+  "sources": [
+    "https://www.capitalone.com/credit-cards/t-mobile/",
+    "https://www.capitalone.com/credit-cards/"
+  ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 2,
+    "lastVerified": "2026-12-01",
+    "notes": "Earns T-Mobile Rewards, redeemable only toward the T-Mobile bill or phones, devices and accessories at T-Mobile.",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 5,
+        "channel": "any",
+        "merchants": "T-Mobile phones, devices and accessories (T-Mobile.com, T-Life app, stores, Authorized Retailers)",
+        "note": "Excludes device installment payments, wireless service and fees, which earn 2%."
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "inApp": false,
+      "enrollmentRequired": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "type": "perk",
+      "id": "autopay-discount",
+      "name": "T-Mobile AutoPay discount",
+      "value": null,
+      "frequency": "monthly",
+      "alignment": "calendar",
+      "category": "bonus",
+      "notes": "The only card eligible for T-Mobile's Wireless AutoPay discount; enroll in AutoPay with the card on an eligible postpaid plan. Amount varies by plan."
+    }
+  ]
+}

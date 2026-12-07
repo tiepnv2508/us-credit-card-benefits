@@ -10,6 +10,13 @@
   "afWaivedFirstYear": false,
   "discontinued": false,
   "url": "https://www.pnc.com/en/small-business/borrowing/business-credit-cards/pnc-cash-rewards-visa-signature-business-credit-card.html",
+  "signupBonus": {
+    "amount": 400,
+    "spend": 3000,
+    "days": 90,
+    "details": "Statement credit. Spend is net purchases within the first three billing cycles.",
+    "asOf": "2026-12-01"
+  },
   "legacyIds": [
     "dfaa58e5c67e69cb711960cfd4567f9c"
   ],

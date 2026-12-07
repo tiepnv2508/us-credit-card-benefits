@@ -9,13 +9,14 @@
   "annualFee": 0,
   "afWaivedFirstYear": false,
   "discontinued": false,
-  "url": "https://www.bankofamerica.com/credit-cards/products/norwegian-cruise-lines-credit-card/",
+  "url": "https://www.ncl.com/world-points",
   "imageUrl": "https://www.bankofamerica.com/content/images/ContextualSiteGraphics/CreditCardArt/en_US/Approved_PCM/radz_wldcm_mc_250.png",
   "signupBonus": {
-    "amount": 20000,
-    "spend": 1000,
+    "amount": 30000,
+    "spend": 1500,
     "days": 90,
-    "asOf": "2026-11-14"
+    "details": "Limited-time online offer ($300 onboard credit value).",
+    "asOf": "2026-12-01"
   },
   "lastVerified": "2026-10-20",
   "sources": [

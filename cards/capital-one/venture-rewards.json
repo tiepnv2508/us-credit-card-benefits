@@ -15,20 +15,20 @@
     "amount": 75000,
     "spend": 4000,
     "days": 90,
-    "details": "Limited-time offer. Plus $300 to use on Capital One Travel bookings in the first cardholder year.",
-    "asOf": "2026-11-14"
+    "details": "Limited-time offer. Plus $300 to use on hotel and vacation rental bookings through Capital One Travel in the first cardholder year.",
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "4a7a8036e514f187ca7c41b31925251e"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://www.capitalone.com/credit-cards/venture/"
   ],
   "earn": {
     "unit": "miles",
     "baseRate": 2,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "hotels",
@@ -46,7 +46,8 @@
         "category": "entertainment",
         "rate": 5,
         "channel": "issuer_portal",
-        "merchants": "Capital One Entertainment purchases only"
+        "merchants": "Capital One Entertainment purchases only",
+        "note": "Tickets bought on the Capital One Entertainment platform only; Capital One Hall/Arena ticketing excluded."
       }
     ]
   },

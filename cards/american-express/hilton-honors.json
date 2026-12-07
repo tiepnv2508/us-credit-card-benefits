@@ -16,12 +16,12 @@
     "spend": 2000,
     "days": 180,
     "details": "Plus a Free Night Reward. Limited-time offer, ends 1/13/27.",
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "0710239dc6fbd92077bce7118572e217"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://www.hilton.com/en/hilton-honors/credit-cards/",
     "https://www.americanexpress.com/us/credit-cards/card/hilton-honors/",
@@ -30,7 +30,7 @@
   "earn": {
     "unit": "points",
     "baseRate": 3,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "brand",
@@ -42,19 +42,21 @@
         "category": "dining",
         "rate": 5,
         "channel": "any",
-        "merchants": "U.S. restaurants"
+        "merchants": "U.S. restaurants, including takeout and delivery"
       },
       {
         "category": "groceries",
         "rate": 5,
         "channel": "any",
-        "merchants": "U.S. supermarkets"
+        "merchants": "U.S. supermarkets",
+        "note": "Superstores, warehouse clubs, convenience stores and meal-kit delivery earn 3X."
       },
       {
         "category": "gas",
         "rate": 5,
         "channel": "any",
-        "merchants": "U.S. gas stations"
+        "merchants": "U.S. gas stations",
+        "note": "Gas at supermarkets, superstores and warehouse clubs earns 3X."
       }
     ]
   },
@@ -72,7 +74,7 @@
       "autoApplied": true,
       "matchKeywords": [],
       "matchVerified": false,
-      "notes": "Gold status through the end of the next calendar year after $20,000 in purchases in a calendar year."
+      "notes": "Complimentary Silver status for the Basic Card Member. Upgrade to Gold through the end of the next calendar year after $20,000 of eligible purchases in a calendar year."
     }
   ]
 }

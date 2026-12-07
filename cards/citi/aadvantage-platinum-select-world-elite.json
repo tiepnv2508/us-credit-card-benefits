@@ -12,15 +12,16 @@
   "url": "https://creditcards.aa.com/credit-cards/citi-platinum-card-american-airlines-direct/",
   "imageUrl": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/citi-aadvantage-platinum-elite-credit-card/citi-aadvantage-platinum-elite-credit-card_306x192.webp",
   "signupBonus": {
-    "amount": 50000,
-    "spend": 2500,
-    "days": 90,
-    "asOf": "2026-11-14"
+    "amount": 80000,
+    "spend": 3500,
+    "days": 120,
+    "asOf": "2026-12-07",
+    "details": "Limited-time offer."
   },
   "legacyIds": [
     "a497d6ba509538db9e3e4a3e5e313fe9"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://creditcards.aa.com/credit-cards/citi-platinum-card-american-airlines-direct/",
     "https://creditcards.aa.com/plat_standard",
@@ -49,7 +50,7 @@
         "merchants": "Purchases billed by American Airlines as merchant of record"
       }
     ],
-    "lastVerified": "2026-11-01"
+    "lastVerified": "2026-12-01"
   },
   "benefits": [
     {
@@ -85,6 +86,21 @@
       "alignment": "anniversary",
       "category": "travel",
       "notes": "Only after $20,000+ in purchases in the cardmembership year and renewal."
+    },
+    {
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "type": "perk",
+      "id": "free-checked-bag",
+      "name": "Free first checked bag",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "notes": "First checked bag free on domestic American Airlines itineraries for the primary cardmember and up to 4 companions on the same reservation."
     }
   ]
 }

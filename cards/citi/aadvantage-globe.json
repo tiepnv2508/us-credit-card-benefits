@@ -15,12 +15,12 @@
     "amount": 60000,
     "spend": 4000,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "c6b04cf07dd821ddcfba3dbe398a4b31"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://creditcards.aa.com/credit-cards/citi-globe-card-american-airlines-direct/",
     "https://creditcards.aa.com/globe_standard/",
@@ -60,12 +60,12 @@
         "channel": "any"
       }
     ],
-    "lastVerified": "2026-11-01"
+    "lastVerified": "2026-12-01"
   },
   "benefits": [
     {
       "inApp": false,
-      "enrollmentRequired": false,
+      "enrollmentRequired": true,
       "matchKeywords": [
         "splurge"
       ],
@@ -155,6 +155,35 @@
       "intervalMonths": 48,
       "alignment": "anniversary",
       "category": "security"
+    },
+    {
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "type": "perk",
+      "id": "free-checked-bag",
+      "name": "Free first checked bag",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "notes": "First checked bag free on domestic American Airlines itineraries for the primary cardmember and up to 8 companions on the same reservation."
+    },
+    {
+      "inApp": false,
+      "enrollmentRequired": false,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "type": "perk",
+      "id": "flight-streak-bonus",
+      "name": "Flight Streak bonus",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "bonus",
+      "notes": "5,000 bonus Loyalty Points after every 4 qualifying American Airlines flight segments, up to 3 times (15,000 LP) per status qualification year (Mar 1 - end of Feb). Award tickets do not count."
     }
   ]
 }

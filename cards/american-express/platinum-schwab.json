@@ -15,12 +15,12 @@
     "amount": 80000,
     "spend": 12000,
     "days": 180,
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "7eb93f5f9ab64e1c12b82ec8822c25ef"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://www.schwab.com/credit-cards/platinum-card",
     "https://global.americanexpress.com/card-benefits/detail/schwab-appreciation-bonus/schwab-platinum-card",
@@ -32,7 +32,7 @@
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "flights",
@@ -93,7 +93,7 @@
         "lodging"
       ],
       "matchVerified": false,
-      "notes": "Up to $300 Jan-Jun and $300 Jul-Dec on prepaid Fine Hotels + Resorts or The Hotel Collection bookings via Amex Travel. The Hotel Collection needs a 2-night minimum; Fine Hotels + Resorts bookings need one from Jan 1, 2027. Business Platinum posts as \"Platinum Hotel Credit\"."
+      "notes": "Up to $300 Jan-Jun and $300 Jul-Dec on prepaid Fine Hotels + Resorts or The Hotel Collection bookings via Amex Travel, or prepaid Airbnb Luxe bookings via AmexTravel.com / Amex Travel App. The Hotel Collection needs a 2-night minimum; Fine Hotels + Resorts bookings need one from Jan 1, 2027. Business Platinum posts as \"Platinum Hotel Credit\"."
     },
     {
       "id": "resy-credit",
@@ -109,7 +109,7 @@
         "resy"
       ],
       "matchVerified": false,
-      "notes": "Up to $100 per quarter at U.S. Resy restaurants."
+      "notes": "Up to $100 per quarter at U.S. Resy restaurants; since Sep 15, 2026 also purchases made directly on exploretock.com / the Tock app for U.S. establishments."
     },
     {
       "id": "digital-entertainment-credit",
@@ -126,7 +126,7 @@
         "digital"
       ],
       "matchVerified": false,
-      "notes": "Disney+, Hulu, ESPN streaming, Paramount+, Peacock, YouTube Premium/TV, The New York Times, The Wall Street Journal."
+      "notes": "Disney+, Hulu, ESPN streaming, Paramount+, Peacock, YouTube Premium/Music/TV, The New York Times, The Wall Street Journal."
     },
     {
       "id": "lululemon-credit",
@@ -167,12 +167,12 @@
       "alignment": "calendar",
       "category": "rideshare",
       "inApp": false,
-      "enrollmentRequired": true,
+      "enrollmentRequired": false,
       "matchKeywords": [
         "uber"
       ],
       "matchVerified": false,
-      "notes": "Statement credits for an auto-renewing Uber One membership charged to the card, up to $120 per calendar year."
+      "notes": "Statement credits for an auto-renewing Uber One membership (monthly or annual) charged to the card, up to $120 per calendar year. No Amex enrollment: set the card as the Uber One payment method with Uber Cash toggled off for the fee."
     },
     {
       "id": "airline-fee-credit",
@@ -272,7 +272,7 @@
         "tsa"
       ],
       "matchVerified": false,
-      "notes": "Up to $120 for Global Entry every 4 years, or up to $85 for TSA PreCheck (every 4.5 years per Amex terms). Interval counts from the last credit."
+      "notes": "Up to $120 for Global Entry or up to $85 for TSA PreCheck; one credit every 4 years for either program (not both) per Amex terms. Interval counts from the last credit."
     },
     {
       "id": "lounge-access",
@@ -287,7 +287,7 @@
       "autoApplied": true,
       "matchKeywords": [],
       "matchVerified": false,
-      "notes": "Centurion Lounges, Priority Pass Select (enrollment required), Escape, Plaza Premium and 10 Delta Sky Club visits per year when flying Delta. Unlimited Delta Sky Club visits and 2 free guests at Sidecar by The Centurion Lounge unlock after $75,000 of purchases in a calendar year."
+      "notes": "Centurion Lounges, Sidecar, Priority Pass Select (enrollment required), Escape, Plaza Premium and 10 Delta Sky Club visits per year when flying Delta. After $75,000 of purchases in a calendar year: unlimited Delta Sky Club visits and 2 complimentary guests per visit at U.S. Centurion Lounges and Sidecar."
     },
     {
       "id": "marriott-gold-status",
@@ -346,6 +346,20 @@
       "matchKeywords": [],
       "matchVerified": false,
       "notes": "Hertz President's Circle, Avis Preferred, National Emerald Club Executive (enrollment required)."
+    },
+    {
+      "id": "airbnb-experiences-credit",
+      "name": "Airbnb Experiences credit",
+      "type": "perk",
+      "value": 250,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Up to $250 in statement credits per calendar year on Airbnb Experiences bought at airbnb.com/experiences or in the app, unlocked for that calendar year by a prepaid Airbnb Luxe booking made through AmexTravel.com or the Amex Travel App. Credit; kept as a perk because no posted descriptor has been seen."
     },
     {
       "id": "schwab-appreciation-bonus",

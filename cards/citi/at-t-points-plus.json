@@ -16,12 +16,12 @@
     "spend": 1000,
     "days": 90,
     "details": "Statement credit.",
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "d4bbd57e45d6a6ddb445ddec4e781d7c"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://www.att.com/deals/att-points-plus-citi/",
     "https://citi.com/credit-cards/citi-att-pointsplus-credit-card"
@@ -54,7 +54,7 @@
         "merchants": "Products and services purchased directly from AT&T, including phone or internet bills"
       }
     ],
-    "lastVerified": "2026-11-01"
+    "lastVerified": "2026-12-01"
   },
   "benefits": [
     {

@@ -15,19 +15,19 @@
     "amount": 20000,
     "spend": 500,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "d0298263cc453d34160558a93fd1bcb2"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://www.capitalone.com/credit-cards/ventureone/"
   ],
   "earn": {
     "unit": "miles",
     "baseRate": 1.25,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "hotels",
@@ -45,7 +45,8 @@
         "category": "entertainment",
         "rate": 5,
         "channel": "issuer_portal",
-        "merchants": "Capital One Entertainment purchases only"
+        "merchants": "Capital One Entertainment purchases only",
+        "note": "Tickets bought on the Capital One Entertainment platform only; cardholder-exclusive pre-sale tickets and Capital One Hall/Arena ticketing excluded."
       }
     ]
   },

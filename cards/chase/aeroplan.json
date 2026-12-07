@@ -15,12 +15,13 @@
     "amount": 60000,
     "spend": 3000,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01",
+    "details": "Plus up to 20,000 more bonus points: 50% more (1.5X) on purchases that normally earn 1X in the first 2 months (never held an Aeroplan card)."
   },
   "legacyIds": [
     "7662e34a89a906b869b93bb12a2e1b3b"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://creditcards.chase.com/travel-credit-cards/aircanada/aeroplan",
     "https://upgradedpoints.com/news/refreshed-chase-aeroplan-card-2026/",
@@ -29,7 +30,7 @@
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "brand",
@@ -55,7 +56,7 @@
         "channel": "any",
         "merchants": "Promo rate, posted through 12/31/2026",
         "endDate": "2026-12-31",
-        "note": "Falls back to 2X for purchases posted after 12/31/2026."
+        "note": "3X on purchases posted by 12/31/2026; 2X after (standing row)."
       },
       {
         "category": "dining",
@@ -69,7 +70,7 @@
         "channel": "any",
         "merchants": "Promo rate, posted through 12/31/2026",
         "endDate": "2026-12-31",
-        "note": "Includes takeout and eligible delivery. Falls back to 2X for purchases posted after 12/31/2026."
+        "note": "Includes takeout and eligible delivery. 3X on purchases posted by 12/31/2026; 2X after (standing row)."
       },
       {
         "category": "gas",

@@ -15,20 +15,21 @@
     "amount": 75000,
     "spend": 5000,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-01"
   },
   "legacyIds": [
     "dcafcac45d86331a7f6b9cfdb980b81e"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2026-12-01",
   "sources": [
     "https://creditcards.chase.com/travel-credit-cards/avios/aer-lingus",
-    "https://www.instacart.com/p/chase-cobrands"
+    "https://www.instacart.com/p/chase-cobrands",
+    "https://creditcards.chase.com/avios/aerlingus"
   ],
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-01",
     "rates": [
       {
         "category": "brand",
@@ -78,6 +79,21 @@
       "matchKeywords": [],
       "matchVerified": false,
       "notes": "2,500 Avios each cardmember anniversary."
+    },
+    {
+      "id": "priority-boarding",
+      "name": "Aer Lingus priority boarding",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Priority boarding for the primary cardmember and authorized users on Aer Lingus-operated flights between the US and Ireland; show the card at the gate. Subject to availability."
     },
     {
       "id": "instacart-credit",
