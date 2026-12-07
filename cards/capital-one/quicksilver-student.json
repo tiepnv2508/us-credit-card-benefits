@@ -26,8 +26,28 @@
   "earn": {
     "unit": "cashback_percent",
     "baseRate": 1.5,
-    "lastVerified": "2026-12-01",
-    "rates": []
+    "lastVerified": "2026-12-07",
+    "rates": [
+      {
+        "category": "hotels",
+        "rate": 5,
+        "channel": "issuer_portal",
+        "note": "Also vacation rentals. Capital One Travel only."
+      },
+      {
+        "category": "car_rental",
+        "rate": 5,
+        "channel": "issuer_portal",
+        "note": "Capital One Travel only."
+      },
+      {
+        "category": "entertainment",
+        "rate": 5,
+        "channel": "issuer_portal",
+        "merchants": "Capital One Entertainment purchases only",
+        "note": "Tickets bought on the Capital One Entertainment platform only; cardholder-exclusive pre-sale tickets and Capital One Hall/Arena ticketing excluded."
+      }
+    ]
   },
   "benefits": []
 }
