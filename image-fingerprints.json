@@ -132,6 +132,13 @@
     "width": 480,
     "height": 304
   },
+  "amex-graphite-business-cash-unlimited": {
+    "url": "https://icm.aexp-static.com/Internet/Acquisition/US_en/AppContent/OneSite/open/category/cardarts/graphite.png",
+    "sha256": "1d6812e3b5d6e3fbf4febb754eda79760963583b8b03a50ea18a3d9f29c8cda7",
+    "bytes": 129502,
+    "width": 315,
+    "height": 200
+  },
   "amex-green": {
     "url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000274_480x304_straight_withname.png",
     "sha256": "b9f53316c21d5ff2cd9b59adab9ac5f5d307c916d713550ae9909b53c24c3ed6",
@@ -489,6 +496,62 @@
     "width": 250,
     "height": 157
   },
+  "capitalone-bass-pro-shops-club": {
+    "url": "https://ecm.capitalone.com/WCM/card/products/bass_pro_cardart.png",
+    "sha256": "161a994c7360573552c8c49fff208c8a742759732a418d5e03e57e09b6486870",
+    "bytes": 111223,
+    "width": 300,
+    "height": 189
+  },
+  "capitalone-bjs-one": {
+    "url": "https://ecm.capitalone.com/WCM/card/products/www-bj-one-mc-240x151.png",
+    "sha256": "7005b5f77b87fff3189b67d3c680f449b26974feac422b317bc377860f3a27a8",
+    "bytes": 47995,
+    "width": 240,
+    "height": 151
+  },
+  "capitalone-bjs-one-plus": {
+    "url": "https://ecm.capitalone.com/WCM/card/products/www-bj-one-plus-mc-240x151.png",
+    "sha256": "909588c09fedb2d374b06338879cd3f9e1478b0cc77176ad6a64c72f16deb9c2",
+    "bytes": 49502,
+    "width": 240,
+    "height": 151
+  },
+  "capitalone-cabelas-club": {
+    "url": "https://ecm.capitalone.com/WCM/card/products/cabelas_card_art_2023/mobile.png",
+    "sha256": "dac642e9d5f34aa6007528ae44ea0c22c46b330b841cf6eafcc9767e364cd660",
+    "bytes": 103390,
+    "width": 300,
+    "height": 189
+  },
+  "capitalone-key-rewards": {
+    "url": "https://ecm.capitalone.com/WCM/card/products/kr_ca_cb_rgb.png",
+    "sha256": "c8bd1e71103e5826491081f76f53ae73975ce1c16c806d8498bf6cab0c0c037b",
+    "bytes": 57126,
+    "width": 1012,
+    "height": 637
+  },
+  "capitalone-kohls": {
+    "url": "https://ecm.capitalone.com/WCM/card/products/kohls_visa_sig_master_rgb_300x189.png",
+    "sha256": "91e61e1f254132a42cbe8166e5190782f6a6109552d711fc410a015068fc408c",
+    "bytes": 53727,
+    "width": 300,
+    "height": 189
+  },
+  "capitalone-platinum-secured": {
+    "url": "https://ecm.capitalone.com/WCM/card/products/plat_cardart_prim_323x203/mobile.png",
+    "sha256": "55bacb2ae17c66f942728d75232d8ec8b2d0712ef466d32ea310e16511971534",
+    "bytes": 143295,
+    "width": 323,
+    "height": 203
+  },
+  "capitalone-pottery-barn-key-rewards": {
+    "url": "https://ecm.capitalone.com/WCM/card/products/pb_ca_cb_rgb.png",
+    "sha256": "4c4579cf230710337f3003228fa88f0bcd9a7024b8832dfdcdce96a280051418",
+    "bytes": 58126,
+    "width": 1014,
+    "height": 639
+  },
   "capitalone-quicksilver": {
     "url": "https://ecm.capitalone.com/WCM/card/products/quicksilver_cardart.png",
     "sha256": "ed9ccb93e40b030b8e10ec1d91564690ee6451e7e632c6ba28d591f4914a9b4d",
@@ -496,12 +559,40 @@
     "width": 300,
     "height": 189
   },
+  "capitalone-quicksilver-secured": {
+    "url": "https://ecm.capitalone.com/WCM/card/products/quicksilver_cardart.png",
+    "sha256": "ed9ccb93e40b030b8e10ec1d91564690ee6451e7e632c6ba28d591f4914a9b4d",
+    "bytes": 71721,
+    "width": 300,
+    "height": 189
+  },
+  "capitalone-quicksilver-student": {
+    "url": "https://ecm.capitalone.com/WCM/card/products/qs_cardart_prim_1290x812_2.png",
+    "sha256": "a5e6bed71b3f78fba5b6683cf81593b2889cafe35c45ce9a45152b0b3cb38e90",
+    "bytes": 89292,
+    "width": 300,
+    "height": 189
+  },
+  "capitalone-rei": {
+    "url": "https://ecm.capitalone.com/WCM/card/pages/rei/rei-co-op-mastercard.png",
+    "sha256": "4595177efc5312e407488d083fe0a94f64d6dd25b81ac216ae0a40d32d8b80b1",
+    "bytes": 21726,
+    "width": 323,
+    "height": 203
+  },
   "capitalone-savor": {
     "url": "https://ecm.capitalone.com/WCM/card/products/new-savor-card-art.png",
     "sha256": "448d2625e3d82eec399571aea431952331c5195d2c6ec26faf30853b4242647a",
     "bytes": 175377,
     "width": 450,
     "height": 282
+  },
+  "capitalone-savor-student": {
+    "url": "https://ecm.capitalone.com/WCM/card/products/new-savor-card-art/mobile.png",
+    "sha256": "a80d93b31169f7a0f76d5ecce3d3e97f8661f0ca33b6176cd486a1c0ee754221",
+    "bytes": 76629,
+    "width": 300,
+    "height": 188
   },
   "capitalone-spark-1-5-cash-select": {
     "url": "https://ecm.capitalone.com/WCM/card/products/cash_new_2021_optimized.png",
@@ -516,6 +607,13 @@
     "bytes": 272002,
     "width": 645,
     "height": 406
+  },
+  "capitalone-t-mobile": {
+    "url": "https://ecm.capitalone.com/WCM/card/pages/t-mobile-set/t-mobile-card-art.png",
+    "sha256": "c0abd6ff0acf5d30f55909d16a2179e3f9901cef82ca7f513872944966ddf4aa",
+    "bytes": 1937499,
+    "width": 2025,
+    "height": 1278
   },
   "capitalone-venture-business": {
     "url": "https://ecm.capitalone.com/WCM/card/products/image-optimization/compressed-vb-card-art.png",
@@ -558,6 +656,20 @@
     "bytes": 76232,
     "width": 645,
     "height": 406
+  },
+  "capitalone-west-elm-key-rewards": {
+    "url": "https://ecm.capitalone.com/WCM/card/products/we_ca_cb_rgb.png",
+    "sha256": "d737ead68a4ed4406ee20f379d13567a5d8c7de1e6565efa31bbaaf0a1d02c32",
+    "bytes": 60139,
+    "width": 1014,
+    "height": 639
+  },
+  "capitalone-williams-sonoma-key-rewards": {
+    "url": "https://ecm.capitalone.com/WCM/card/products/ws_ca_cb_rgb_card_art.png",
+    "sha256": "b15bec7c1a4e5a35c389cfa04d284e31a58124755f3c5a7634f10007a7a0297e",
+    "bytes": 71539,
+    "width": 1014,
+    "height": 639
   },
   "chase-aer-lingus-signature": {
     "url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/aer_lingus_card.png",
@@ -813,7 +925,7 @@
   },
   "chase-united-explorer": {
     "url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/united_explorer_new_card.png",
-    "sha256": "50188d5e9f5ca61450127845d0d17597baf9af320c5f35fb57802329b0c485a2",
+    "sha256": "a5454cfa9e8f648343d15b1742b72b265386b60bc2d56aade6266ecfa1f6085a",
     "bytes": 70430,
     "width": 289,
     "height": 181
@@ -1371,13 +1483,6 @@
     "width": 427,
     "height": 270
   },
-  "wellsfargo-attune": {
-    "url": "https://creditcards.wellsfargo.com/W-Card-MarketPlace/v10-7-26/images/Products/AttuneBonus/attune_card_d.png",
-    "sha256": "5675f365a4823b6b8de3c085d88f13e2d5c32cab3032d655298d5d806cbff5ec",
-    "bytes": 63825,
-    "width": 391,
-    "height": 247
-  },
   "wellsfargo-autograph": {
     "url": "https://creditcards.wellsfargo.com/rv/next/images/cards/autograph.webp",
     "sha256": "d0fcdcc4261c5847e7d0a07900784e1328f10e5406aae63967adc5a0d0a031bd",
@@ -1393,30 +1498,23 @@
     "height": 276
   },
   "wellsfargo-choice-privileges": {
-    "url": "https://creditcards.wellsfargo.com/W-Card-MarketPlace/v10-7-26/images/Products/ChoicePrivileges/WF_Choice_NoFee_Card.png",
-    "sha256": "e0d0eae45405aa4dbb9b5b1f811020b2478e767fa0dfcd39574483219e36bec1",
-    "bytes": 61712,
+    "url": "https://creditcards.wellsfargo.com/rv/next/images/cards/choice-privileges.webp",
+    "sha256": "89931943157b618ef5d5485382a421d83f049a77a7541119797c68bd32517e39",
+    "bytes": 9416,
     "width": 482,
     "height": 310
   },
   "wellsfargo-choice-privileges-select": {
-    "url": "https://creditcards.wellsfargo.com/W-Card-MarketPlace/v10-7-26/images/Products/ChoicePrivilegesSelect/WF_Choice_Fee_Card.png",
-    "sha256": "e5e587c5637badc1a2db0c9c620bb601c96e1da133a60888cf4a5f937d24e13b",
-    "bytes": 118771,
+    "url": "https://creditcards.wellsfargo.com/rv/next/images/cards/choice-privileges-select.webp",
+    "sha256": "38f33c237dc4fc97d3697979f1d1aae161e1aecd08624c342a2d928b705e6324",
+    "bytes": 8164,
     "width": 476,
     "height": 300
   },
   "wellsfargo-expedia-one-key": {
-    "url": "https://creditcards.wellsfargo.com/W-Card-MarketPlace/v10-7-26/images/Products/OneKey/onekeycash_card.png",
-    "sha256": "8f764aaf88a4ab03e6b90c7513bbd977f6401a9496b03c959665e4d19f1d499e",
-    "bytes": 31443,
-    "width": 237,
-    "height": 362
-  },
-  "wellsfargo-expedia-one-key-plus": {
-    "url": "https://creditcards.wellsfargo.com/W-Card-MarketPlace/v10-7-26/images/Products/OneKey/onekeyplus_card.png",
-    "sha256": "ef16d703f7e03f4f03e6819b7e030956ffc465e58b563a8ba1533710aa147099",
-    "bytes": 31307,
+    "url": "https://creditcards.wellsfargo.com/rv/next/images/cards/one-key.webp",
+    "sha256": "dd4364b2ad80e8ab4391e9b12e8a20f5279ac085e6c52ab44a7647accbde84e3",
+    "bytes": 3970,
     "width": 237,
     "height": 362
   },
