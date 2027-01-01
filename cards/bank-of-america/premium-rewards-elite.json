@@ -15,12 +15,12 @@
     "amount": 75000,
     "spend": 5000,
     "days": 90,
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "20594480e9f5656485a12e13389f60c7"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.bankofamerica.com/credit-cards/products/premium-rewards-elite-credit-card/",
     "https://www.doctorofcredit.com/year-end-credit-card-checklist-for-2025-travel-credits-spend-reset-application-strategy-more/",
@@ -29,7 +29,7 @@
   "earn": {
     "unit": "points",
     "baseRate": 1.5,
-    "lastVerified": "2026-11-11",
+    "lastVerified": "2027-01-01",
     "notes": "Travel and dining are one unlimited 2X category. BofA Rewards members earn 10%–75% more points on every purchase (relationship bonus by tier); base rates shown.",
     "rates": [
       {
@@ -113,6 +113,36 @@
       "alignment": "anniversary",
       "category": "lounge",
       "notes": "Unlimited complimentary Priority Pass lounge visits per membership year. Up to 4 complimentary Priority Pass Select memberships (unlimited visits); listed for completeness."
+    },
+    {
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "id": "points-airfare-savings",
+      "name": "20% off airfare paid with points",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "notes": "20% off the part of an airfare paid with points when booked at bankofamerica.com/travel or through the Premium Rewards Elite concierge (80,000 points cover a $1,000 flight)."
+    },
+    {
+      "inApp": false,
+      "enrollmentRequired": true,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "id": "car-rental-status",
+      "name": "Car rental elite status",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "notes": "Visa Infinite: VIP amenities, complimentary status upgrades and discounts with Avis, Hertz and National."
     }
   ]
 }

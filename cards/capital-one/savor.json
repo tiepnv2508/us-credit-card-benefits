@@ -3,7 +3,7 @@
   "id": "capitalone-savor",
   "name": "Savor",
   "issuer": "CAPITAL_ONE",
-  "network": "visa",
+  "network": "mastercard",
   "isBusiness": false,
   "currency": "USD",
   "annualFee": 0,
@@ -15,19 +15,19 @@
     "amount": 200,
     "spend": 500,
     "days": 90,
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "2d16431e0caee645b420cc3d3255b2ee"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.capitalone.com/credit-cards/savor/"
   ],
   "earn": {
     "unit": "cashback_percent",
     "baseRate": 1,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "dining",
@@ -57,7 +57,7 @@
         "rate": 8,
         "channel": "issuer_portal",
         "merchants": "Capital One Entertainment purchases only",
-        "note": "Tickets bought on the Capital One Entertainment platform only; Capital One Hall/Arena ticketing excluded."
+        "note": "Tickets bought on the Capital One Entertainment platform only; cardholder-exclusive pre-sale tickets and Capital One Hall/Arena ticketing excluded."
       },
       {
         "category": "hotels",

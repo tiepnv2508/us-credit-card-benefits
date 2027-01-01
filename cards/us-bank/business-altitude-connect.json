@@ -15,16 +15,78 @@
     "amount": 75000,
     "spend": 6000,
     "days": 180,
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "1e6ddb097a524ce3b68719ae6c5eb1e8"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.usbank.com/business-banking/business-credit-cards/business-altitude-connect-credit-card.html",
-    "https://www.cnbc.com/select/us-bank-business-altitude-connect-review/"
+    "https://rewards.usbank.com/benefits/card/BizAltitudeConnectVSBenefits",
+    "https://mycardgtb.com/bizconnectvs"
   ],
+  "earn": {
+    "unit": "points",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "rates": [
+      {
+        "category": "hotels",
+        "rate": 5,
+        "channel": "issuer_portal",
+        "note": "Prepaid, booked in the U.S. Bank Travel Center."
+      },
+      {
+        "category": "car_rental",
+        "rate": 5,
+        "channel": "issuer_portal",
+        "note": "Prepaid, booked in the U.S. Bank Travel Center."
+      },
+      {
+        "category": "travel",
+        "rate": 4,
+        "channel": "any",
+        "cap": {
+          "amount": 150000,
+          "period": "year"
+        },
+        "note": "Airlines, hotels, car rental, taxis/limos, trains, cruises. $150,000 cap per calendar year combined across travel, gas and EV charging; then 1X."
+      },
+      {
+        "category": "gas",
+        "rate": 4,
+        "channel": "any",
+        "cap": {
+          "amount": 150000,
+          "period": "year"
+        },
+        "note": "$150,000 cap per calendar year combined across travel, gas and EV charging; then 1X. Excludes discount stores/supercenters and wholesale clubs."
+      },
+      {
+        "category": "ev_charging",
+        "rate": 4,
+        "channel": "any",
+        "cap": {
+          "amount": 150000,
+          "period": "year"
+        },
+        "note": "$150,000 cap per calendar year combined across travel, gas and EV charging; then 1X. Excludes discount stores/supercenters and wholesale clubs."
+      },
+      {
+        "category": "dining",
+        "rate": 2,
+        "channel": "any",
+        "note": "Restaurants, fast food, bars, takeout and delivery."
+      },
+      {
+        "category": "phone_internet",
+        "rate": 2,
+        "channel": "any",
+        "merchants": "Cell phone service providers"
+      }
+    ]
+  },
   "benefits": [
     {
       "inApp": false,
@@ -38,10 +100,11 @@
       "name": "Rideshare credit",
       "type": "credit",
       "value": 25,
-      "frequency": "quarterly",
+      "frequency": "custom",
+      "intervalMonths": 4,
       "alignment": "anniversary",
       "category": "rideshare",
-      "notes": "$25 statement credit after every three consecutive months with a taxi or rideshare transaction on the card; rolling, so up to about four per year (not calendar quarters)."
+      "notes": "$25 automatic statement credit after three consecutive months with a taxi or rideshare purchase. The month after is a processing month that does not count, then a new three-month run starts, so at most one credit every four months (about three a year)."
     },
     {
       "inApp": false,
@@ -75,7 +138,8 @@
       "intervalMonths": 48,
       "alignment": "anniversary",
       "category": "security",
-      "notes": "Up to $120 for Global Entry or up to $85 for TSA PreCheck once every four years."
+      "notes": "No longer among this card's benefits: absent from U.S. Bank's product page, benefits page and the Guide to Benefits in effect as of 7/1/26 (read 2027-01-01). Exact end date not published. Previously listed as up to $120 for Global Entry or $85 for TSA PreCheck every four years.",
+      "endDate": "2026-06-30"
     }
   ]
 }

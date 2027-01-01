@@ -16,12 +16,12 @@
     "spend": 20000,
     "days": 90,
     "details": "As high as 300,000; your offer may be lower.",
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "656a6a4296d40de4c62cc3ec888e5018"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
     "https://www.uscreditcardguide.com/amex-business-platinum-card/",
@@ -34,7 +34,7 @@
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "flights",
@@ -121,7 +121,7 @@
         "Platinum Hotel Credit",
         "Platinum Lodging Credit"
       ],
-      "notes": "Up to $300 Jan-Jun and $300 Jul-Dec on new prepaid Fine Hotels + Resorts, The Hotel Collection or Airbnb Luxe bookings via Amex Travel. The Hotel Collection and Airbnb Luxe need 2 consecutive nights; Fine Hotels + Resorts needs 2 nights from 2027-01-01."
+      "notes": "Up to $300 Jan-Jun and $300 Jul-Dec on new prepaid Fine Hotels + Resorts, The Hotel Collection or Airbnb Luxe bookings via Amex Travel. All need a minimum 2-night stay (Fine Hotels + Resorts too since Jan 1, 2027)."
     },
     {
       "id": "airbnb-experiences-credit",
@@ -332,7 +332,7 @@
       "descriptorExamples": [
         "ChatGPT Business Credit"
       ],
-      "notes": "U.S. ChatGPT Business subscriptions (monthly or annual), added May 2026."
+      "notes": "U.S. ChatGPT Business subscriptions (monthly or annual) bought directly from OpenAI with 2 or more seats in one transaction; added May 2026."
     },
     {
       "id": "amex-travel-flight-credit",
@@ -383,7 +383,7 @@
       "autoApplied": true,
       "matchKeywords": [],
       "matchVerified": false,
-      "notes": "Centurion Lounges, Sidecar, Priority Pass Select (enrollment required), Escape, Plaza Premium and 10 Delta Sky Club visits per year when flying Delta. Complimentary Centurion/Sidecar guest access (2 guests) after $75,000 calendar-year spend."
+      "notes": "Centurion Lounges, Sidecar, Priority Pass Select (enrollment required), Escape, Plaza Premium and 10 Delta Sky Club visits per year when flying Delta. After $75,000 of purchases in a calendar year: unlimited Delta Sky Club visits and 2 complimentary guests per visit at U.S. Centurion Lounges and Sidecar."
     },
     {
       "id": "marriott-gold-status",
@@ -442,6 +442,21 @@
       "matchKeywords": [],
       "matchVerified": false,
       "notes": "The Leading Hotels of the World."
+    },
+    {
+      "id": "airline-bonus",
+      "name": "35% Airline Bonus (points back)",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": true,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "35% of the points back when using Pay with Points for prepaid flights on your selected qualifying airline booked through Amex Travel, up to 1,000,000 points back per calendar year. Must be the same airline selected for the airline fee credit."
     }
   ]
 }

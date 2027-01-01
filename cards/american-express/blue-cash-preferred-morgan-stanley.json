@@ -15,22 +15,23 @@
     "amount": 250,
     "spend": 3000,
     "days": 180,
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "b628058009b9f1a24093028750e18112"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://us.etrade.com/l/morgan-stanley-blue-cash-preferred",
     "https://www.forbes.com/advisor/credit-cards/reviews/morgan-stanley-blue-cash-preferred-american-express-credit-card/",
     "https://apply.americanexpress.com/amex-morgan-stanley-credit-cards/?page_url=38",
-    "https://www.americanexpress.com/us/credit-cards/card-application/apply/partner/print/personal-card/etrade/morgan-stanley-blue-cash-preferred-card/ep-msbcp-ms-17?print=false"
+    "https://www.americanexpress.com/us/credit-cards/card-application/apply/partner/print/personal-card/etrade/morgan-stanley-blue-cash-preferred-card/ep-msbcp-ms-17?print=false",
+    "https://global.americanexpress.com/card-benefits/view-all/morgan-stanley-blue-cash-preferred"
   ],
   "earn": {
     "unit": "cashback_percent",
     "baseRate": 1,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "groceries",
@@ -84,7 +85,7 @@
         "disney"
       ],
       "matchVerified": false,
-      "notes": "Monthly subscriptions at DisneyPlus.com, Hulu.com or Stream.ESPN.com (incl. bundles)."
+      "notes": "Monthly or annual subscriptions at DisneyPlus.com, Hulu.com or Stream.ESPN.com (incl. bundles); an annual subscription earns one $10 credit in the month bought."
     },
     {
       "id": "annual-spend-credit",

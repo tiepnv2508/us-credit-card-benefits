@@ -16,14 +16,45 @@
     "spend": 500,
     "days": 90,
     "details": "Advertised as $100 at H-D: the 10,000 points can be redeemed for a $100 H-D gift card.",
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.usbank.com/credit-cards/co-branded-credit-cards.html",
     "https://www.h-dvisa.com/",
     "https://www.h-dvisa.com/credit/harley-davidson-hog-elite-visa-signature-credit.do"
   ],
+  "earn": {
+    "unit": "points",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "notes": "H.O.G. members also earn 2 points per mile ridden, up to 50,000 points per calendar year, after recording odometer readings.",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 5,
+        "channel": "any",
+        "merchants": "H-D dealerships, H-D.com, H-D Museum, Factory Tours, H-D Insurance"
+      },
+      {
+        "category": "gas",
+        "rate": 5,
+        "channel": "any"
+      },
+      {
+        "category": "dining",
+        "rate": 2,
+        "channel": "any",
+        "note": "Restaurants, fast food and bars."
+      },
+      {
+        "category": "hotels",
+        "rate": 2,
+        "channel": "direct",
+        "note": "Hotels and other lodging, booked directly with the merchant, not a booking site."
+      }
+    ]
+  },
   "benefits": [
     {
       "id": "hog-membership-credit",

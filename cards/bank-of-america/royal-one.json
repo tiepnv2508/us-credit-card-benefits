@@ -10,11 +10,44 @@
   "afWaivedFirstYear": false,
   "discontinued": false,
   "url": "https://www.bankofamerica.com/credit-cards/products/royal-one-credit-card/",
-  "lastVerified": "2026-10-20",
+  "imageUrl": "https://www.bankofamerica.com/content/images/ContextualSiteGraphics/CreditCardArt/en_US/Approved_PCM/ragu-sigcm-v-250.png",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.bankofamerica.com/credit-cards/products/royal-one-credit-card/",
-    "https://newsroom.bankofamerica.com/content/newsroom/press-releases/2026/03/royal-caribbean-group-enhances-travel-loyalty--partners-with-ban.html"
+    "https://newsroom.bankofamerica.com/content/newsroom/press-releases/2026/03/royal-caribbean-group-enhances-travel-loyalty--partners-with-ban.html",
+    "https://www.bankofamerica.com/credit-cards/terms-and-conditions/?campaignid=4081180&productoffercode=E3&locale=en_US"
   ],
+  "earn": {
+    "unit": "points",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 3,
+        "channel": "any",
+        "merchants": "Royal Caribbean, Celebrity Cruises and Silversea",
+        "note": "The cruise line or ship must be the merchant on the statement."
+      },
+      {
+        "category": "groceries",
+        "rate": 2,
+        "channel": "any",
+        "note": "Supermarkets, bakeries, specialty food stores; superstores and drug stores excluded."
+      },
+      {
+        "category": "gas",
+        "rate": 2,
+        "channel": "any",
+        "note": "Service stations, fuel dispensers, marinas, fuel dealers."
+      },
+      {
+        "category": "ev_charging",
+        "rate": 2,
+        "channel": "any"
+      }
+    ]
+  },
   "benefits": [
     {
       "id": "anniversary-reward",
@@ -33,12 +66,27 @@
       "matchKeywords": [],
       "matchVerified": false,
       "notes": "$100 cruise discount each year after $10,000 in purchases in the cardmember year."
+    },
+    {
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "id": "priority-boarding",
+      "name": "Priority boarding",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "notes": "Royal ONE priority boarding lane on boarding day for the cardholder and guests on the same reservation, on participating Royal Caribbean Group sailings."
     }
   ],
   "signupBonus": {
     "amount": 30000,
     "spend": 1500,
     "days": 90,
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   }
 }

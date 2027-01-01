@@ -1,0 +1,43 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "barclays-gm-business",
+  "name": "GM Business",
+  "issuer": "BARCLAYS",
+  "network": "mastercard",
+  "isBusiness": true,
+  "currency": "GM_BUSINESS",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://cards.barclaycardus.com/banking/credit-card/general-motors/mastercard-mastercard-business/co-brand-partner-site/ec2b687f-9a16-4f4a-a367-59d5f8892abb/",
+  "notes": "Earns GM Business Card Points, which are separate from GM Rewards points and redeem at GM dealers only.",
+  "imageUrl": "https://cards.barclaycardus.com/content/dam/bcuspublic/card-plastic/card-front/GMB_CD_Flat_Card_Art_230x157.png",
+  "signupBonus": {
+    "amount": 100000,
+    "spend": 5000,
+    "days": 150,
+    "asOf": "2027-01-01"
+  },
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://cards.barclaycardus.com/banking/credit-card/general-motors/mastercard-mastercard-business/co-brand-partner-site/ec2b687f-9a16-4f4a-a367-59d5f8892abb/",
+    "https://cards.barclaycardus.com/banking/cards/",
+    "https://www.barclaycardus.com/applycontent/TnCs.jsp?tc47372"
+  ],
+  "earn": {
+    "unit": "points",
+    "baseRate": 3,
+    "lastVerified": "2027-01-01",
+    "notes": "Bonus rates may not apply via mobile/wireless card readers, mobile or digital wallets, marketplaces/resellers or third-party payment accounts.",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 7,
+        "channel": "any",
+        "merchants": "Eligible GM purchases (dealers, GM sites, OnStar, SiriusXM, GM Insurance)",
+        "note": "New or certified pre-owned vehicles, Certified Service, parts and accessories at GM dealers/sites, OnStar, SiriusXM, GM Energy, GM Insurance."
+      }
+    ]
+  },
+  "benefits": []
+}

@@ -15,17 +15,49 @@
     "spend": 4000,
     "days": 90,
     "details": "Also requires paying the annual fee in the first 90 days.",
-    "asOf": "2026-12-01",
-    "source": "https://frequentmiler.com/best-credit-card-offers/"
+    "asOf": "2027-01-01",
+    "source": "https://www.barclaycardus.com/applycontent/TnCs.jsp?tc47642"
   },
   "legacyIds": [
     "9cbc127f6a0a485b64a7ddb5ed52d931"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://thepointsguy.com/credit-cards/reviews/hawaiian-airlines-business-card-review/",
-    "https://finance.yahoo.com/personal-finance/credit-cards/review/hawaiian-airlines-world-elite-business-mastercard-184551949.html"
+    "https://cards.barclaycardus.com/banking/credit-card/hawaiian-airlines/combo-app/hawaiian-bha-boh---combo-app/",
+    "https://www.barclaycardus.com/applycontent/TnCs.jsp?tc47642"
   ],
+  "earn": {
+    "unit": "points",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "notes": "Bonus rates may not apply via mobile/wireless card readers, mobile or digital wallets, marketplaces/resellers or third-party payment accounts.",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 3,
+        "channel": "direct",
+        "merchants": "Hawaiian Airlines and Alaska Airlines",
+        "note": "Excludes inflight duty free and purchases through third-party sellers."
+      },
+      {
+        "category": "gas",
+        "rate": 2,
+        "channel": "any",
+        "note": "Fuel dispensers and service stations."
+      },
+      {
+        "category": "office_supplies",
+        "rate": 2,
+        "channel": "any"
+      },
+      {
+        "category": "dining",
+        "rate": 2,
+        "channel": "any",
+        "note": "Restaurants, bars and fast food."
+      }
+    ]
+  },
   "benefits": [
     {
       "id": "annual-spend-bonus",

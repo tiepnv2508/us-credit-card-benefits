@@ -16,17 +16,44 @@
     "spend": 5000,
     "days": 90,
     "details": "Also requires paying the annual fee in full within the first 90 days.",
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "c7698b8b99a60ae3ccdd4d880ff5fe68"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://cards.barclaycardus.com/banking/cards/jetblue-premier-card/",
-    "https://www.nerdwallet.com/credit-cards/news/jetblue-premier-new-perks",
-    "https://upgradedpoints.com/news/jetblue-premier-card-adds-perks-2026/"
+    "https://www.jetblue.com/trueblue/credit-cards/jetblue-card-comparison",
+    "https://www.barclaycardus.com/applycontent/TnCs.jsp?tc48905"
   ],
+  "earn": {
+    "unit": "points",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "notes": "Bonus rates may not apply via mobile/wireless card readers, mobile or digital wallets, marketplaces/resellers or third-party payment accounts.",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 6,
+        "channel": "direct",
+        "merchants": "JetBlue, JetBlue Vacations and TrueBlue Travel (truebluetravel.com)",
+        "note": "Billed by JetBlue/JetBlue Vacations via their own channels; buying points excluded. TrueBlue Travel excludes pay-later hotels, insurance and fees."
+      },
+      {
+        "category": "dining",
+        "rate": 2,
+        "channel": "any",
+        "note": "Restaurants, bars and fast food."
+      },
+      {
+        "category": "groceries",
+        "rate": 2,
+        "channel": "any",
+        "note": "Grocery stores and supermarkets; Target and Walmart generally don't qualify."
+      }
+    ]
+  },
   "benefits": [
     {
       "id": "trueblue-travel-credit",
@@ -129,6 +156,96 @@
       "matchKeywords": [],
       "matchVerified": false,
       "notes": "Second companion pass worth up to $1,500, applied as a statement credit after travel, earned after $75,000 total eligible purchases in a calendar year."
+    },
+    {
+      "id": "free-checked-bag",
+      "name": "Free first checked bag",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "First checked bag free for the cardmember and up to 3 companions on the same reservation; JetBlue-operated flights, ticket bought with the card, TrueBlue number entered at booking."
+    },
+    {
+      "id": "group-3-boarding",
+      "name": "Group 3 boarding",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Early (Group 3) boarding for the cardmember and up to 4 companions on the same JetBlue reservation."
+    },
+    {
+      "id": "inflight-savings",
+      "name": "50% back on inflight food and drinks",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "50% statement credit on eligible food and drink purchases on JetBlue-operated flights."
+    },
+    {
+      "id": "award-flight-rebate",
+      "name": "15% points back on award flights",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "bonus",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "15% of TrueBlue points redeemed for a flight return as a bonus after travel; no annual maximum."
+    },
+    {
+      "id": "priority-pass",
+      "name": "Priority Pass Select",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "lounge",
+      "inApp": false,
+      "enrollmentRequired": true,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Unlimited lounge visits for the primary cardmember and authorized users, with 1 guest each. Activate online before the first visit."
+    },
+    {
+      "id": "bluehouse-access",
+      "name": "BlueHouse lounge access",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "lounge",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Complimentary BlueHouse lounge access with 1 guest on eligible same-day JetBlue fares, subject to capacity."
     }
   ]
 }

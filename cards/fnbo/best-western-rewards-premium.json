@@ -16,19 +16,42 @@
     "spend": 3000,
     "days": 90,
     "details": "As high as 80,000; your offer may be lower. The issuer says only \"qualifying spend\"; $3,000 is what Frequent Miler last saw.",
-    "asOf": "2026-12-01",
+    "asOf": "2027-01-01",
     "source": "https://frequentmiler.com/best-credit-card-offers/"
   },
   "legacyIds": [
     "cf10cfcfab787460b24ecbf8b76f7bdc"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://upgradedpoints.com/credit-cards/best-western-rewards-premium-visa-signature-card/",
     "https://awardwallet.com/credit-cards/hotels/best-western-credit-cards/",
     "https://www.bestwestern.com/en_US/offers/hotel-discounts/best-western-rewards-visa.html",
     "https://www.mercurycards.com/cdn/cms/partners/bestwestern/BW1RewardsProgramRules.pdf"
   ],
+  "earn": {
+    "unit": "points",
+    "baseRate": 2,
+    "lastVerified": "2027-01-01",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 10,
+        "channel": "direct",
+        "merchants": "Best Western hotels"
+      },
+      {
+        "category": "gas",
+        "rate": 4,
+        "channel": "any"
+      },
+      {
+        "category": "groceries",
+        "rate": 4,
+        "channel": "any"
+      }
+    ]
+  },
   "benefits": [
     {
       "id": "anniversary-free-night",
@@ -61,6 +84,21 @@
       "matchKeywords": [],
       "matchVerified": false,
       "notes": "Second free night award after $10,000 in net purchases in the cardmember year (after the annual fee is paid). The relaunched Visa Signature card is issued by First Bank & Trust and serviced by Mercury Financial."
+    },
+    {
+      "id": "platinum-elite-status",
+      "name": "Platinum Elite status",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "hotel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Automatic Best Western Rewards Platinum Elite status while the account is open and in good standing (allow 30 days after account opening)."
     }
   ]
 }

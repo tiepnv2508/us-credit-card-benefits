@@ -1,0 +1,72 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "usbank-state-farm-premier-cash-rewards",
+  "name": "State Farm Premier Cash Rewards",
+  "issuer": "US_BANK",
+  "network": "visa",
+  "isBusiness": false,
+  "currency": "USD",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://alliance.usbank.com/en-us/statefarm/credit-cards/premier-cash-rewards-visa-signature-credit-card.html",
+  "imageUrl": "https://www.usbank.com/content/dam/usbank/en/images/illustrations/card-art/credit-cards/state-farm-premier-cash-rewards-credit-card.webp",
+  "signupBonus": {
+    "amount": 150,
+    "spend": 500,
+    "days": 90,
+    "asOf": "2027-01-01"
+  },
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://alliance.usbank.com/en-us/statefarm/credit-cards/premier-cash-rewards-visa-signature-credit-card.html",
+    "https://www.usbank.com/credit-cards/co-branded-credit-cards.html",
+    "https://alliance.usbank.com/en-us/statefarm/credit-cards.html"
+  ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "rates": [
+      {
+        "category": "other",
+        "rate": 3,
+        "channel": "any",
+        "merchants": "Insurance premium payments",
+        "cap": {
+          "amount": 4000,
+          "period": "year"
+        },
+        "note": "First $4,000 a year (January through December statements), then 1%."
+      },
+      {
+        "category": "gas",
+        "rate": 2,
+        "channel": "any"
+      },
+      {
+        "category": "ev_charging",
+        "rate": 2,
+        "channel": "any"
+      },
+      {
+        "category": "dining",
+        "rate": 2,
+        "channel": "any",
+        "note": "Restaurants, fast food, bars and food delivery services."
+      },
+      {
+        "category": "groceries",
+        "rate": 2,
+        "channel": "any",
+        "note": "Discount/retail stores that sell groceries may not qualify."
+      },
+      {
+        "category": "drugstores",
+        "rate": 2,
+        "channel": "any"
+      }
+    ]
+  },
+  "benefits": []
+}

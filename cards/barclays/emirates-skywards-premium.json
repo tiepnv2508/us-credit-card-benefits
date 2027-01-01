@@ -15,15 +15,47 @@
     "amount": 50000,
     "spend": 3000,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "990a75f557890d22402183b20a8fe09d"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://cards.barclaycardus.com/banking/cards/emirates-skywards-premium-world-elite-mastercard/"
+    "https://cards.barclaycardus.com/banking/cards/emirates-skywards-premium-world-elite-mastercard/",
+    "https://cards.barclaycardus.com/banking/credit-card/emirates/banner/prequal/519b8db5-52d6-40c8-bac6-fbfa53677643/",
+    "https://www.barclaycardus.com/applycontent/TnCs.jsp?tc48261"
   ],
+  "earn": {
+    "unit": "miles",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "notes": "Bonus rates may not apply via mobile/wireless card readers, mobile or digital wallets, marketplaces/resellers or third-party payment accounts.",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 3,
+        "channel": "direct",
+        "merchants": "Emirates",
+        "note": "emirates.com or an Emirates sales office; inflight purchases excluded."
+      },
+      {
+        "category": "flights",
+        "rate": 2,
+        "channel": "any"
+      },
+      {
+        "category": "hotels",
+        "rate": 2,
+        "channel": "any"
+      },
+      {
+        "category": "car_rental",
+        "rate": 2,
+        "channel": "any"
+      }
+    ]
+  },
   "benefits": [
     {
       "id": "global-entry-precheck",
@@ -31,7 +63,7 @@
       "type": "credit",
       "value": 120,
       "frequency": "custom",
-      "intervalMonths": 60,
+      "intervalMonths": 48,
       "alignment": "anniversary",
       "category": "security",
       "inApp": false,
@@ -42,7 +74,7 @@
         "tsa"
       ],
       "matchVerified": false,
-      "notes": "One Global Entry or TSA PreCheck application fee (up to $120) every five years, per Barclays terms."
+      "notes": "Up to $120 statement credit for a Global Entry or TSA PreCheck application fee; eligibility resets 4 years after the prior transaction."
     },
     {
       "id": "anniversary-miles",
@@ -61,6 +93,36 @@
       "matchKeywords": [],
       "matchVerified": false,
       "notes": "10,000 Skywards Miles each cardmembership year after spending $30,000 on purchases."
+    },
+    {
+      "id": "skywards-status",
+      "name": "Emirates Skywards Gold / Silver status",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Skywards Gold for the first year from account opening. Later years: Gold again after $40,000 in purchases in the cardmembership year, otherwise Silver while the card is open."
+    },
+    {
+      "id": "priority-pass",
+      "name": "Priority Pass Select",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "lounge",
+      "inApp": false,
+      "enrollmentRequired": true,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Unlimited lounge visits for the primary cardmember, authorized users and their guests. Activate online before the first visit."
     }
   ]
 }

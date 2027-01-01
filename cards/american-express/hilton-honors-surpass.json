@@ -7,7 +7,7 @@
   "isBusiness": false,
   "currency": "HILTON",
   "annualFee": 150,
-  "afWaivedFirstYear": true,
+  "afWaivedFirstYear": false,
   "discontinued": false,
   "url": "https://www.hilton.com/en/hilton-honors/credit-cards/",
   "imageUrl": "https://icm.aexp-static.com/Internet/Acquisition/US_en/AppContent/OneSite/category/cardarts/hilton-honors-surpass.png",
@@ -16,12 +16,12 @@
     "spend": 3000,
     "days": 180,
     "details": "Plus a Free Night Reward. Limited-time offer, ends 1/13/27.",
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "f6c6aa50b533b758df7be5151d805571"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.hilton.com/en/hilton-honors/credit-cards/",
     "https://upgradedpoints.com/news/hilton-honors-aspire-surpass-card-changes/",
@@ -31,7 +31,7 @@
   "earn": {
     "unit": "points",
     "baseRate": 3,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "brand",
@@ -77,7 +77,7 @@
       "alignment": "calendar",
       "category": "hotel",
       "inApp": false,
-      "enrollmentRequired": true,
+      "enrollmentRequired": false,
       "matchKeywords": [
         "hilton"
       ],

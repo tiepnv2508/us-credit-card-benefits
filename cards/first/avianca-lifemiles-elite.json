@@ -9,16 +9,61 @@
   "annualFee": 249,
   "afWaivedFirstYear": false,
   "discontinued": false,
-  "url": "https://www.lifemiles.com/discover/landing-page/avianca-lifemiles-creditcard",
+  "url": "https://lifemiles.cardless.com/compare",
   "legacyIds": [
     "0bcc80cc6922e7c7d89e9c9b2efcd9e1"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.cardless.com/cards/avianca/lifemiles-elite",
-    "https://upgradedpoints.com/credit-cards/reviews/avianca-lifemiles-american-express-elite-card/"
+    "https://upgradedpoints.com/credit-cards/reviews/avianca-lifemiles-american-express-elite-card/",
+    "https://lifemiles.cardless.com/compare",
+    "https://legal.cardless.com/offer_terms/avianca_elite/default/offer_terms.pdf",
+    "https://legal.cardless.com/schumer/premium-249-avianca/rates_and_fees.pdf",
+    "https://www.lifemiles.com/landing/partners/airline/AV-elite"
   ],
+  "earn": {
+    "unit": "miles",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "notes": "With the included LifeMiles+ Lite membership, miles earned are doubled up to 1,000 extra miles per statement cycle (not included in these rates).",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 3,
+        "channel": "direct",
+        "merchants": "Avianca and LifeMiles",
+        "note": "Some on-board purchases, gift cards, vacation packages and miles purchases may earn 1X."
+      },
+      {
+        "category": "dining",
+        "rate": 2,
+        "channel": "any"
+      },
+      {
+        "category": "travel",
+        "rate": 2,
+        "channel": "any",
+        "note": "Airlines, hotels, car rentals, cruises, rail, buses, transit, taxis, travel agencies and tour operators, by merchant code."
+      }
+    ]
+  },
   "benefits": [
+    {
+      "id": "silver-status",
+      "name": "LifeMiles Silver status",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Automatic LifeMiles Silver elite status while the card is open and in good standing, including an additional checked bag, lounge access, premium seat selection, priority check-in and boarding and 30% bonus miles."
+    },
     {
       "id": "lifemiles-plus-miles",
       "name": "LifeMiles+ monthly miles",
@@ -32,7 +77,7 @@
       "autoApplied": true,
       "matchKeywords": [],
       "matchVerified": false,
-      "notes": "Complimentary LifeMiles+ membership: 500 miles per month (up to 6,000 per year)."
+      "notes": "Complimentary LifeMiles+ Lite membership: 500 miles per month (up to 6,000 per year). Also 10% miles back on Star Alliance award flights, up to 25% off avianca award flights, and doubled card miles up to 1,000 extra per statement cycle."
     },
     {
       "id": "lounge-passes",
@@ -60,7 +105,7 @@
       "enrollmentRequired": false,
       "matchKeywords": [],
       "matchVerified": false,
-      "notes": "Via Silver status: 6 upgrades to business class in the Americas per year (subject to availability; not on basic/light fares)."
+      "notes": "Via Silver status: 6 upgrades to business class in the Americas per year, plus 2 on domestic routes (subject to availability; not on basic/light fares)."
     }
   ],
   "signupBonus": {
@@ -68,6 +113,6 @@
     "spend": 4500,
     "days": 90,
     "details": "Plus 40,000 miles after $25,000 in purchases in the first 365 days.",
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   }
 }

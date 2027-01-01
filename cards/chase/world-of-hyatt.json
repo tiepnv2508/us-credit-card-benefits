@@ -11,10 +11,17 @@
   "discontinued": false,
   "url": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
   "imageUrl": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/world_of_hyatt_card.png",
+  "signupBonus": {
+    "amount": 30000,
+    "spend": 3000,
+    "days": 90,
+    "asOf": "2027-01-01",
+    "details": "Up to 60,000 total: plus up to 30,000 more by earning 2 points total per $1 on purchases that normally earn 1, on up to $15,000 in the first 6 months."
+  },
   "legacyIds": [
     "d378a38b56d4c9bd5e1ad184a6ce84f0"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
     "https://www.instacart.com/p/chase-cobrands",
@@ -23,7 +30,7 @@
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "brand",

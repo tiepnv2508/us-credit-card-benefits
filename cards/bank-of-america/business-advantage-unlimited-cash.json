@@ -16,14 +16,22 @@
     "spend": 5000,
     "days": 90,
     "details": "Online offer.",
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "a99aa675065459b90144275ac18d9ab1"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://business.bankofamerica.com/en/credit-cards/business-advantage-unlimited-cash-rewards"
+    "https://business.bankofamerica.com/en/credit-cards/business-advantage-unlimited-cash-rewards",
+    "https://www.bankofamerica.com/smallbusiness/credit-cards/terms-and-conditions/?campaignid=4078727&productoffercode=7B&locale=en_US"
   ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 1.5,
+    "lastVerified": "2027-01-01",
+    "notes": "Unlimited 1.5% on all purchases, no cap. Preferred Rewards for Business members (with a BofA business checking account) earn 25%/50%/75% more by tier (Gold/Platinum/Platinum Honors).",
+    "rates": []
+  },
   "benefits": []
 }

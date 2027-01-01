@@ -48,6 +48,10 @@ export function expectations(card) {
   return { amount, spend: sb.spend > 0 ? forms(sb.spend, true) : null };
 }
 
+// A site's own outage notice, rendered like a normal page (Barclays serves
+// it with HTTP 403). It says nothing about the offer.
+const OUTAGE = /website is currently unavailable/i;
+
 const has = (text, list) => list.some((f) => text.toLowerCase().includes(f.toLowerCase()));
 
 function misses(text, want) {
@@ -75,6 +79,7 @@ async function check(card) {
   if (dom.html) {
     const missing = misses(flatten(dom.html), want);
     if (!missing.length) return {};
+    if (OUTAGE.test(flatten(dom.html))) return { why: `${raw.why ?? 'rendered'}; the site says it is currently unavailable` };
     // Amex business pages fill the offer box from their own API after
     // load; a DOM dump shows "Offer loading" however long it waits. Watch
     // the live page until the numbers appear. If the placeholder is still

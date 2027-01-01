@@ -12,16 +12,15 @@
   "url": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
   "imageUrl": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/swa_premier_card.png",
   "signupBonus": {
-    "amount": 85000,
-    "spend": 2000,
+    "amount": 55000,
+    "spend": 1500,
     "days": 90,
-    "details": "Limited-time offer.",
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "76e73a4afe8dfc1f8f1be1e345d7eca8"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
     "https://www.instacart.com/p/chase-southwest-airlines",
@@ -31,7 +30,8 @@
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
+    "notes": "Also earns 1 Tier Qualifying Point (TQP) toward Rapid Rewards tier status per $1 in purchases from 1/1/2027.",
     "rates": [
       {
         "category": "brand",
@@ -240,7 +240,7 @@
         "window": "calendar"
       },
       "endDate": "2026-12-31",
-      "notes": "1,500 tier qualifying points toward A-List / A-List Preferred for each $5,000 in purchases in the year (year runs to the December statement). Chase lists it through 12/31/2026. (The application page shows it without an end date.)"
+      "notes": "Ended 12/31/2026: 1,500 tier qualifying points (TQPs) toward Rapid Rewards status for each $5,000 in purchases posted by then. Replaced from 1/1/2027 by 1 TQP per $1 in purchases, with no threshold."
     }
   ]
 }

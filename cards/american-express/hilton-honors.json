@@ -16,12 +16,12 @@
     "spend": 2000,
     "days": 180,
     "details": "Plus a Free Night Reward. Limited-time offer, ends 1/13/27.",
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "0710239dc6fbd92077bce7118572e217"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.hilton.com/en/hilton-honors/credit-cards/",
     "https://www.americanexpress.com/us/credit-cards/card/hilton-honors/",
@@ -30,7 +30,7 @@
   "earn": {
     "unit": "points",
     "baseRate": 3,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "brand",

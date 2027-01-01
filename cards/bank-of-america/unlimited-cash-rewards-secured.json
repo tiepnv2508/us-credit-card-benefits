@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "boa-unlimited-cash-rewards-secured",
+  "name": "Unlimited Cash Rewards Secured",
+  "issuer": "BANK_OF_AMERICA",
+  "network": "visa",
+  "isBusiness": false,
+  "currency": "USD",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-secured-credit-card/",
+  "notes": "Secured card: $200 minimum security deposit (maximum $5,000).",
+  "imageUrl": "https://www.bankofamerica.com/content/images/ContextualSiteGraphics/CreditCardArt/en_US/Approved_PCM/bofa_cshcm_v_sky_250.png",
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-secured-credit-card/",
+    "https://www.bankofamerica.com/credit-cards/terms-and-conditions/?campaignid=4081896&productoffercode=9J&locale=en_US",
+    "https://www.bankofamerica.com/credit-cards/"
+  ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 1.5,
+    "lastVerified": "2027-01-01",
+    "notes": "Unlimited 1.5% on all purchases, no categories or caps. BofA Rewards members earn 10%–75% more cash back on every purchase (relationship bonus by tier); base rates shown.",
+    "rates": []
+  },
+  "benefits": []
+}

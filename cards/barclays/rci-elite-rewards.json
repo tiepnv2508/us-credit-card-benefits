@@ -1,0 +1,94 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "barclays-rci-elite-rewards",
+  "name": "RCI Elite Rewards",
+  "issuer": "BARCLAYS",
+  "network": "mastercard",
+  "isBusiness": false,
+  "currency": "RCI",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://cards.barclaycardus.com/banking/credit-card/rci/mastercard-world/co-brand-partner-site/745e7451-1234-4286-8693-477934bcbb8d/",
+  "imageUrl": "https://cards.barclaycardus.com/content/dam/bcuspublic/card-plastic/card-front/RCI_CD_card_RCI_PM_WM_Flat_230x157.png",
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://cards.barclaycardus.com/banking/credit-card/rci/mastercard-world/co-brand-partner-site/745e7451-1234-4286-8693-477934bcbb8d/",
+    "https://cards.barclaycardus.com/banking/cards/",
+    "https://www.barclaycardus.com/applycontent/TnCs.jsp?tc48576"
+  ],
+  "earn": {
+    "unit": "points",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "notes": "Bonus rates may not apply via mobile/wireless card readers, mobile or digital wallets, marketplaces/resellers or third-party payment accounts.",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 5,
+        "channel": "any",
+        "merchants": "Eligible RCI products and services",
+        "note": "Excludes RCI Travel, RCI Cruise, lifestyle benefits and experiential vacation purchases."
+      },
+      {
+        "category": "travel",
+        "rate": 2,
+        "channel": "any",
+        "note": "Airlines, hotels, timeshares, campgrounds, car rental, cruises, travel agencies, trains, buses, taxis, ferries. Resort maintenance fees earn 1X."
+      },
+      {
+        "category": "gas",
+        "rate": 2,
+        "channel": "any",
+        "note": "Part of the 2X travel, gas, EV charging and rideshare category."
+      },
+      {
+        "category": "ev_charging",
+        "rate": 2,
+        "channel": "any",
+        "note": "Part of the 2X travel, gas, EV charging and rideshare category."
+      },
+      {
+        "category": "rideshare",
+        "rate": 2,
+        "channel": "any",
+        "note": "Part of the 2X travel, gas, EV charging and rideshare category."
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "id": "rci-vacation-credit",
+      "name": "$250 RCI vacation credit",
+      "type": "perk",
+      "value": 250,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "unlockSpend": {
+        "amount": 10000,
+        "window": "calendar"
+      },
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "One $250 RCI Vacation Credit after $10,000 in purchases in the calendar year; toward one stay (up to 7 nights) at select RCI inventory, redeemed through an emailed link."
+    },
+    {
+      "id": "redemption-bonus",
+      "name": "5% back on redemptions",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "bonus",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "5% of rewards redeemed come back as a bonus toward the next redemption, every time."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "boa-customized-cash-rewards-student",
+  "name": "Customized Cash Rewards Student",
+  "issuer": "BANK_OF_AMERICA",
+  "network": "visa",
+  "isBusiness": false,
+  "currency": "USD",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.bankofamerica.com/credit-cards/products/student-cash-back-credit-card/",
+  "notes": "For students.",
+  "signupBonus": {
+    "amount": 200,
+    "spend": 1000,
+    "days": 90,
+    "details": "Online cash rewards bonus.",
+    "asOf": "2027-01-01"
+  },
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://www.bankofamerica.com/credit-cards/products/student-cash-back-credit-card/",
+    "https://www.bankofamerica.com/credit-cards/terms-and-conditions/?campaignid=4079543&productoffercode=V7&locale=en_US",
+    "https://www.bankofamerica.com/credit-cards/"
+  ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "notes": "3% choice and 2% grocery/wholesale share one $2,500 quarterly cap, then 1%. New accounts: extra 3% on the choice category for 365 days (6% total, same cap). BofA Rewards members earn a 10%–75% bonus (not on the first-year bonus).",
+    "rates": [
+      {
+        "category": "chosen_category",
+        "rate": 3,
+        "channel": "any",
+        "merchants": "One of: gas/EV charging (default), online shopping, dining, travel, drug stores, home improvement/furnishings",
+        "cap": {
+          "amount": 2500,
+          "period": "quarter"
+        },
+        "note": "Change once per calendar month in Online/Mobile Banking. Online shopping incl. cable, internet, phone plans, streaming (online/app only). Cap shared with 2% grocery/wholesale."
+      },
+      {
+        "category": "groceries",
+        "rate": 2,
+        "channel": "any",
+        "cap": {
+          "amount": 2500,
+          "period": "quarter"
+        },
+        "note": "Grocery stores, supermarkets, meat/seafood, dairy, candy stores, bakeries; excludes superstores. $2,500 cap shared with choice category and wholesale clubs."
+      },
+      {
+        "category": "wholesale_clubs",
+        "rate": 2,
+        "channel": "any",
+        "cap": {
+          "amount": 2500,
+          "period": "quarter"
+        },
+        "note": "$2,500 quarterly cap shared with the choice category and grocery stores."
+      }
+    ]
+  },
+  "benefits": []
+}

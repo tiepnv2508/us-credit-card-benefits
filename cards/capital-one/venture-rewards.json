@@ -3,7 +3,7 @@
   "id": "capitalone-venture-rewards",
   "name": "Venture Rewards",
   "issuer": "CAPITAL_ONE",
-  "network": "visa",
+  "network": "mastercard",
   "isBusiness": false,
   "currency": "CAPITAL_ONE",
   "annualFee": 95,
@@ -15,26 +15,25 @@
     "amount": 75000,
     "spend": 4000,
     "days": 90,
-    "details": "Limited-time offer. Plus $300 to use on hotel and vacation rental bookings through Capital One Travel in the first cardholder year.",
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "4a7a8036e514f187ca7c41b31925251e"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.capitalone.com/credit-cards/venture/"
   ],
   "earn": {
     "unit": "miles",
     "baseRate": 2,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "hotels",
         "rate": 5,
         "channel": "issuer_portal",
-        "note": "Also vacation rentals. Capital One Travel only."
+        "note": "Also vacation rentals and activities. Capital One Travel only."
       },
       {
         "category": "car_rental",
@@ -47,7 +46,7 @@
         "rate": 5,
         "channel": "issuer_portal",
         "merchants": "Capital One Entertainment purchases only",
-        "note": "Tickets bought on the Capital One Entertainment platform only; Capital One Hall/Arena ticketing excluded."
+        "note": "Tickets bought on the Capital One Entertainment platform only; cardholder-exclusive pre-sale tickets and Capital One Hall/Arena ticketing excluded."
       }
     ]
   },

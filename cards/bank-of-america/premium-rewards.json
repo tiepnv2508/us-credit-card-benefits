@@ -15,12 +15,12 @@
     "amount": 60000,
     "spend": 4000,
     "days": 90,
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "eb8bc1a6f86dc471aa0deeca619fbf59"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.bankofamerica.com/credit-cards/products/premium-rewards-credit-card/",
     "https://onemileatatime.com/guides/premium-rewards-card-airline-credit/",
@@ -29,7 +29,7 @@
   "earn": {
     "unit": "points",
     "baseRate": 1.5,
-    "lastVerified": "2026-11-11",
+    "lastVerified": "2027-01-01",
     "notes": "Travel and dining are one unlimited 2X category. BofA Rewards members earn 10%–75% more points on every purchase (relationship bonus by tier); base rates shown.",
     "rates": [
       {

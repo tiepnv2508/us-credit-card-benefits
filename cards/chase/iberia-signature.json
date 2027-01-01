@@ -15,12 +15,12 @@
     "amount": 75000,
     "spend": 5000,
     "days": 90,
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "60c2e7b4bc2e526bf38dac5be5f4433c"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://creditcards.chase.com/travel-credit-cards/avios/iberia",
     "https://www.instacart.com/p/chase-cobrands",
@@ -29,7 +29,7 @@
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "brand",
@@ -63,7 +63,7 @@
       },
       "matchKeywords": [],
       "matchVerified": false,
-      "notes": "$1,000 discount voucher (two tickets on the same Iberia flight) after $30,000 in purchases in a calendar year. Shown on the Chase cardmember page (creditcards.chase.com/avios/iberia); no longer listed on the application page as of 2026-12-01."
+      "notes": "$1,000 discount voucher (two tickets on the same Iberia flight) after $30,000 in purchases in a calendar year. Shown on the Chase cardmember page (creditcards.chase.com/avios/iberia); no longer listed on the application page as of 2027-01-01."
     },
     {
       "id": "anniversary-avios",

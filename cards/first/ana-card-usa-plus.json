@@ -2,21 +2,106 @@
   "$schema": "../../schema/card.schema.json",
   "id": "first-ana-card-usa-plus",
   "name": "ANA Card USA Plus",
-  "issuer": "FIRST",
+  "issuer": "FNBO",
   "network": "visa",
-  "isBusiness": true,
+  "isBusiness": false,
   "currency": "ANA",
   "annualFee": 85,
-  "afWaivedFirstYear": true,
+  "afWaivedFirstYear": false,
   "discontinued": false,
-  "url": "https://www.anacardusa.com/en/",
+  "url": "https://www.anacardusa.com/en/new-enrollment-oct2026/",
   "imageUrl": "https://www.anacardusa.com/wp-content/uploads/2025/02/card-new.png",
+  "signupBonus": {
+    "amount": 15000,
+    "spend": 7000,
+    "days": 90,
+    "details": "10,000 miles after $7,000 in the first 3 billing cycles, plus 5,000 miles after the first purchase. Campaign code ACUP26B is required; apply by 2/28/2027. New cardmembers can also get an $85 e-gift card for flying ANA from North America to Japan.",
+    "asOf": "2027-01-01"
+  },
   "legacyIds": [
     "0b3a9849575c68ce5cbf31aad08f015e"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://www.anacardusa.com/en/"
+    "https://www.anacardusa.com/en/",
+    "https://www.anacardusa.com/en/benefits/",
+    "https://www.anacardusa.com/en/new-enrollment-oct2026/",
+    "https://www.firstbankcard.com/lynx/#/soct/K4L5YMT6Q53DK"
   ],
-  "benefits": []
+  "earn": {
+    "unit": "miles",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 2,
+        "channel": "direct",
+        "merchants": "ANA flight tickets",
+        "note": "Tickets bought directly from ANA; third-party sellers earn 1X."
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "id": "flight-bonus-miles",
+      "name": "25% ANA flight bonus miles",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "25% bonus miles on ANA Group flights for regular ANA Mileage Club members; ANA Diamond, Platinum and Bronze members get +5% instead. Applies even if the ticket was not bought with the card. Primary cardholder only."
+    },
+    {
+      "id": "priority-check-in",
+      "name": "ANA priority check-in",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Show the card at the Business Class counter for ANA-operated international flights."
+    },
+    {
+      "id": "ana-shopping-discounts",
+      "name": "ANA duty-free & shop discounts",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "shopping",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "10% off ANA in-flight purchases and selected items at ANA duty-free shops, and 5% off at ANA FESTA airport shops in Japan, when you show or pay with the card."
+    },
+    {
+      "id": "ana-hotel-discount",
+      "name": "ANA hotel discount",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "hotel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "5% off the Best Flexible Rate at IHG ANA Hotels Group Japan for the primary cardholder when booked direct, with free breakfast and a welcome drink at ANA hotels. Mention the card when booking and pay with it or cash."
+    }
+  ]
 }

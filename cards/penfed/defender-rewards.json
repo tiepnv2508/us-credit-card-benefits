@@ -1,0 +1,81 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "penfed-defender-rewards",
+  "name": "Defender Rewards",
+  "issuer": "PENFED",
+  "network": "visa",
+  "isBusiness": false,
+  "currency": "PENFED",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.penfed.org/credit-cards/defender-rewards-visa",
+  "signupBonus": {
+    "amount": 15000,
+    "spend": 1500,
+    "days": 90,
+    "asOf": "2027-01-01"
+  },
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://www.penfed.org/credit-cards/defender-rewards-visa",
+    "https://www.penfed.org/credit-cards"
+  ],
+  "earn": {
+    "unit": "points",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "rates": [
+      {
+        "category": "gas",
+        "rate": 5,
+        "channel": "any",
+        "note": "Paid at the pump. Fuel for airplanes and boats earns 1X."
+      },
+      {
+        "category": "ev_charging",
+        "rate": 5,
+        "channel": "any"
+      },
+      {
+        "category": "groceries",
+        "rate": 3,
+        "channel": "any",
+        "note": "Supermarkets."
+      },
+      {
+        "category": "dining",
+        "rate": 3,
+        "channel": "any"
+      },
+      {
+        "category": "streaming",
+        "rate": 3,
+        "channel": "any",
+        "note": "Also TV, radio and cable."
+      },
+      {
+        "category": "other",
+        "rate": 3,
+        "channel": "any",
+        "merchants": "Sporting goods stores, military exchanges and commissaries"
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "id": "membership-credit",
+      "name": "Military membership dues credit",
+      "type": "perk",
+      "value": 45,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "shopping",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Statement credit matching a single charge of $25 to $45 (capped at $45) for dues or fees at the VFW, American Legion, or the West Point, Air Force Academy or Naval Academy alumni associations. Once per account per year. From the second year you need at least $5,000 in card purchases in the prior year."
+    }
+  ]
+}

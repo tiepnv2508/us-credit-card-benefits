@@ -3,7 +3,7 @@
   "id": "capitalone-spark-1-5-cash-select",
   "name": "Spark 1.5% Cash Select",
   "issuer": "CAPITAL_ONE",
-  "network": "visa",
+  "network": "mastercard",
   "isBusiness": true,
   "currency": "USD",
   "annualFee": 0,
@@ -15,31 +15,39 @@
     "amount": 750,
     "spend": 6000,
     "days": 90,
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "d4955a21df61a45ad86c3d60c58b91fc"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://www.capitalone.com/small-business/credit-cards/spark-cash-select"
+    "https://www.capitalone.com/small-business/credit-cards/spark-cash-select",
+    "https://disclosures.capitalone.com/disclosure.43722.en-US.html"
   ],
   "earn": {
     "unit": "cashback_percent",
     "baseRate": 1.5,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "hotels",
         "rate": 5,
         "channel": "issuer_portal",
-        "note": "Capital One Business Travel only."
+        "note": "Also vacation rentals. Capital One Business Travel only."
       },
       {
         "category": "car_rental",
         "rate": 5,
         "channel": "issuer_portal",
         "note": "Capital One Business Travel only."
+      },
+      {
+        "category": "entertainment",
+        "rate": 5,
+        "channel": "issuer_portal",
+        "merchants": "Capital One Entertainment purchases only",
+        "note": "Tickets bought on the Capital One Entertainment platform only; cardholder-exclusive pre-sale tickets and Capital One Hall/Arena ticketing excluded."
       }
     ]
   },

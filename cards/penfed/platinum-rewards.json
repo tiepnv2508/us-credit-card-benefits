@@ -14,14 +14,50 @@
     "amount": 15000,
     "spend": 1500,
     "days": 90,
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "2743ba5aabdadc15aa6bd046f1b71a5c"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://www.penfed.org/credit-cards/platinum-rewards-visa"
+    "https://www.penfed.org/credit-cards/platinum-rewards-visa",
+    "https://www.penfed.org/credit-cards"
   ],
+  "earn": {
+    "unit": "points",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "rates": [
+      {
+        "category": "gas",
+        "rate": 5,
+        "channel": "any",
+        "note": "Paid at the pump. Fuel for airplanes and boats earns 1X."
+      },
+      {
+        "category": "ev_charging",
+        "rate": 5,
+        "channel": "any"
+      },
+      {
+        "category": "groceries",
+        "rate": 3,
+        "channel": "any",
+        "note": "Supermarkets, including most Target and Walmart locations."
+      },
+      {
+        "category": "dining",
+        "rate": 3,
+        "channel": "any"
+      },
+      {
+        "category": "streaming",
+        "rate": 3,
+        "channel": "any",
+        "note": "Also TV, radio and cable."
+      }
+    ]
+  },
   "benefits": []
 }

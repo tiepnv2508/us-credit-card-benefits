@@ -1,0 +1,66 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "usbank-state-farm-cash-rewards-secured",
+  "name": "State Farm Cash Rewards Secured",
+  "issuer": "US_BANK",
+  "network": "visa",
+  "isBusiness": false,
+  "currency": "USD",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://alliance.usbank.com/en-us/statefarm/credit-cards/cash-rewards-secured-visa-credit-card.html",
+  "notes": "Secured card: needs a refundable security deposit of $300 to $5,000, which sets the credit limit.",
+  "imageUrl": "https://assets.usbank.com/assets/urn:aaid:aem:bcd7f925-c606-4dd9-b669-ce291d866b9c/as/SF-Secured-Card.webp",
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://alliance.usbank.com/en-us/statefarm/credit-cards/cash-rewards-secured-visa-credit-card.html",
+    "https://alliance.usbank.com/en-us/statefarm/credit-cards.html"
+  ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "rates": [
+      {
+        "category": "other",
+        "rate": 3,
+        "channel": "any",
+        "merchants": "Insurance premium payments",
+        "cap": {
+          "amount": 4000,
+          "period": "year"
+        },
+        "note": "First $4,000 a year (January through December statements), then 1%."
+      },
+      {
+        "category": "gas",
+        "rate": 2,
+        "channel": "any"
+      },
+      {
+        "category": "ev_charging",
+        "rate": 2,
+        "channel": "any"
+      },
+      {
+        "category": "dining",
+        "rate": 2,
+        "channel": "any",
+        "note": "Restaurants, fast food, bars and food delivery services."
+      },
+      {
+        "category": "groceries",
+        "rate": 2,
+        "channel": "any",
+        "note": "Discount/retail stores that sell groceries may not qualify."
+      },
+      {
+        "category": "drugstores",
+        "rate": 2,
+        "channel": "any"
+      }
+    ]
+  },
+  "benefits": []
+}

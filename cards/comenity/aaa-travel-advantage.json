@@ -16,14 +16,66 @@
     "spend": 1000,
     "days": 90,
     "details": "Statement credit.",
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "6862ac82f65ac34d31032dbe0cf1e87b"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://www.ace.aaa.com/financial/aaa-credit-card.html"
+    "https://www.ace.aaa.com/financial/aaa-credit-card.html",
+    "https://www.ace.aaa.com/financial/aaa-credit-card/perks.html",
+    "https://d.comenity.net/ac/advantage/common/info/travelrewardstermsandconditions"
   ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "notes": "Hertz rentals booked with Hertz or AAA earn an extra 1%. Cash back expires after 5 years.",
+    "rates": [
+      {
+        "category": "gas",
+        "rate": 5,
+        "channel": "any",
+        "cap": {
+          "amount": 7000,
+          "period": "year"
+        },
+        "note": "Combined cap across gas and EV charging: $350 cash back per calendar year, then 1%."
+      },
+      {
+        "category": "ev_charging",
+        "rate": 5,
+        "channel": "any",
+        "cap": {
+          "amount": 7000,
+          "period": "year"
+        },
+        "note": "Combined cap across gas and EV charging: $350 cash back per calendar year, then 1%."
+      },
+      {
+        "category": "travel",
+        "rate": 3,
+        "channel": "any"
+      },
+      {
+        "category": "dining",
+        "rate": 3,
+        "channel": "any"
+      },
+      {
+        "category": "groceries",
+        "rate": 3,
+        "channel": "any",
+        "note": "Supermarkets and grocery stores; excludes wholesale clubs, superstores and discount stores."
+      },
+      {
+        "category": "brand",
+        "rate": 3,
+        "channel": "any",
+        "merchants": "AAA purchases on AAA.com or at a participating AAA branch"
+      }
+    ]
+  },
   "benefits": []
 }

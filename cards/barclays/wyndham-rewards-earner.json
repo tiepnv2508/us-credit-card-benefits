@@ -15,15 +15,62 @@
     "amount": 45000,
     "spend": 2000,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "6496ff471ffd822105f59ea276547110"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-card/"
+    "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-card/",
+    "https://www.wyndhamrewardscreditcard.com/earner-card/",
+    "https://www.barclaycardus.com/applycontent/TnCs.jsp?tc49156"
   ],
+  "earn": {
+    "unit": "points",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "notes": "Bonus rates may not apply via mobile/wireless card readers, mobile or digital wallets, marketplaces/resellers or third-party payment accounts. Timeshare down payments earn nothing.",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 5,
+        "channel": "any",
+        "merchants": "Participating Hotels by Wyndham, incl. Wyndham Travel Bundles",
+        "note": "Folio purchases; direct booking not required. Excludes Echo Suites, WaterWalk unfurnished suites and non-participating hotels."
+      },
+      {
+        "category": "brand",
+        "rate": 3,
+        "channel": "any",
+        "merchants": "Wyndham Destinations resorts, timeshare maintenance fees and loan payments",
+        "note": "Club Wyndham, WorldMark, Margaritaville Vacation Club, Shell Vacations Club resorts not in the Trademark Collection."
+      },
+      {
+        "category": "dining",
+        "rate": 3,
+        "channel": "any",
+        "note": "Restaurants and fast food."
+      },
+      {
+        "category": "groceries",
+        "rate": 3,
+        "channel": "any",
+        "note": "Excludes Target, Walmart, warehouse clubs, drugstores and discount stores."
+      },
+      {
+        "category": "gas",
+        "rate": 3,
+        "channel": "any",
+        "note": "Fuel dispensers and service stations."
+      },
+      {
+        "category": "ev_charging",
+        "rate": 3,
+        "channel": "any"
+      }
+    ]
+  },
   "benefits": [
     {
       "id": "anniversary-points",
@@ -42,6 +89,36 @@
       "matchKeywords": [],
       "matchVerified": false,
       "notes": "7,500 Wyndham Rewards points each anniversary year if you spend $15,000 on eligible purchases."
+    },
+    {
+      "id": "gold-status",
+      "name": "Wyndham Rewards Gold",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "hotel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Complimentary Wyndham Rewards Gold level for the primary cardmember while the card is open."
+    },
+    {
+      "id": "free-night-discount",
+      "name": "10% fewer points for free nights",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "hotel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Free nights cost 10% fewer Wyndham Rewards points. Cardmembers also get a booking discount (Wyndham Rewards Rate) at participating hotels."
     }
   ]
 }

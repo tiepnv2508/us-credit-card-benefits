@@ -16,14 +16,75 @@
     "spend": 1000,
     "days": 90,
     "details": "Statement credit.",
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "eb573cdc20d07fc2d60e8528f73cafb0"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://www.ace.aaa.com/financial/aaa-credit-card.html"
+    "https://www.ace.aaa.com/financial/aaa-credit-card.html",
+    "https://www.ace.aaa.com/financial/aaa-credit-card/perks.html",
+    "https://d.comenity.net/ac/advantage/common/info/rewardstermsandconditions"
   ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "notes": "Hertz rentals booked with Hertz or AAA earn an extra 1%. Cash back expires after 5 years.",
+    "rates": [
+      {
+        "category": "groceries",
+        "rate": 5,
+        "channel": "any",
+        "cap": {
+          "amount": 10000,
+          "period": "year"
+        },
+        "note": "Combined cap with wholesale clubs and gas: $500 cash back per calendar year, then 1%. Excludes superstores and discount stores."
+      },
+      {
+        "category": "gas",
+        "rate": 3,
+        "channel": "any",
+        "cap": {
+          "amount": 10000,
+          "period": "year"
+        },
+        "note": "Combined cap with groceries and wholesale clubs: $500 cash back per calendar year, then 1%."
+      },
+      {
+        "category": "wholesale_clubs",
+        "rate": 3,
+        "channel": "any",
+        "cap": {
+          "amount": 10000,
+          "period": "year"
+        },
+        "note": "Combined cap with groceries and gas: $500 cash back per calendar year, then 1%."
+      },
+      {
+        "category": "ev_charging",
+        "rate": 3,
+        "channel": "any"
+      },
+      {
+        "category": "streaming",
+        "rate": 3,
+        "channel": "any"
+      },
+      {
+        "category": "drugstores",
+        "rate": 3,
+        "channel": "any"
+      },
+      {
+        "category": "brand",
+        "rate": 3,
+        "channel": "any",
+        "merchants": "AAA purchases on AAA.com or at a participating AAA branch"
+      }
+    ]
+  },
   "benefits": []
 }

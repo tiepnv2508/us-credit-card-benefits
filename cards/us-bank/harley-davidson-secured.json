@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "usbank-harley-davidson-secured",
+  "name": "Harley-Davidson Secured Visa",
+  "issuer": "US_BANK",
+  "network": "visa",
+  "isBusiness": false,
+  "currency": "HARLEY_DAVIDSON",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.h-dvisa.com/credit/harley-davidson-visa-secured-credit.do",
+  "notes": "Secured card: needs a refundable security deposit of $300 to $5,000, which sets the credit limit. Not eligible for the H-D Visa welcome bonus.",
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://www.h-dvisa.com/credit/harley-davidson-visa-secured-credit.do",
+    "https://www.h-dvisa.com/"
+  ],
+  "earn": {
+    "unit": "points",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "rates": []
+  },
+  "benefits": []
+}

@@ -1,0 +1,82 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "usbank-state-farm-business-cash-rewards",
+  "name": "State Farm Business Cash Rewards",
+  "issuer": "US_BANK",
+  "network": "visa",
+  "isBusiness": true,
+  "currency": "USD",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://alliance.usbank.com/en-us/statefarm/credit-cards/business-cash-rewards-visa-signature-credit-card.html",
+  "imageUrl": "https://assets.usbank.com/assets/urn:aaid:aem:757233f5-36a9-4805-ba0f-49775fc2ecda/as/SF-business-cash-reward.webp",
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://alliance.usbank.com/en-us/statefarm/credit-cards/business-cash-rewards-visa-signature-credit-card.html",
+    "https://alliance.usbank.com/en-us/statefarm/credit-cards.html"
+  ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "rates": [
+      {
+        "category": "other",
+        "rate": 3,
+        "channel": "any",
+        "merchants": "Insurance premium payments",
+        "cap": {
+          "amount": 4000,
+          "period": "year"
+        },
+        "note": "First $4,000 a year (January through December statements), then 1%."
+      },
+      {
+        "category": "gas",
+        "rate": 3,
+        "channel": "any",
+        "note": "Transactions of $200 or less."
+      },
+      {
+        "category": "ev_charging",
+        "rate": 3,
+        "channel": "any",
+        "note": "Transactions of $200 or less."
+      },
+      {
+        "category": "phone_internet",
+        "rate": 3,
+        "channel": "any",
+        "merchants": "Cell phone service providers"
+      },
+      {
+        "category": "office_supplies",
+        "rate": 3,
+        "channel": "any"
+      },
+      {
+        "category": "dining",
+        "rate": 3,
+        "channel": "any",
+        "note": "Restaurants, fast food, bars and food delivery services."
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "id": "software-credit",
+      "name": "Software services credit",
+      "type": "perk",
+      "value": 100,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "shopping",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Automatic $100 statement credit per 12-month period after 11 consecutive months of eligible software service subscription purchases."
+    }
+  ]
+}

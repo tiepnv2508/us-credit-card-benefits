@@ -16,22 +16,23 @@
     "spend": 15000,
     "days": 180,
     "details": "As high as 125,000; your offer may be lower.",
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "a8032dfcc9bc6af82eb1a0a487e710b5"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://upgradedpoints.com/credit-cards/american-express-delta-credit-cards/",
     "https://news.delta.com/more-travel-value-added-delta-skymiles-cards-no-increase-annual-fees",
     "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/delta-skymiles-reserve/65147-9-0?key=tncBody&rwdFlag=rwd",
-    "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/delta-skymiles-reserve/45094-9-0"
+    "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/delta-skymiles-reserve/45094-9-0",
+    "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-reserve/"
   ],
   "earn": {
     "unit": "miles",
     "baseRate": 1,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "notes": "After $150,000 of purchases in a calendar year, all eligible purchases earn 1.5 miles for the rest of that calendar year. Only the highest accelerator applies.",
     "rates": [
       {
@@ -97,7 +98,7 @@
         "resy"
       ],
       "matchVerified": false,
-      "notes": "U.S. Resy restaurants."
+      "notes": "Up to $20 per month at U.S. Resy restaurants; since Sep 15, 2026 also purchases made directly on exploretock.com / the Tock app for U.S. establishments."
     },
     {
       "id": "rideshare-credit",
@@ -146,7 +147,7 @@
       "enrollmentRequired": false,
       "matchKeywords": [],
       "matchVerified": false,
-      "notes": "Round-trip companion certificate each card renewal (First Class, Delta Comfort, Premium Select or Main Cabin); domestic, Caribbean and Central America; also usable on Delta Vacations since June 2026."
+      "notes": "Round-trip companion certificate each card renewal (First Class, Delta Comfort, Premium Select or Main Cabin); domestic, Mexico, Caribbean and Central America; also usable on Delta Vacations since June 2026."
     },
     {
       "id": "sky-club-access",

@@ -15,12 +15,12 @@
     "amount": 25000,
     "spend": 1000,
     "days": 90,
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "fecfaab2c32f3edd5d97eafd8f3f19d6"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.bankofamerica.com/credit-cards/products/travel-rewards-credit-card/",
     "https://www.bankofamerica.com/credit-cards/terms-and-conditions/?campaignid=4079333&productoffercode=75&locale=en_US"
@@ -28,7 +28,7 @@
   "earn": {
     "unit": "points",
     "baseRate": 1.5,
-    "lastVerified": "2026-11-11",
+    "lastVerified": "2027-01-01",
     "notes": "BofA Rewards members earn 10%–75% more points on every purchase (relationship bonus by tier); base rates shown.",
     "rates": [
       {

@@ -14,10 +14,59 @@
   "legacyIds": [
     "3d777bda73262fa43b11626eb383f9ab"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.usbank.com/business-banking/business-credit-cards.html",
-    "https://www.usbank.com/business-banking/business-credit-cards/business-altitude-power-world-elite-mastercard.html"
+    "https://www.usbank.com/business-banking/business-credit-cards/business-altitude-power-world-elite-mastercard.html",
+    "https://rewards.usbank.com/benefits/card/BizAltitudePowerMEBenefits",
+    "https://rewards.usbank.com/benefits/card/BizAltitudePowerVSBenefits",
+    "https://mycardgtb.com/bizpowervs"
   ],
-  "benefits": []
+  "earn": {
+    "unit": "points",
+    "baseRate": 2,
+    "lastVerified": "2027-01-01",
+    "rates": [
+      {
+        "category": "hotels",
+        "rate": 6,
+        "channel": "issuer_portal",
+        "note": "Prepaid, booked in the U.S. Bank Travel Center."
+      },
+      {
+        "category": "car_rental",
+        "rate": 6,
+        "channel": "issuer_portal",
+        "note": "Prepaid, booked in the U.S. Bank Travel Center."
+      },
+      {
+        "category": "other",
+        "rate": 2.5,
+        "channel": "any",
+        "merchants": "Mobile wallet and U.S. Bank Spend Management virtual card purchases",
+        "cap": {
+          "amount": 5000,
+          "period": "quarter"
+        },
+        "note": "Combined cap per calendar quarter, then 2X. Apple Pay, Google Wallet, Samsung Pay, Garmin Pay."
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "id": "priority-pass-membership",
+      "name": "Priority Pass membership",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "lounge",
+      "inApp": false,
+      "enrollmentRequired": true,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Complimentary Priority Pass membership, with no free visits: each lounge visit is charged to the card for the member and every guest."
+    }
+  ]
 }

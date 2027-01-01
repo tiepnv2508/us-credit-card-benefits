@@ -11,7 +11,7 @@
   "discontinued": false,
   "url": "https://www.discover.com/credit-cards/cash-back/chrome/",
   "imageUrl": "https://ecm.capitalone.com/WCM/dfs-card/products/cardart-cash-chrome-shadow.png",
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.discover.com/credit-cards/",
     "https://www.discover.com/credit-cards/cash-back/chrome/"
@@ -19,7 +19,7 @@
   "earn": {
     "unit": "cashback_percent",
     "baseRate": 1,
-    "lastVerified": "2026-11-11",
+    "lastVerified": "2027-01-01",
     "notes": "New cardmembers: Cashback Match doubles all cash back earned in the first 365 days (one-time promo, may not be offered in future).",
     "rates": [
       {

@@ -9,16 +9,60 @@
   "annualFee": 400,
   "afWaivedFirstYear": true,
   "discontinued": true,
-  "url": "https://www.nerdwallet.com/article/credit-cards/u-s-bank-altitude-reserve-closed-to-new-applications",
+  "url": "https://rewards.usbank.com/benefits/card/AltitudeReserveBenefits",
   "imageUrl": "https://www.usbank.com/content/dam/usbank/images/rps/large/Altitude_Reserve_382x609.png",
   "legacyIds": [
     "f81e751b8d46af2e7c84cc4cf4083dec"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://upgradedpoints.com/news/us-bank-altitude-reserve-card-changes/",
-    "https://www.uscreditcardguide.com/us-bank-altitude-reserve-credit-card/"
+    "https://rewards.usbank.com/benefits/card/AltitudeReserveBenefits",
+    "https://rewards.usbank.com/benefits/card/AltitudeReserveBenefits/program-rules?cardType=V",
+    "https://mycardgtb.com/altitudereserve",
+    "https://www.usbank.com/credit-cards/benefits.html"
   ],
+  "earn": {
+    "unit": "points",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "rates": [
+      {
+        "category": "hotels",
+        "rate": 10,
+        "channel": "issuer_portal",
+        "note": "Prepaid, booked in the U.S. Bank Travel Center."
+      },
+      {
+        "category": "car_rental",
+        "rate": 10,
+        "channel": "issuer_portal",
+        "note": "Prepaid, booked in the U.S. Bank Travel Center."
+      },
+      {
+        "category": "flights",
+        "rate": 5,
+        "channel": "issuer_portal",
+        "note": "Prepaid, booked in the U.S. Bank Travel Center."
+      },
+      {
+        "category": "travel",
+        "rate": 3,
+        "channel": "any",
+        "note": "Travel merchant codes: airlines, hotels, car rental, taxis/limos, passenger trains, cruise lines."
+      },
+      {
+        "category": "other",
+        "rate": 3,
+        "channel": "any",
+        "merchants": "Mobile wallet purchases (Apple Pay, Google Wallet, Samsung Pay)",
+        "cap": {
+          "amount": 5000,
+          "period": "month"
+        },
+        "note": "First $5,000 each billing cycle, then 1X. Not combined with the travel rate."
+      }
+    ]
+  },
   "benefits": [
     {
       "inApp": false,
@@ -63,12 +107,12 @@
       "id": "global-entry-precheck",
       "name": "Global Entry / PreCheck",
       "type": "credit",
-      "value": 100,
+      "value": 120,
       "frequency": "custom",
       "intervalMonths": 48,
       "alignment": "anniversary",
       "category": "security",
-      "notes": "Statement credit toward TSA PreCheck or Global Entry application fee once every four years (up to $100; may be up to $120 for Global Entry per current terms)."
+      "notes": "Up to a $120 statement credit for a TSA PreCheck or Global Entry application fee once every four years."
     }
   ]
 }

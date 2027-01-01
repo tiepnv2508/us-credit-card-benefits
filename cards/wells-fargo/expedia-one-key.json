@@ -16,15 +16,85 @@
     "spend": 2000,
     "days": 90,
     "details": "$250 in OneKeyCash.",
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "546dccf995e97f42d656d069c95efacf"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://creditcards.wellsfargo.com/one-key-credit-card/",
-    "https://www.expedia.com/one-key-cards"
+    "https://www.expedia.com/one-key-cards",
+    "https://www.wellsfargo.com/credit-cards/documents/one-key-benefits/"
   ],
-  "benefits": []
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 1.5,
+    "lastVerified": "2027-01-01",
+    "notes": "Paid in OneKeyCash, not cash: usable only on Expedia, Hotels.com and Vrbo.",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 3,
+        "channel": "any",
+        "merchants": "Expedia, Hotels.com and Vrbo bookings (U.S. sites)",
+        "note": "Book logged in to the linked One Key account. Charges made directly by the hotel or supplier earn the base rate."
+      },
+      {
+        "category": "gas",
+        "rate": 3,
+        "channel": "any"
+      },
+      {
+        "category": "ev_charging",
+        "rate": 3,
+        "channel": "any"
+      },
+      {
+        "category": "groceries",
+        "rate": 3,
+        "channel": "any"
+      },
+      {
+        "category": "dining",
+        "rate": 3,
+        "channel": "any"
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "id": "silver-status",
+      "name": "One Key Silver status",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Automatic One Key Silver tier while the card is open (primary cardholder; One Key account must be linked)."
+    },
+    {
+      "id": "gold-status",
+      "name": "One Key Gold status (spend)",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "unlockSpend": {
+        "amount": 15000,
+        "window": "calendar"
+      },
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Gold tier after $15,000 in purchases in a calendar year; valid the rest of that year, the next calendar year, and through the following February 28."
+    }
+  ]
 }

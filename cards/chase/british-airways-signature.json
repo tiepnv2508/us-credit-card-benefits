@@ -15,12 +15,12 @@
     "amount": 75000,
     "spend": 5000,
     "days": 90,
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "7b06f0b6a307509b71862ffa5933ef0b"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://creditcards.chase.com/travel-credit-cards/avios/british-airways",
     "https://www.instacart.com/p/chase-cobrands",
@@ -29,7 +29,7 @@
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "brand",
@@ -62,7 +62,7 @@
         "airways"
       ],
       "matchVerified": false,
-      "notes": "Statement credit on taxes/fees of Reward Flights booked on British Airways, up to 3 bookings per calendar year: $100 each in economy/premium economy, $200 each in business/first (up to $600 total)."
+      "notes": "Statement credit on taxes/fees of Reward Flights booked on British Airways (transatlantic itineraries starting in the US, BA-operated), up to 3 bookings per calendar year: $100 each in economy/premium economy, $200 each in business/first (up to $600 total)."
     },
     {
       "id": "travel-together-ticket",

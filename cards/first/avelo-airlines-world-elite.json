@@ -1,0 +1,88 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "first-avelo-airlines-world-elite",
+  "name": "Avelo Airlines World Elite",
+  "issuer": "FIRST",
+  "network": "mastercard",
+  "isBusiness": false,
+  "currency": "AVELO",
+  "annualFee": 99,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.aveloair.com/avelo-credit-card",
+  "notes": "Points convert automatically to Avelo Cash at 1 cent each, usable only with Avelo.",
+  "signupBonus": {
+    "amount": 25000,
+    "spend": 1000,
+    "days": 90,
+    "details": "Paid as $250 in Avelo Cash.",
+    "asOf": "2027-01-01"
+  },
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://www.aveloair.com/avelo-credit-card",
+    "https://embedded.cardless.com/offer/terms/avelo/default",
+    "https://legal.cardless.com/rewards_terms/avelo/rewards_terms_and_conditions.pdf"
+  ],
+  "earn": {
+    "unit": "points",
+    "baseRate": 2,
+    "lastVerified": "2027-01-01",
+    "notes": "100 points = $1 in Avelo Cash.",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 5,
+        "channel": "direct",
+        "merchants": "Avelo Airlines"
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "id": "free-carry-on",
+      "name": "Free carry-on bag",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Free carry-on bag for you and everyone on your reservation on Avelo. Log in to your Avelo account when booking and pay with the card."
+    },
+    {
+      "id": "free-seat-assignment",
+      "name": "Free standard seat assignment",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Free standard-class seat assignment for you and everyone on your reservation on Avelo. Log in to your Avelo account when booking and pay with the card."
+    },
+    {
+      "id": "priority-boarding",
+      "name": "Priority boarding",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Free priority boarding for you and everyone on your reservation on Avelo. Log in to your Avelo account when booking and pay with the card."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "penfed-gold",
+  "name": "Gold",
+  "issuer": "PENFED",
+  "network": "visa",
+  "isBusiness": false,
+  "currency": "USD",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.penfed.org/credit-cards/gold-visa",
+  "notes": "Low-rate card with no rewards program on its page.",
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://www.penfed.org/credit-cards/gold-visa",
+    "https://www.penfed.org/credit-cards"
+  ],
+  "benefits": []
+}

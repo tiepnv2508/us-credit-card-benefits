@@ -15,21 +15,22 @@
     "amount": 75000,
     "spend": 4000,
     "days": 90,
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "9aa036266b8cc7e7512a630efdecae0b"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.capitalone.com/credit-cards/venture-x/",
     "https://www.capitalone.com/learn-grow/more-than-money/all-about-venture-x/",
-    "https://upgradedpoints.com/credit-cards/reviews/capital-one-venture-x/benefits-history/"
+    "https://upgradedpoints.com/credit-cards/reviews/capital-one-venture-x/benefits-history/",
+    "https://www.capitalone.com/credit-cards/disclosures/airport-lounge-terms/"
   ],
   "earn": {
     "unit": "miles",
     "baseRate": 2,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "notes": "Vacation rentals booked through Capital One Travel earn 5X.",
     "rates": [
       {
@@ -102,7 +103,7 @@
       "frequency": "annual",
       "alignment": "anniversary",
       "category": "lounge",
-      "notes": "Primary cardholder only."
+      "notes": "Primary cardholder only. After $75,000 in purchases in a calendar year, 2 guests (1 at Landings) enter free until January 31 two years later."
     },
     {
       "inApp": false,

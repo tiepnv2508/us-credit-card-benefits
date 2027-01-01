@@ -3,7 +3,7 @@
   "id": "capitalone-venture-business",
   "name": "Venture Business",
   "issuer": "CAPITAL_ONE",
-  "network": "visa",
+  "network": "mastercard",
   "isBusiness": true,
   "currency": "CAPITAL_ONE",
   "annualFee": 95,
@@ -15,20 +15,21 @@
     "amount": 100000,
     "spend": 10000,
     "days": 90,
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "e48261ce7908f2ed8403245217f44de7"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.capitalone.com/small-business/credit-cards/venture-business/",
-    "https://www.nerdwallet.com/business/credit-cards/reviews/venture-business"
+    "https://www.nerdwallet.com/business/credit-cards/reviews/venture-business",
+    "https://disclosures.capitalone.com/disclosure.43706.en-US.html"
   ],
   "earn": {
     "unit": "miles",
     "baseRate": 2,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "hotels",
@@ -41,6 +42,13 @@
         "rate": 5,
         "channel": "issuer_portal",
         "note": "Capital One Business Travel only."
+      },
+      {
+        "category": "entertainment",
+        "rate": 5,
+        "channel": "issuer_portal",
+        "merchants": "Capital One Entertainment purchases only",
+        "note": "Tickets bought on the Capital One Entertainment platform only; cardholder-exclusive pre-sale tickets and Capital One Hall/Arena ticketing excluded."
       }
     ]
   },

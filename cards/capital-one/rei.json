@@ -12,15 +12,16 @@
   "url": "https://www.capitalone.com/credit-cards/rei/",
   "notes": "For REI Co-op members.",
   "imageUrl": "https://ecm.capitalone.com/WCM/card/pages/rei/rei-co-op-mastercard.png",
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.capitalone.com/credit-cards/rei/",
-    "https://www.capitalone.com/credit-cards/"
+    "https://www.capitalone.com/credit-cards/",
+    "https://disclosures.capitalone.com/disclosure.41844.en-US.html"
   ],
   "earn": {
     "unit": "cashback_percent",
     "baseRate": 1.5,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "notes": "Earns REI Co-op Mastercard Rewards, redeemable at REI. A yearly Cardmember Double Rewards event pays 10% on REI purchases.",
     "rates": [
       {
@@ -31,5 +32,20 @@
       }
     ]
   },
-  "benefits": []
+  "benefits": [
+    {
+      "inApp": false,
+      "enrollmentRequired": false,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "type": "perk",
+      "id": "classes-events-credit",
+      "name": "REI classes & events credit",
+      "value": 50,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "shopping",
+      "notes": "$50 account credit when you use the card for paid REI classes and events (rentals excluded); one per calendar year, posts within 6-8 weeks."
+    }
+  ]
 }

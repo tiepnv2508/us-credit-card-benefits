@@ -4,7 +4,7 @@
   "name": "Brex",
   "issuer": "BREX",
   "network": "mastercard",
-  "isBusiness": false,
+  "isBusiness": true,
   "currency": "BREX",
   "annualFee": 0,
   "afWaivedFirstYear": false,
@@ -13,9 +13,63 @@
   "legacyIds": [
     "be49d60cb01b9d5c3e919e6c570e9a48"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://www.brex.com/product/credit-card/"
+    "https://www.brex.com/product/credit-card/",
+    "https://www.brex.com/product/rewards",
+    "https://www.brex.com/legal/rewards"
   ],
-  "benefits": []
+  "earn": {
+    "unit": "points",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "notes": "Brex may set different multipliers by rewards tier and account eligibility.",
+    "rates": [
+      {
+        "category": "rideshare",
+        "rate": 7,
+        "channel": "any"
+      },
+      {
+        "category": "flights",
+        "rate": 4,
+        "channel": "issuer_portal",
+        "note": "Brex travel only."
+      },
+      {
+        "category": "hotels",
+        "rate": 4,
+        "channel": "issuer_portal",
+        "note": "Prepaid hotels on Brex travel only."
+      },
+      {
+        "category": "dining",
+        "rate": 3,
+        "channel": "any"
+      },
+      {
+        "category": "other",
+        "rate": 2,
+        "channel": "any",
+        "merchants": "Software"
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "id": "dashpass",
+      "name": "DashPass membership",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "dining",
+      "inApp": true,
+      "enrollmentRequired": true,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Free DashPass for each active U.S. Brex user; activate in the Brex portal. Also 5% back in DoorDash credits on eligible Brex card orders (max $50 per order, $1,000 per calendar year)."
+    }
+  ]
 }

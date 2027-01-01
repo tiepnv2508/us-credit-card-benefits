@@ -13,7 +13,7 @@
   "legacyIds": [
     "98db04658d4deee69293bd67bd2fd341"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-credit-card/",
     "https://www.bankofamerica.com/credit-cards/terms-and-conditions/?campaignid=4082058&productoffercode=6E&locale=en_US"
@@ -21,7 +21,7 @@
   "earn": {
     "unit": "cashback_percent",
     "baseRate": 1.5,
-    "lastVerified": "2026-11-11",
+    "lastVerified": "2027-01-01",
     "notes": "Unlimited 1.5% on all purchases, no categories or caps. BofA Rewards members earn 10%–75% more cash back on every purchase (relationship bonus by tier); base rates shown.",
     "rates": []
   },
@@ -31,6 +31,6 @@
     "spend": 1000,
     "days": 90,
     "details": "Online cash rewards bonus. Limited-time offer.",
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   }
 }

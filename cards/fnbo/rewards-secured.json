@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "fnbo-rewards-secured",
+  "name": "Rewards Secured",
+  "issuer": "FNBO",
+  "network": "visa",
+  "isBusiness": false,
+  "currency": "USD",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.fnbo.com/personal-banking/credit-cards/visa-secured-card",
+  "notes": "Secured card: needs a security deposit.",
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://www.fnbo.com/personal-banking/credit-cards/visa-secured-card",
+    "https://www.fnbo.com/personal-banking/credit-cards",
+    "https://www.firstbankcard.com/lynx/#/soct/3C1VN8ML3CD8J"
+  ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "notes": "Earned as 1 point per $1, equal to 1% back.",
+    "rates": []
+  },
+  "benefits": []
+}

@@ -16,12 +16,12 @@
     "spend": 2000,
     "days": 180,
     "details": "As high as 80,000; your offer may be lower.",
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "99d4ec3c5bcd51b70b83b4b792af3ef6"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://upgradedpoints.com/credit-cards/american-express-delta-credit-cards/",
     "https://news.delta.com/more-travel-value-added-delta-skymiles-cards-no-increase-annual-fees",
@@ -32,7 +32,7 @@
   "earn": {
     "unit": "miles",
     "baseRate": 1,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "brand",

@@ -9,16 +9,25 @@
   "annualFee": 0,
   "afWaivedFirstYear": false,
   "discontinued": true,
-  "url": "https://www.americanexpress.com/us/credit-cards/card/cash-magnet/",
+  "url": "https://global.americanexpress.com/card-benefits/view-all/cash-magnet",
   "imageUrl": "https://icm.aexp-static.com/Internet/Acquisition/US_en/AppContent/OneSite/category/cardarts/cash-magnet.png",
   "legacyIds": [
     "27ebb66ce240c9dcf6e1d13d63e319b4"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.americanexpress.com/us/credit-cards/card/cash-magnet/",
     "https://www.americanexpress.com/us/credit-cards/view-all-personal-credit-cards/",
-    "https://www.americanexpress.com/us/credit-cards/category/all-cards/"
+    "https://www.americanexpress.com/us/credit-cards/category/all-cards/",
+    "https://global.americanexpress.com/card-benefits/view-all/cash-magnet",
+    "https://global.americanexpress.com/card-benefits/terms/cash-magnet"
   ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 1.5,
+    "lastVerified": "2027-01-01",
+    "notes": "Cash back is received as Reward Dollars.",
+    "rates": []
+  },
   "benefits": []
 }

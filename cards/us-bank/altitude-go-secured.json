@@ -1,0 +1,78 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "usbank-altitude-go-secured",
+  "name": "Altitude Go Secured",
+  "issuer": "US_BANK",
+  "network": "visa",
+  "isBusiness": false,
+  "currency": "US_BANK",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.usbank.com/credit-cards/altitude-go-secured-visa-credit-card.html",
+  "notes": "Secured card: needs a refundable security deposit of $300 to $5,000, which sets the credit limit.",
+  "imageUrl": "https://www.usbank.com/content/dam/usbank/en/images/illustrations/card-art/credit-cards/altitude-go-secured-credit-card.png",
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://www.usbank.com/credit-cards/altitude-go-secured-visa-credit-card.html",
+    "https://www.usbank.com/credit-cards.html",
+    "https://rewards.usbank.com/benefits/card/AltitudeGoSecBenefits"
+  ],
+  "earn": {
+    "unit": "points",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "rates": [
+      {
+        "category": "dining",
+        "rate": 4,
+        "channel": "any",
+        "cap": {
+          "amount": 2000,
+          "period": "quarter"
+        },
+        "note": "Restaurants, fast food, bars, takeout and delivery; 1X after the cap."
+      },
+      {
+        "category": "groceries",
+        "rate": 2,
+        "channel": "any",
+        "note": "Excludes discount stores/supercenters and wholesale clubs."
+      },
+      {
+        "category": "gas",
+        "rate": 2,
+        "channel": "any",
+        "note": "Excludes discount stores/supercenters and wholesale clubs. Gas at grocery stores earns 1X."
+      },
+      {
+        "category": "ev_charging",
+        "rate": 2,
+        "channel": "any",
+        "note": "Excludes discount stores/supercenters and wholesale clubs."
+      },
+      {
+        "category": "streaming",
+        "rate": 2,
+        "channel": "any",
+        "note": "Qualifying streaming services on U.S. Bank's list."
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "id": "streaming-credit",
+      "name": "Streaming credit",
+      "type": "perk",
+      "value": 15,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "entertainment",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Automatic $15 statement credit per 12-month period, posted within 2 billing cycles after 11 consecutive calendar months of eligible streaming service purchases."
+    }
+  ]
+}

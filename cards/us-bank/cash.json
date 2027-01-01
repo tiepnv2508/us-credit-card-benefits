@@ -16,19 +16,20 @@
     "spend": 1000,
     "days": 90,
     "details": "Limited-time offer.",
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "78726438553c1f6b63383f3bac6df57b"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html"
+    "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html",
+    "https://rewards.usbank.com/benefits/card/CashPlusBenefits"
   ],
   "earn": {
     "unit": "cashback_percent",
     "baseRate": 1,
-    "lastVerified": "2026-11-11",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "chosen_category",

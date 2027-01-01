@@ -10,12 +10,28 @@
   "afWaivedFirstYear": false,
   "discontinued": false,
   "url": "https://www.capitalone.com/credit-cards/bass-pro-shops/",
-  "notes": "CLUB Points redeemable at Bass Pro Shops and Cabela's. Bass Pro/Cabela's purchases earn 2% (Classic), 3% (Silver, $10,000 annual spend) or 5% (Black, $25,000 annual spend); the page does not state the rate elsewhere.",
+  "notes": "CLUB Points redeemable at Bass Pro Shops and Cabela's. New accounts start at CLUB Classic; $10,000 a year in purchases gives Silver and $25,000 gives Black, which raise the Bass Pro/Cabela's rate.",
   "imageUrl": "https://ecm.capitalone.com/WCM/card/products/bass_pro_cardart.png",
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.capitalone.com/credit-cards/bass-pro-shops/",
-    "https://www.capitalone.com/credit-cards/"
+    "https://www.capitalone.com/credit-cards/",
+    "https://disclosures.capitalone.com/disclosure.43942.en-US.html"
   ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "notes": "Earns CLUB Points (100 points = $1). Paying through a digital wallet or third-party payment account earns only the base rate.",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 2,
+        "channel": "any",
+        "merchants": "Bass Pro Shops, Cabela's, Mack's Prairie Wings; participating White River Marine Group dealers",
+        "note": "CLUB Classic rate. Silver earns 3% and Black 5%."
+      }
+    ]
+  },
   "benefits": []
 }

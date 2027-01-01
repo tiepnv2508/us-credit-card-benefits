@@ -1,0 +1,64 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "pnc-cash-rewards",
+  "name": "Cash Rewards",
+  "issuer": "PNC",
+  "network": "visa",
+  "isBusiness": false,
+  "currency": "USD",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.pnc.com/en/personal-banking/banking/credit-cards/pnc-cash-rewards-visa-credit-card.html",
+  "signupBonus": {
+    "amount": 250,
+    "spend": 1000,
+    "days": 90,
+    "asOf": "2027-01-01"
+  },
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://www.pnc.com/en/personal-banking/banking/credit-cards/pnc-cash-rewards-visa-credit-card.html",
+    "https://www.pnc.com/en/personal-banking/banking/credit-cards.html",
+    "https://www.pnc.com/content/dam/pnc-com/pdf/personal/CreditCards/cash-rewards-terms-conditions.pdf",
+    "https://www.pnc.com/content/dam/pnc-com/pdf/personal/CreditCards/cash-rewards-rates.pdf"
+  ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "rates": [
+      {
+        "category": "gas",
+        "rate": 4,
+        "channel": "any",
+        "cap": {
+          "amount": 8000,
+          "period": "year"
+        },
+        "note": "Gas stations only, not fuel at supermarkets, warehouse clubs or truck stops. $8,000 cap is combined across gas, dining and groceries per account year, then 1%."
+      },
+      {
+        "category": "dining",
+        "rate": 3,
+        "channel": "any",
+        "cap": {
+          "amount": 8000,
+          "period": "year"
+        },
+        "note": "Restaurants, cafes and fast food. $8,000 cap is combined across gas, dining and groceries per account year, then 1%."
+      },
+      {
+        "category": "groceries",
+        "rate": 2,
+        "channel": "any",
+        "cap": {
+          "amount": 8000,
+          "period": "year"
+        },
+        "note": "Grocery stores, not superstores, drugstores or warehouse clubs. $8,000 cap is combined across gas, dining and groceries per account year, then 1%."
+      }
+    ]
+  },
+  "benefits": []
+}

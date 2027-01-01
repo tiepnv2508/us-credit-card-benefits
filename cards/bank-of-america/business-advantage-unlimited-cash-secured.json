@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "boa-business-advantage-unlimited-cash-secured",
+  "name": "Business Advantage Unlimited Cash Secured",
+  "issuer": "BANK_OF_AMERICA",
+  "network": "mastercard",
+  "isBusiness": true,
+  "currency": "USD",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://business.bankofamerica.com/en/credit-cards/business-advantage-unlimited-cash-rewards-secured-business",
+  "notes": "Secured card: $1,000 minimum security deposit.",
+  "imageUrl": "https://business.bankofamerica.com/content/dam/consumer/credit-cards/unlimited_cash_rewards_1200x756.png",
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://business.bankofamerica.com/en/credit-cards/business-advantage-unlimited-cash-rewards-secured-business",
+    "https://www.bankofamerica.com/smallbusiness/credit-cards/terms-and-conditions/?campaignid=4076848&productoffercode=23&locale=en_US",
+    "https://business.bankofamerica.com/en/credit-cards/build-strengthen-credit"
+  ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 1.5,
+    "lastVerified": "2027-01-01",
+    "notes": "Unlimited 1.5% on all purchases, no cap.",
+    "rates": []
+  },
+  "benefits": []
+}

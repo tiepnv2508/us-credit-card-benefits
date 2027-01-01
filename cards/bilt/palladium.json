@@ -16,21 +16,23 @@
     "spend": 4000,
     "days": 90,
     "details": "Plus Gold status, and $300 of Bilt Cash on approval. Rent and mortgage payments do not count toward the spend.",
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   },
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.bilt.com/card/palladium",
     "https://support.biltrewards.com/hc/en-us/articles/42897766682381-Bilt-Card-2-0-Program-Overview",
     "https://www.doctorofcredit.com/three-brand-new-bilt-2-0-cards-blue-obsidian-palladium/",
     "https://upgradedpoints.com/credit-cards/reviews/bilt-palladium-card/beneifts/",
     "https://www.nerdwallet.com/credit-cards/reviews/bilt-palladium",
-    "https://www.biltrewards.com/terms/bilt-card-offer-terms"
+    "https://www.biltrewards.com/terms/bilt-card-offer-terms",
+    "https://www.bilt.com/terms/bilt-card-offer-terms",
+    "https://www.bilt.com/terms/bilt-cash"
   ],
   "earn": {
     "unit": "points",
     "baseRate": 2,
-    "lastVerified": "2026-10-31",
+    "lastVerified": "2027-01-01",
     "notes": "Housing rate depends on non-housing spend vs housing each billing cycle: 25% 0.5X, 50% 0.75X, 75% 1X, 100%+ 1.25X; under 25%, flat 250 points. Pre-2027 accounts may elect Flexible Bilt Cash: 4% Bilt Cash, housing max 1X. Bilt Dining partners: up to 5X, varies.",
     "rates": [
       {
@@ -74,21 +76,21 @@
       "enrollmentRequired": false,
       "matchKeywords": [],
       "matchVerified": false,
-      "notes": "$400/year Bilt Travel Hotel credit: $200 Jan-Jun and $200 Jul-Dec on hotels booked through the Bilt Travel portal (bilt.com / Bilt app), 2-night minimum stay. Applied at checkout in the portal; unused credit does not roll over."
+      "notes": "Only for accounts opened before 2027: ends on the first card anniversary in 2027 (replaced by the annual Bilt Cash deposit) unless you made the Legacy Election. $400/year Bilt Travel Hotel credit: $200 Jan-Jun and $200 Jul-Dec on hotels booked through the Bilt Travel portal (bilt.com / Bilt app), 2-night minimum stay. Applied at checkout in the portal; unused credit does not roll over."
     },
     {
       "id": "bilt-cash",
       "name": "Bilt Cash",
       "type": "credit",
-      "value": 200,
+      "value": 600,
       "frequency": "annual",
-      "alignment": "calendar",
+      "alignment": "anniversary",
       "category": "bonus",
       "inApp": true,
       "enrollmentRequired": false,
       "matchKeywords": [],
       "matchVerified": false,
-      "notes": "$200 Bilt Cash deposited to your Bilt account on approval and then every January 1. Spent inside Bilt (dining, Lyft, Walgreens, Bilt Travel, rent/points unlocks); up to $100 rolls over, the rest expires Dec 31."
+      "notes": "$600 Bilt Cash deposited at account opening and each card anniversary. Lasts 12 months from when it posts; spent inside Bilt (hotels, Lyft, Walgreens and more). Accounts opened before 2027 switch to this on their first card anniversary in 2027; with the Legacy Election you keep $200 Bilt Cash plus the hotel credit instead."
     },
     {
       "id": "priority-pass",

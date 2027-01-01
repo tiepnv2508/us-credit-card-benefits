@@ -16,7 +16,7 @@
     "spend": 1000,
     "days": 90,
     "details": "Plus 10,000 more points after spending a total of $2,000 in the first 180 days.",
-    "asOf": "2026-12-01",
+    "asOf": "2027-01-01",
     "source": "https://frequentmiler.com/best-credit-card-offers/"
   },
   "legacyIds": [
@@ -41,6 +41,21 @@
       "matchKeywords": [],
       "matchVerified": false,
       "notes": "Annual $100 companion discount on roundtrip coach travel between Hawaii and North America on Hawaiian, or North America roundtrips on Alaska. Now deposited into the Atmos Rewards account and redeemed on alaskaair.com. Card closed to new applicants (Oct 2025); Bank of America now issues Atmos cards."
+    },
+    {
+      "id": "free-checked-bags",
+      "name": "Two free checked bags",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Two free checked bags on eligible flights for the primary cardmember when the ticket is bought with the card directly from Hawaiian Airlines or Alaska Airlines."
     }
   ]
 }

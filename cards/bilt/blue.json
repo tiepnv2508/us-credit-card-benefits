@@ -11,17 +11,18 @@
   "discontinued": false,
   "url": "https://www.bilt.com/card/blue",
   "imageUrl": "https://img.bilt.com/43819/1790799681-bilt-tahoe.webp",
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.bilt.com/card/blue",
     "https://support.biltrewards.com/hc/en-us/articles/42897766682381-Bilt-Card-2-0-Program-Overview",
     "https://www.doctorofcredit.com/three-brand-new-bilt-2-0-cards-blue-obsidian-palladium/",
-    "https://www.biltrewards.com/terms/bilt-card-offer-terms"
+    "https://www.biltrewards.com/terms/bilt-card-offer-terms",
+    "https://www.bilt.com/terms/bilt-card-offer-terms"
   ],
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-10-31",
+    "lastVerified": "2027-01-01",
     "notes": "Housing rate depends on non-housing spend vs housing each billing cycle: 25% 0.5X, 50% 0.75X, 75% 1X, 100%+ 1.25X; under 25%, flat 250 points. Pre-2027 accounts may elect Flexible Bilt Cash: 4% Bilt Cash, housing max 1X. Bilt Dining partners: up to 4X, varies.",
     "rates": [
       {
@@ -52,5 +53,20 @@
       }
     ]
   },
-  "benefits": []
+  "benefits": [
+    {
+      "id": "lyft-credit",
+      "name": "Lyft credit",
+      "type": "credit",
+      "value": 5,
+      "frequency": "monthly",
+      "alignment": "calendar",
+      "category": "rideshare",
+      "inApp": true,
+      "enrollmentRequired": false,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "$5 monthly Lyft credit plus 10% off scheduled airport Lyft rides, as listed on the Bilt Blue page. The page gives no further terms."
+    }
+  ]
 }

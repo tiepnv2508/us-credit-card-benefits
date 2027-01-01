@@ -16,12 +16,12 @@
     "spend": 2000,
     "days": 180,
     "details": "Statement credit.",
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "6980c320c341292b63273e4362601aa8"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://upgradedpoints.com/credit-cards/reviews/blue-cash-everyday-card-american-express/benefits/",
     "https://upgradedpoints.com/news/amex-blue-cash-cards-disney-streaming-credit/",
@@ -33,7 +33,7 @@
   "earn": {
     "unit": "cashback_percent",
     "baseRate": 1,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "groceries",
@@ -102,7 +102,7 @@
         "chef"
       ],
       "matchVerified": false,
-      "notes": "Up to $15/month on a Home Chef meal-kit subscription bought online at homechef.com/blue-cash-everyday (48 contiguous states + DC); enrollment required. In the card's benefit terms (read 2026-12-01) but not shown on the product page."
+      "notes": "Up to $15/month on a Home Chef meal-kit subscription bought online at homechef.com/blue-cash-everyday (48 contiguous states + DC); enrollment required. In the card's benefit terms (read 2027-01-01) but not shown on the product page."
     }
   ]
 }

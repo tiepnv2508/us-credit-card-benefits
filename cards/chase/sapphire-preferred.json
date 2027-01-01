@@ -15,20 +15,21 @@
     "amount": 75000,
     "spend": 5000,
     "days": 90,
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "57f8a819c3bb4c6aa494016703281f35"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
-    "https://www.chase.com/sapphire-cards/personal/preferred"
+    "https://www.chase.com/sapphire-cards/personal/preferred",
+    "https://www.chase.com/personal/credit-cards/offerdetails/chasesapphire"
   ],
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "notes": "Purchases covered by the $100 Chase Travel hotel credit earn no points.",
     "rates": [
       {
@@ -173,7 +174,7 @@
       "autoApplied": true,
       "matchKeywords": [],
       "matchVerified": false,
-      "notes": "Complimentary Apple TV for at least 12 months from activation (Chase lists a $180 value); one-time activation on chase.com or the Chase app required by 12/31/2026, primary cardmember only.",
+      "notes": "Complimentary Apple TV for at least 12 months from activation (Chase lists a $180 value); one-time activation on chase.com or the Chase app required by 12/31/2026, primary cardmember only. Activation closed: no longer on the card page or cardmember page as of 2027-01-01. Subscriptions activated in time keep their 12 months.",
       "endDate": "2026-12-31"
     }
   ]

@@ -14,15 +14,16 @@
   "legacyIds": [
     "d2dd7fe800c9788452ec41c3fc3a06fa"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.verizon.com/financial-services/verizon-visa-card/",
-    "https://www.verizon.com/support/verizon-visa-card-rewards-legal/"
+    "https://www.verizon.com/support/verizon-visa-card-rewards-legal/",
+    "https://www.verizon.com/support/verizon-visa-card-faqs/"
   ],
   "earn": {
     "unit": "cashback_percent",
     "baseRate": 1,
-    "lastVerified": "2026-11-11",
+    "lastVerified": "2027-01-01",
     "notes": "Earns Verizon Dollars, not cash. No limit on earning. Verizon Wireless/Fios bill payments earn 1%.",
     "rates": [
       {
@@ -55,5 +56,20 @@
       }
     ]
   },
-  "benefits": []
+  "benefits": [
+    {
+      "id": "travelpass-days",
+      "name": "2 free TravelPass days",
+      "type": "perk",
+      "value": 24,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "inApp": true,
+      "enrollmentRequired": false,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "2 free Verizon TravelPass days per calendar year (Verizon values them at $24). You must have applied for the card through your Verizon wireless account; TravelPass eligibility rules apply."
+    }
+  ]
 }

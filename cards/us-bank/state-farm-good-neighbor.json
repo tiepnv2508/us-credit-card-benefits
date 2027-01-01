@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "usbank-state-farm-good-neighbor",
+  "name": "State Farm Good Neighbor",
+  "issuer": "US_BANK",
+  "network": "visa",
+  "isBusiness": false,
+  "currency": "USD",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://alliance.usbank.com/en-us/statefarm/credit-cards/good-neighbor-visa-credit-card.html",
+  "notes": "Low intro APR card; U.S. Bank lists no purchase rewards for it.",
+  "imageUrl": "https://www.usbank.com/content/dam/usbank/en/images/illustrations/card-art/credit-cards/state-farm-good-neighbor-visa-credit-card.webp",
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://alliance.usbank.com/en-us/statefarm/credit-cards/good-neighbor-visa-credit-card.html",
+    "https://www.usbank.com/credit-cards/co-branded-credit-cards.html",
+    "https://alliance.usbank.com/en-us/statefarm/credit-cards.html"
+  ],
+  "benefits": []
+}

@@ -11,11 +11,26 @@
   "discontinued": false,
   "url": "https://www.usbank.com/business-banking/business-credit-cards/business-shield-credit-card.html",
   "imageUrl": "https://www.usbank.com/content/dam/usbank/en/images/illustrations/card-art/credit-cards/business-shield-credit-card.webp",
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.usbank.com/business-banking/business-credit-cards.html",
-    "https://www.usbank.com/business-banking/business-credit-cards/business-shield-credit-card.html"
+    "https://www.usbank.com/business-banking/business-credit-cards/business-shield-credit-card.html",
+    "https://rewards.usbank.com/benefits/card/BizShieldBenefits"
   ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 0,
+    "lastVerified": "2027-01-01",
+    "notes": "Earns only on prepaid travel booked in the Travel Center; no rewards on other purchases.",
+    "rates": [
+      {
+        "category": "travel",
+        "rate": 5,
+        "channel": "issuer_portal",
+        "merchants": "Prepaid air, hotel and car reservations in the U.S. Bank Travel Center"
+      }
+    ]
+  },
   "benefits": [
     {
       "id": "travel-center-credit",

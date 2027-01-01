@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "pnc-spend-wise",
+  "name": "Spend Wise",
+  "issuer": "PNC",
+  "network": "visa",
+  "isBusiness": false,
+  "currency": "USD",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.pnc.com/en/personal-banking/banking/credit-cards/pnc-spend-wise-visa-credit-card.html",
+  "notes": "Low-rate card with no rewards program on its page. $3,000 in net purchases plus on-time minimum payments in each 12-billing-cycle review period lowers the purchase APR margin.",
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://www.pnc.com/en/personal-banking/banking/credit-cards/pnc-spend-wise-visa-credit-card.html",
+    "https://www.pnc.com/en/personal-banking/banking/credit-cards.html",
+    "https://www.pnc.com/content/dam/pnc-com/pdf/personal/CreditCards/digital-subscription-terms-conditions.pdf",
+    "https://www.pnc.com/content/dam/pnc-com/pdf/personal/CreditCards/spend-wise-rates.pdf"
+  ],
+  "benefits": [
+    {
+      "id": "digital-subscription-credit",
+      "name": "Digital subscription credit",
+      "type": "perk",
+      "value": 25,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "entertainment",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Up to $25 in statement credits per calendar year on Spotify, Netflix or Disney Plus, applied automatically until used up. Subscriptions billed through a third party such as PayPal or Roku do not count. Posts within about 3 business days, up to 8 weeks."
+    }
+  ]
+}

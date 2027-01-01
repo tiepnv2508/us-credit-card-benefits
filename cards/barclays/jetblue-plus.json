@@ -16,20 +16,21 @@
     "spend": 1000,
     "days": 90,
     "details": "Also requires paying the annual fee in full within the first 90 days.",
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "fafac50a80daae929873eca389fafd15"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://cards.barclaycardus.com/banking/cards/jetblue-plus-card/",
-    "https://www.barclaycardus.com/applycontent/TnCs.jsp?tc48255"
+    "https://www.barclaycardus.com/applycontent/TnCs.jsp?tc48255",
+    "https://www.jetblue.com/trueblue/credit-cards/jetblue-card-comparison"
   ],
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-11-11",
+    "lastVerified": "2027-01-01",
     "notes": "Bonus rates may not apply via mobile/wireless card readers, mobile or digital wallets, marketplaces/resellers or third-party payment accounts.",
     "rates": [
       {
@@ -85,6 +86,51 @@
       ],
       "matchVerified": false,
       "notes": "$100 statement credit after buying a JetBlue Vacations package of $100 or more with the card; one per calendar year."
+    },
+    {
+      "id": "free-checked-bag",
+      "name": "Free first checked bag",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "First checked bag free for the primary cardmember and up to 3 companions on the same reservation; JetBlue-operated flights, ticket bought with the card, TrueBlue number entered at booking."
+    },
+    {
+      "id": "inflight-savings",
+      "name": "50% back on inflight food and drinks",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "50% statement credit on eligible food and drink purchases on JetBlue-operated flights."
+    },
+    {
+      "id": "award-flight-rebate",
+      "name": "10% points back on award flights",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "bonus",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "10% of TrueBlue points redeemed for a JetBlue-operated flight return as a bonus after travel; no annual maximum."
     }
   ]
 }

@@ -16,15 +16,32 @@
     "spend": 3000,
     "days": 90,
     "details": "Also requires paying the annual fee in full within the first 90 days.",
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "fdd9a5b1485ab0f88d0abd28c32e3b89"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://cards.barclaycardus.com/banking/cards/lufthansa-miles-more-world-elite-mastercard/"
+    "https://cards.barclaycardus.com/banking/cards/lufthansa-miles-more-world-elite-mastercard/",
+    "https://cards.barclaycardus.com/banking/credit-card/lufthansa/co_brand_partner_site/prequal/16bf4a62-4669-4a02-b7f4-bc3278b82ae2/",
+    "https://www.barclaycardus.com/applycontent/TnCs.jsp?tc48634"
   ],
+  "earn": {
+    "unit": "miles",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "notes": "Bonus rates may not apply via mobile/wireless card readers, mobile or digital wallets, marketplaces/resellers or third-party payment accounts.",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 2,
+        "channel": "direct",
+        "merchants": "Miles & More airlines: Lufthansa, SWISS, Austrian, Brussels, Eurowings, LOT, Croatia, Air Dolomiti, Luxair",
+        "note": "Tickets billed by the airline."
+      }
+    ]
+  },
   "benefits": [
     {
       "id": "companion-ticket",
@@ -53,6 +70,21 @@
       "matchKeywords": [],
       "matchVerified": false,
       "notes": "Two complimentary Lufthansa Business Lounge vouchers each year."
+    },
+    {
+      "id": "miles-to-status-points",
+      "name": "Convert miles to status points",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": false,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Once per calendar year, convert 5,000 to 25,000 miles earned on purchases into Points and Qualifying Points (5,000 miles = 20 + 20)."
     }
   ]
 }

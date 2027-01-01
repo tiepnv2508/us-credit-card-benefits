@@ -1,0 +1,43 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "barclays-gm-rewards",
+  "name": "GM Rewards",
+  "issuer": "BARCLAYS",
+  "network": "mastercard",
+  "isBusiness": false,
+  "currency": "GM",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://experience.gm.com/rewards/card",
+  "imageUrl": "https://cards.barclaycardus.com/content/dam/bcuspublic/credit-card/gm/gm-consumer/GMR_Card_Rewards_230x157.png",
+  "signupBonus": {
+    "amount": 30000,
+    "spend": 1000,
+    "days": 90,
+    "asOf": "2027-01-01"
+  },
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://experience.gm.com/rewards/card",
+    "https://cards.barclaycardus.com/banking/cards/",
+    "https://cards.barclaycardus.com/banking/credit-card/general-motors/co_brand_partner_site/prequal/ea8ee5ac-9eac-4eef-a1b6-20a3c1a2e4ae/",
+    "https://www.barclaycardus.com/applycontent/TnCs.jsp?tc48494"
+  ],
+  "earn": {
+    "unit": "points",
+    "baseRate": 3,
+    "lastVerified": "2027-01-01",
+    "notes": "Bonus rates may not apply via mobile/wireless card readers, mobile or digital wallets, marketplaces/resellers or third-party payment accounts. GM may add up to 3 more points per $1 on GM purchases as a GM Rewards member.",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 7,
+        "channel": "any",
+        "merchants": "Eligible GM purchases (dealers, GM sites, OnStar, SiriusXM, GM Insurance)",
+        "note": "New or certified pre-owned vehicles, Certified Service, parts and accessories at GM dealers/sites, OnStar, SiriusXM, GM Energy, GM Insurance."
+      }
+    ]
+  },
+  "benefits": []
+}

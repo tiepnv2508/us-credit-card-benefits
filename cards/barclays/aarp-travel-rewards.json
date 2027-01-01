@@ -15,14 +15,47 @@
     "amount": 100,
     "spend": 500,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "fc80c887a321dde1faa7e9282c813683"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://www.aarp.org/membership/benefits/finance/aarp-travel-rewards-mastercard-from-barclays/"
+    "https://www.aarp.org/membership/benefits/finance/aarp-travel-rewards-mastercard-from-barclays/",
+    "https://cards.barclaycardus.com/banking/credit-card/aarp/mastercard-world/co-brand-partner-site/be971ac5-4adc-4971-917e-bd44e931a8b7/",
+    "https://www.barclaycardus.com/applycontent/TnCs.jsp?tc48293"
   ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "notes": "Bonus rates may not apply via mobile/wireless card readers, mobile or digital wallets, marketplaces/resellers or third-party payment accounts.",
+    "rates": [
+      {
+        "category": "flights",
+        "rate": 3,
+        "channel": "any",
+        "note": "Airlines."
+      },
+      {
+        "category": "hotels",
+        "rate": 3,
+        "channel": "any",
+        "note": "Hotels and motels."
+      },
+      {
+        "category": "car_rental",
+        "rate": 3,
+        "channel": "any"
+      },
+      {
+        "category": "dining",
+        "rate": 2,
+        "channel": "any",
+        "note": "Restaurants and fast food."
+      }
+    ]
+  },
   "benefits": []
 }

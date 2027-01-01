@@ -16,12 +16,12 @@
     "spend": 15000,
     "days": 90,
     "details": "As high as 200,000; your offer may be lower.",
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "191f603ca5af9306d5db0fb208e9a646"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
     "https://www.uscreditcardguide.com/amex-business-gold-rewards-card/",
@@ -32,7 +32,7 @@
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "notes": "4X applies automatically to the top 2 of 6 eligible categories each billing cycle, not to all six.",
     "rates": [
       {
@@ -192,7 +192,7 @@
         "chatgpt"
       ],
       "matchVerified": false,
-      "notes": "U.S. ChatGPT Business subscriptions, added May 2026."
+      "notes": "U.S. ChatGPT Business subscriptions bought directly from OpenAI with 2 or more seats in one transaction; added May 2026."
     },
     {
       "id": "squarespace-credit",

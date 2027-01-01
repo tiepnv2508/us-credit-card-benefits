@@ -11,10 +11,25 @@
   "discontinued": false,
   "url": "https://www.usbank.com/credit-cards/shield-visa-credit-card.html",
   "imageUrl": "https://www.usbank.com/content/dam/usbank/en/images/illustrations/card-art/credit-cards/shield-credit-card-transparent.png",
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://www.usbank.com/credit-cards/shield-visa-credit-card.html"
+    "https://www.usbank.com/credit-cards/shield-visa-credit-card.html",
+    "https://rewards.usbank.com/benefits/card/ShieldBenefits"
   ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 0,
+    "lastVerified": "2027-01-01",
+    "notes": "Earns only on prepaid travel booked in the Travel Center; no rewards on other purchases.",
+    "rates": [
+      {
+        "category": "travel",
+        "rate": 4,
+        "channel": "issuer_portal",
+        "merchants": "Prepaid air, hotel and car reservations in the U.S. Bank Travel Center"
+      }
+    ]
+  },
   "benefits": [
     {
       "id": "consecutive-purchase-credit",

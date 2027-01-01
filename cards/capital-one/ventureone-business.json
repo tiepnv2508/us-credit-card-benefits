@@ -3,7 +3,7 @@
   "id": "capitalone-ventureone-business",
   "name": "VentureOne Business",
   "issuer": "CAPITAL_ONE",
-  "network": "visa",
+  "network": "mastercard",
   "isBusiness": true,
   "currency": "CAPITAL_ONE",
   "annualFee": 0,
@@ -15,19 +15,20 @@
     "amount": 50000,
     "spend": 4500,
     "days": 90,
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "c8d364bb32a8d2f6a359cf57a5e58cde"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://www.capitalone.com/small-business/credit-cards/ventureone-business/"
+    "https://www.capitalone.com/small-business/credit-cards/ventureone-business/",
+    "https://disclosures.capitalone.com/disclosure.43713.en-US.html"
   ],
   "earn": {
     "unit": "miles",
     "baseRate": 1.5,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "hotels",
@@ -40,6 +41,13 @@
         "rate": 5,
         "channel": "issuer_portal",
         "note": "Capital One Business Travel only."
+      },
+      {
+        "category": "entertainment",
+        "rate": 5,
+        "channel": "issuer_portal",
+        "merchants": "Capital One Entertainment purchases only",
+        "note": "Tickets bought on the Capital One Entertainment platform only; cardholder-exclusive pre-sale tickets and Capital One Hall/Arena ticketing excluded."
       }
     ]
   },

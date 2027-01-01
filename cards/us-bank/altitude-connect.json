@@ -15,20 +15,21 @@
     "amount": 20000,
     "spend": 1000,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "9a35bfe5845f7f9909244b1e3549b7e1"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html",
-    "https://www.nerdwallet.com/credit-cards/reviews/us-bank-altitude-connect"
+    "https://rewards.usbank.com/benefits/card/AltitudeConnectBenefits",
+    "https://mycardgtb.com/altitudeconnect"
   ],
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-11-11",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "hotels",
@@ -56,7 +57,7 @@
           "amount": 1000,
           "period": "quarter"
         },
-        "note": "$1,000 cap combined with EV charging; then 1X. Excludes discount stores/supercenters and wholesale clubs."
+        "note": "$1,000 cap combined with EV charging; then 1X. Excludes discount stores/supercenters, wholesale clubs and grocery stores."
       },
       {
         "category": "ev_charging",
@@ -66,7 +67,7 @@
           "amount": 1000,
           "period": "quarter"
         },
-        "note": "$1,000 cap combined with gas; then 1X. Excludes discount stores/supercenters and wholesale clubs."
+        "note": "$1,000 cap combined with gas; then 1X. Excludes discount stores/supercenters, wholesale clubs and grocery stores."
       },
       {
         "category": "dining",

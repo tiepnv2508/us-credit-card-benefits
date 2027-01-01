@@ -15,15 +15,39 @@
     "amount": 40000,
     "spend": 4000,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "824f4be5b9f38164fb8f44522467876e"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.skypassvisa.com/credit/visaSignatureCard.do"
   ],
+  "earn": {
+    "unit": "miles",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 2,
+        "channel": "any",
+        "merchants": "Korean Air tickets with Korean Air as the merchant of record"
+      },
+      {
+        "category": "hotels",
+        "rate": 2,
+        "channel": "any"
+      },
+      {
+        "category": "dining",
+        "rate": 2,
+        "channel": "any",
+        "note": "Restaurants, fast food, bars, takeout and delivery."
+      }
+    ]
+  },
   "benefits": [
     {
       "inApp": false,

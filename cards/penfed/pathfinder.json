@@ -13,13 +13,31 @@
   "legacyIds": [
     "9afcb83bfffcdc108fc3ac90a8b384da"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.penfed.org/content/dam/penfed/en/general/pdf/credit-cards/penfed-pathfinder-travel-credits.pdf",
     "https://www.insideflyer.com/posts/penfed-pathfinder-card-fee-no-longer-waived/",
     "https://www.penfed.org/credit-cards/pathfinder-rewards",
     "https://www.penfed.org/content/dam/penfed/general/pdf/creditcardpdfs/Visa/penfed-pathfinder-travel-credits.pdf"
   ],
+  "earn": {
+    "unit": "points",
+    "baseRate": 1.5,
+    "lastVerified": "2027-01-01",
+    "notes": "No cap. Points expire 5 years after they are earned.",
+    "rates": [
+      {
+        "category": "travel",
+        "rate": 3,
+        "channel": "any"
+      },
+      {
+        "category": "dining",
+        "rate": 3,
+        "channel": "any"
+      }
+    ]
+  },
   "benefits": [
     {
       "id": "air-travel-credit",
@@ -76,6 +94,6 @@
     "amount": 50000,
     "spend": 3000,
     "days": 90,
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   }
 }

@@ -15,16 +15,49 @@
     "amount": 40000,
     "spend": 2500,
     "days": 90,
-    "asOf": "2026-12-07"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "7e578b54e8976a7b9027124c56b2377f"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.cardless.com/cards/latam/compare",
-    "https://upgradedpoints.com/credit-cards/reviews/latam-airlines-world-elite-mastercard/"
+    "https://upgradedpoints.com/credit-cards/reviews/latam-airlines-world-elite-mastercard/",
+    "https://www.cardless.com/cards/latam/world-elite"
   ],
+  "earn": {
+    "unit": "miles",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "notes": "30% of miles earned on purchases also count as LATAM Pass Qualifying Points.",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 4,
+        "channel": "direct",
+        "merchants": "LATAM Airlines",
+        "note": "Charged directly with LATAM. On-board purchases earn 1X."
+      },
+      {
+        "category": "dining",
+        "rate": 3,
+        "channel": "any",
+        "note": "Excludes third-party delivery services, bars, nightclubs, coffee shops and restaurants inside hotels or other venues."
+      },
+      {
+        "category": "transit",
+        "rate": 3,
+        "channel": "any",
+        "note": "Taxis, trains, subways and public transit."
+      },
+      {
+        "category": "rideshare",
+        "rate": 3,
+        "channel": "any"
+      }
+    ]
+  },
   "benefits": [
     {
       "id": "courtesy-upgrade-south-america",
@@ -38,7 +71,7 @@
       "enrollmentRequired": false,
       "matchKeywords": [],
       "matchVerified": false,
-      "notes": "One LATAM Courtesy Segment per calendar year for a cabin upgrade on a flight within South America."
+      "notes": "One LATAM Courtesy Segment per calendar year for a cabin upgrade on a flight within South America. The terms say unused segments expire and are replaced each March 31. LATAM Pass Gold Plus and higher members get no extra segments from the card, nor do Gold members for this one."
     },
     {
       "id": "courtesy-upgrade-international",
@@ -52,7 +85,7 @@
       "enrollmentRequired": false,
       "matchKeywords": [],
       "matchVerified": false,
-      "notes": "One LATAM Courtesy Segment per calendar year for a cabin upgrade on a flight outside South America."
+      "notes": "One LATAM Courtesy Segment per calendar year for a cabin upgrade on a flight outside South America. The terms say unused segments expire and are replaced each March 31. LATAM Pass Gold Plus and higher members get no extra segments from the card."
     },
     {
       "id": "lounge-passes",
@@ -66,7 +99,7 @@
       "enrollmentRequired": false,
       "matchKeywords": [],
       "matchVerified": false,
-      "notes": "2 LATAM lounge passes per account year."
+      "notes": "2 LATAM lounge passes per account year, redeemed in the Cardless app: two visits for you, or one with a guest. LATAM-operated lounges only (MIA, BOG, EZE, SCL, GRU)."
     }
   ]
 }

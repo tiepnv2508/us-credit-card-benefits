@@ -3,22 +3,44 @@
   "id": "capitalone-spark-1-classic",
   "name": "Spark 1% Classic",
   "issuer": "CAPITAL_ONE",
-  "network": null,
+  "network": "mastercard",
   "isBusiness": true,
   "currency": "USD",
   "annualFee": 0,
   "afWaivedFirstYear": false,
   "discontinued": false,
   "url": "https://www.capitalone.com/small-business/credit-cards/spark-classic/",
-  "lastVerified": "2026-12-01",
+  "imageUrl": "https://ecm.capitalone.com/WCM/card/products/classic_new_2021_optimized.png",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://www.capitalone.com/small-business/credit-cards/spark-classic/"
+    "https://www.capitalone.com/small-business/credit-cards/spark-classic/",
+    "https://disclosures.capitalone.com/disclosure.43739.en-US.html"
   ],
   "earn": {
     "unit": "cashback_percent",
     "baseRate": 1,
-    "lastVerified": "2026-12-01",
-    "rates": []
+    "lastVerified": "2027-01-01",
+    "rates": [
+      {
+        "category": "hotels",
+        "rate": 5,
+        "channel": "issuer_portal",
+        "note": "Also vacation rentals. Capital One Business Travel only."
+      },
+      {
+        "category": "car_rental",
+        "rate": 5,
+        "channel": "issuer_portal",
+        "note": "Capital One Business Travel only."
+      },
+      {
+        "category": "entertainment",
+        "rate": 5,
+        "channel": "issuer_portal",
+        "merchants": "Capital One Entertainment purchases only",
+        "note": "Tickets bought on the Capital One Entertainment platform only; cardholder-exclusive pre-sale tickets and Capital One Hall/Arena ticketing excluded."
+      }
+    ]
   },
   "benefits": []
 }
