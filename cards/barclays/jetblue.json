@@ -15,20 +15,21 @@
     "amount": 10000,
     "spend": 1000,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "d760441e47fada8604f084285fbaeb39"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://cards.barclaycardus.com/banking/cards/jetblue-card/",
-    "https://www.barclaycardus.com/applycontent/TnCs.jsp?tc48257"
+    "https://www.barclaycardus.com/applycontent/TnCs.jsp?tc48257",
+    "https://www.jetblue.com/trueblue/credit-cards/jetblue-card-comparison"
   ],
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-11-11",
+    "lastVerified": "2027-01-01",
     "notes": "Bonus rates may not apply via mobile/wireless card readers, mobile or digital wallets, marketplaces/resellers or third-party payment accounts.",
     "rates": [
       {
@@ -52,5 +53,21 @@
       }
     ]
   },
-  "benefits": []
+  "benefits": [
+    {
+      "id": "inflight-savings",
+      "name": "50% back on inflight food and drinks",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "50% statement credit on eligible food and drink purchases on JetBlue-operated flights."
+    }
+  ]
 }

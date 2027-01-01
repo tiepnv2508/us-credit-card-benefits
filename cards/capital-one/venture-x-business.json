@@ -16,19 +16,21 @@
     "spend": 40000,
     "days": 120,
     "details": "Limited-time offer. Plus another 150,000 miles and a $1,000 Capital One Business Travel credit after spending $120,000 in the first 4 months.",
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "1d2ff07648fdd4b06d89ef0309f1c4cb"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://www.capitalone.com/small-business/credit-cards/venture-x-business/"
+    "https://www.capitalone.com/small-business/credit-cards/venture-x-business/",
+    "https://www.capitalone.com/credit-cards/disclosures/airport-lounge-terms/",
+    "https://disclosures.capitalone.com/disclosure.43719.en-US.html"
   ],
   "earn": {
     "unit": "miles",
     "baseRate": 2,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "notes": "Vacation rentals booked through Capital One Business Travel earn 5X.",
     "rates": [
       {
@@ -48,6 +50,13 @@
         "rate": 5,
         "channel": "issuer_portal",
         "note": "Capital One Business Travel only."
+      },
+      {
+        "category": "entertainment",
+        "rate": 5,
+        "channel": "issuer_portal",
+        "merchants": "Capital One Entertainment purchases only",
+        "note": "Tickets bought on the Capital One Entertainment platform only; cardholder-exclusive pre-sale tickets and Capital One Hall/Arena ticketing excluded."
       }
     ]
   },
@@ -93,7 +102,8 @@
       "value": null,
       "frequency": "annual",
       "alignment": "anniversary",
-      "category": "lounge"
+      "category": "lounge",
+      "notes": "Primary cardholder only. After $75,000 in purchases in a calendar year, 2 guests (1 at Landings) enter free until January 31 two years later."
     },
     {
       "inApp": false,
@@ -107,7 +117,8 @@
       "value": null,
       "frequency": "annual",
       "alignment": "anniversary",
-      "category": "lounge"
+      "category": "lounge",
+      "notes": "Primary cardholder only. Up to 2 free guests per visit."
     },
     {
       "inApp": false,

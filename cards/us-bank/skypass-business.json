@@ -15,15 +15,55 @@
     "amount": 50000,
     "spend": 5000,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "cf146925642ec392eee6c924cfc7ec0d"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.skypassvisa.com/credit/visaBusinessCard.do"
   ],
+  "earn": {
+    "unit": "miles",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 2,
+        "channel": "any",
+        "merchants": "Korean Air tickets with Korean Air as the merchant of record"
+      },
+      {
+        "category": "gas",
+        "rate": 2,
+        "channel": "any"
+      },
+      {
+        "category": "ev_charging",
+        "rate": 2,
+        "channel": "any"
+      },
+      {
+        "category": "phone_internet",
+        "rate": 2,
+        "channel": "any",
+        "merchants": "Cell phone service providers"
+      },
+      {
+        "category": "office_supplies",
+        "rate": 2,
+        "channel": "any"
+      },
+      {
+        "category": "dining",
+        "rate": 2,
+        "channel": "any",
+        "note": "Restaurants, fast food, bars, takeout and delivery."
+      }
+    ]
+  },
   "benefits": [
     {
       "inApp": false,

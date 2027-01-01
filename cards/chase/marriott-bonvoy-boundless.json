@@ -14,7 +14,7 @@
   "legacyIds": [
     "6a4a30b866d4d37216b9d586a15ad1cc"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless",
     "https://www.instacart.com/p/chase-cobrands",
@@ -23,7 +23,7 @@
   "earn": {
     "unit": "points",
     "baseRate": 2,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "brand",
@@ -92,7 +92,7 @@
         "airline"
       ],
       "matchVerified": false,
-      "notes": "$50 statement credit after $250+ spent directly with airlines in each period. New cardmembers (applied 6/4-12/31/2026): 6/4-12/31/2026 and 1/1-6/30/2027. Existing cardmembers (by 1/7/2026; one-time activation required): 1/1-6/30/2026 and 7/1-12/31/2026.",
+      "notes": "$50 statement credit after $250+ spent directly with airlines 1/1-6/30/2027, only for cardmembers who applied 6/4-12/31/2026 (registered automatically). The offer for existing cardmembers (by 1/7/2026) ended 12/31/2026.",
       "endDate": "2027-06-30"
     },
     {

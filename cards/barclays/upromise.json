@@ -15,19 +15,21 @@
     "amount": 100,
     "spend": 500,
     "days": 90,
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01",
+    "details": "Upromise.com also links a limited-time version: $200 after $1,000 in the first 90 days."
   },
   "legacyIds": [
     "d0fa846548af110fa31bc7bfa25828df"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://cards.barclaycardus.com/banking/cards/upromise-world-mastercard/"
+    "https://cards.barclaycardus.com/banking/cards/upromise-world-mastercard/",
+    "https://www.barclaycardus.com/applycontent/TnCs.jsp?tc49263"
   ],
   "earn": {
     "unit": "cashback_percent",
     "baseRate": 1.25,
-    "lastVerified": "2026-11-11",
+    "lastVerified": "2027-01-01",
     "notes": "1.529% on all purchases when the Upromise account is linked to an eligible College Savings Plan or Trump Account (530A). Separate: up to $250/yr cash back on gift cards at MyGiftCardsPlus.",
     "rates": []
   },

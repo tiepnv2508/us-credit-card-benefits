@@ -14,14 +14,93 @@
     "amount": 38000,
     "spend": 3000,
     "days": 90,
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "0d2caa1705cde187692a28873930c605"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://pay.cathaypacific.com/en_US/offers/uscreditcard.html"
   ],
-  "benefits": []
+  "earn": {
+    "unit": "miles",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 3,
+        "channel": "any",
+        "merchants": "Cathay Pacific and HK Express travel and in-flight purchases"
+      },
+      {
+        "category": "dining",
+        "rate": 2,
+        "channel": "any",
+        "note": "Includes eligible dining delivery services."
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "id": "priority-check-in",
+      "name": "Cathay priority check-in",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Check in at the Premium Economy airport counters, with companions travelling with the primary cardholder."
+    },
+    {
+      "id": "priority-boarding",
+      "name": "Cathay priority boarding",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Board with Premium Economy on flights operated by Cathay Pacific (primary cardholder)."
+    },
+    {
+      "id": "award-discount",
+      "name": "10% off hotel & experience awards",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "10% redemption discount on hotel and experiences awards paid with Asia Miles."
+    },
+    {
+      "id": "status-points",
+      "name": "Cathay Status Points from spend",
+      "type": "perk",
+      "value": null,
+      "frequency": "monthly",
+      "alignment": "calendar",
+      "category": "bonus",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "10 Status Points for every $5,000 in eligible purchases made in a month, up to 100 Status Points per calendar year. The threshold is monthly, so it is not tracked as yearly spend."
+    }
+  ]
 }

@@ -15,19 +15,19 @@
     "amount": 20000,
     "spend": 1000,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "ce08e0bddd774433cb77be87f5d6af76"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://creditcards.wellsfargo.com/autograph-visa-credit-card"
   ],
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-11-11",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "dining",

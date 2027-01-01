@@ -15,17 +15,17 @@
     "amount": 150000,
     "spend": 4000,
     "days": 90,
-    "asOf": "2026-12-01",
+    "asOf": "2027-01-01",
     "details": "Plus 10,000 bonus points after adding an authorized user in the first 3 months."
   },
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier-select"
   ],
   "earn": {
     "unit": "points",
     "baseRate": 3,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "brand",

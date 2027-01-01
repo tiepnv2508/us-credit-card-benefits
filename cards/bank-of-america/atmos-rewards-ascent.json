@@ -16,12 +16,12 @@
     "spend": 2500,
     "days": 90,
     "details": "Plus a $99 Companion Fare (plus taxes and fees from $23). Online-only offer.",
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "12a1230229f936ee5f7b2d333e796ab8"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.alaskaair.com/atmosrewards/content/credit-cards/benefits/visa-ascent",
     "https://upgradedpoints.com/credit-cards/reviews/atmos-rewards-ascent-visa-card/",
@@ -32,7 +32,7 @@
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-11-11",
+    "lastVerified": "2027-01-01",
     "notes": "10% relationship bonus on points earned if the primary or joint cardholder has a qualifying Bank of America deposit or Merrill account. Auto-enrolled in Atmos Rewards Dining (Rewards Network): 1 point per $2 at participating restaurants.",
     "rates": [
       {
@@ -90,6 +90,65 @@
       "alignment": "anniversary",
       "category": "travel",
       "notes": "$99 Companion Fare (plus taxes and fees from $23) on Alaska/Hawaiian flights within North America, issued each account anniversary after $6,000+ in purchases during the anniversary year."
+    },
+    {
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "id": "free-checked-bag",
+      "name": "Free first checked bag",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "notes": "First checked bag free for any cardholder and up to 6 guests on the same reservation when the flight is paid with the card (Alaska, Hawaiian, Horizon or SkyWest operated)."
+    },
+    {
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "id": "preferred-boarding",
+      "name": "Preferred boarding",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "notes": "Any cardholder and up to 6 guests on the same reservation board before general boarding when airfare is paid with the card and the Atmos Rewards number is on the reservation."
+    },
+    {
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "id": "inflight-cashback",
+      "name": "20% back on inflight",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "notes": "20% statement credit on onboard food and drink (and Wi-Fi on Alaska Airlines) paid with the card."
+    },
+    {
+      "inApp": false,
+      "enrollmentRequired": false,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "id": "lounge-membership-discount",
+      "name": "$100 off Alaska Lounge+",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "lounge",
+      "notes": "$100 off an annual Alaska Lounge+ membership bought with the card. Not combinable with other Lounge+ discounts."
     }
   ]
 }

@@ -16,14 +16,65 @@
     "spend": 1000,
     "days": 90,
     "details": "Within the first 3 billing cycles. Plus 5,000 points for adding an authorized user.",
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "1f13c36d3b8218b1a22d5ab050d30b09"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://www.amtrak.com/Apply"
+    "https://www.amtrak.com/Apply",
+    "https://www.firstbankcard.com/lynx/#/soct/NBNW58W7VHMYB"
   ],
-  "benefits": []
+  "earn": {
+    "unit": "points",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 2,
+        "channel": "any",
+        "merchants": "Amtrak",
+        "note": "Includes onboard purchases and Amtrak Vacations."
+      },
+      {
+        "category": "dining",
+        "rate": 2,
+        "channel": "any"
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "id": "onboard-food-rebate",
+      "name": "10% back on onboard food & drinks",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "10% rebate as a statement credit on Amtrak food and beverage purchases charged to the card. Allow up to 8 weeks."
+    },
+    {
+      "id": "points-rebate",
+      "name": "5% points rebate on Amtrak travel",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "5% of your points back when you redeem points for Amtrak travel."
+    }
+  ]
 }

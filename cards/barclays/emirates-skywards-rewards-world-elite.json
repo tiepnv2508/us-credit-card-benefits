@@ -15,14 +15,65 @@
     "amount": 40000,
     "spend": 3000,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "e33253806e1da76436e527e3c7b6179d"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://cards.barclaycardus.com/banking/cards/emirates-skywards-rewards-world-elite-mastercard/"
+    "https://cards.barclaycardus.com/banking/cards/emirates-skywards-rewards-world-elite-mastercard/",
+    "https://cards.barclaycardus.com/banking/credit-card/emirates/banner/prequal/f5fe78c5-dd37-4e80-8c34-ad773a8184cb/",
+    "https://www.barclaycardus.com/applycontent/TnCs.jsp?tc48264"
   ],
-  "benefits": []
+  "earn": {
+    "unit": "miles",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "notes": "Bonus rates may not apply via mobile/wireless card readers, mobile or digital wallets, marketplaces/resellers or third-party payment accounts.",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 3,
+        "channel": "direct",
+        "merchants": "Emirates",
+        "note": "emirates.com or an Emirates sales office; inflight purchases excluded."
+      },
+      {
+        "category": "flights",
+        "rate": 2,
+        "channel": "any"
+      },
+      {
+        "category": "hotels",
+        "rate": 2,
+        "channel": "any"
+      },
+      {
+        "category": "car_rental",
+        "rate": 2,
+        "channel": "any"
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "id": "silver-status",
+      "name": "Emirates Skywards Silver status",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "unlockSpend": {
+        "amount": 20000,
+        "window": "anniversary"
+      },
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Skywards Silver is complimentary for the first year from account opening; to keep it in later years, spend $20,000 on purchases in the cardmembership year."
+    }
+  ]
 }

@@ -16,12 +16,12 @@
     "spend": 3000,
     "days": 180,
     "details": "Statement credit.",
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "04abf9273e03fbe626fe80a9ffd53523"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://upgradedpoints.com/news/amex-blue-cash-cards-disney-streaming-credit/",
     "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/",
@@ -32,7 +32,7 @@
   "earn": {
     "unit": "cashback_percent",
     "baseRate": 1,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "groceries",
@@ -86,7 +86,7 @@
         "disney"
       ],
       "matchVerified": false,
-      "notes": "Monthly subscriptions at DisneyPlus.com, Hulu.com or Stream.ESPN.com (incl. bundles). Raised from $7 to $10 in late 2025; no minimum spend."
+      "notes": "Monthly or annual subscriptions at DisneyPlus.com, Hulu.com or Stream.ESPN.com (incl. bundles); an annual subscription earns one $10 credit in the month bought. Raised from $7 to $10 in late 2025; no minimum spend."
     }
   ]
 }

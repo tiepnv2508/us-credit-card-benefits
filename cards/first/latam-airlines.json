@@ -15,14 +15,48 @@
     "amount": 15000,
     "spend": 1000,
     "days": 90,
-    "asOf": "2026-12-07"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "73015adf7b2ca52331e05203c4ad5462"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://latampass.latam.com/en_us/earn-miles/latam-airlines-credit-cards"
+    "https://latampass.latam.com/en_us/earn-miles/latam-airlines-credit-cards",
+    "https://www.cardless.com/cards/latam/compare",
+    "https://www.cardless.com/cards/latam/mastercard"
   ],
+  "earn": {
+    "unit": "miles",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "notes": "30% of miles earned on purchases also count as LATAM Pass Qualifying Points.",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 3,
+        "channel": "direct",
+        "merchants": "LATAM Airlines",
+        "note": "Charged directly with LATAM. On-board purchases earn 1X."
+      },
+      {
+        "category": "dining",
+        "rate": 2,
+        "channel": "any",
+        "note": "Excludes third-party delivery services, bars, nightclubs, coffee shops and restaurants inside hotels or other venues."
+      },
+      {
+        "category": "transit",
+        "rate": 2,
+        "channel": "any",
+        "note": "Taxis, trains, subways and public transit."
+      },
+      {
+        "category": "rideshare",
+        "rate": 2,
+        "channel": "any"
+      }
+    ]
+  },
   "benefits": []
 }

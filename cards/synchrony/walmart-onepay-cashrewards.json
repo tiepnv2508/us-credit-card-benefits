@@ -13,9 +13,25 @@
   "legacyIds": [
     "145320d72bf260a11a537333d4425820"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://www.onepay.com/credit-card"
+    "https://www.onepay.com/credit-card",
+    "https://www.onepay.com/legal/onepay-rewards-terms"
   ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 1.5,
+    "lastVerified": "2027-01-01",
+    "notes": "Earned as OnePay Points (100 points = $1). No cap.",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 3,
+        "channel": "any",
+        "merchants": "Walmart U.S. stores and Walmart.com",
+        "note": "5% for Walmart+ members whose membership is linked to the card in the OnePay app."
+      }
+    ]
+  },
   "benefits": []
 }

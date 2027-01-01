@@ -10,22 +10,25 @@
   "afWaivedFirstYear": true,
   "discontinued": false,
   "url": "https://creditcards.aa.com/credit-cards/citi-platinum-card-american-airlines-direct/",
+  "notes": "From January 24, 2027: Citi lists a $150 annual fee (now $99), a $100/year inflight credit, a Global Entry/PreCheck credit, free Walmart+, 3X on AA's hotel and car sites, and 2X on streaming, transit and EV charging. Not active before that date.",
   "imageUrl": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/citi-aadvantage-platinum-elite-credit-card/citi-aadvantage-platinum-elite-credit-card_306x192.webp",
   "signupBonus": {
     "amount": 80000,
     "spend": 3500,
     "days": 120,
-    "asOf": "2026-12-07",
+    "asOf": "2027-01-01",
     "details": "Limited-time offer."
   },
   "legacyIds": [
     "a497d6ba509538db9e3e4a3e5e313fe9"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://creditcards.aa.com/credit-cards/citi-platinum-card-american-airlines-direct/",
     "https://creditcards.aa.com/plat_standard",
-    "https://www.citi.com/credit-cards/citi-aadvantage-platinum-select-world-elite-mastercard"
+    "https://www.citi.com/credit-cards/citi-aadvantage-platinum-select-world-elite-mastercard",
+    "https://creditcards.aa.com/card-benefits/platinum-terms/",
+    "https://citicards.citi.com/usc/aaplatinumrefresh/default.htm"
   ],
   "earn": {
     "unit": "miles",
@@ -50,7 +53,7 @@
         "merchants": "Purchases billed by American Airlines as merchant of record"
       }
     ],
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2027-01-01"
   },
   "benefits": [
     {
@@ -85,7 +88,7 @@
       "frequency": "annual",
       "alignment": "anniversary",
       "category": "travel",
-      "notes": "Only after $20,000+ in purchases in the cardmembership year and renewal."
+      "notes": "Only after $20,000+ in purchases in the cardmembership year and renewal. Becomes $150 from January 24, 2027."
     },
     {
       "inApp": false,

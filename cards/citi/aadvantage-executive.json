@@ -15,18 +15,19 @@
     "amount": 80000,
     "spend": 8000,
     "days": 90,
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "3543149f6555df6f7e4974923c55d853"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://creditcards.aa.com/citi-executive-card-american-airlines-direct/",
     "https://thepointsguy.com/news/citi-aadvantage-executive-mastercard-refresh-2026/",
     "https://awardwallet.com/news/american-aadvantage/citi-aadvantage-executive-card-2026-refresh/",
     "https://creditcards.aa.com/exec_standard",
-    "https://www.citi.com/credit-cards/citi-aadvantage-executive-world-legend-mastercard"
+    "https://www.citi.com/credit-cards/citi-aadvantage-executive-world-legend-mastercard",
+    "https://creditcards.aa.com/card-benefits/executive-terms/"
   ],
   "earn": {
     "unit": "miles",
@@ -52,7 +53,7 @@
         "note": "5X after $150,000 in purchases in a calendar year, for the rest of that year."
       }
     ],
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2027-01-01"
   },
   "benefits": [
     {

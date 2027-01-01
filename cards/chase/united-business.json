@@ -16,12 +16,12 @@
     "spend": 5000,
     "days": 90,
     "details": "Plus 2,000 Premier qualifying points (PQP), and 10,000 bonus miles after adding an employee card in the first 3 months (up to 100,000 miles total).",
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "8101f7827e3a1e797b09653f117b72d9"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://creditcards.chase.com/business-credit-cards/united/united-business-card",
     "https://www2.theexplorercard.com/business-rewards-cards/business-card",
@@ -33,7 +33,7 @@
   "earn": {
     "unit": "miles",
     "baseRate": 1,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "brand",

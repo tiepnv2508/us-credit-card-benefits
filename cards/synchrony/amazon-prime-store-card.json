@@ -3,7 +3,7 @@
   "id": "synchrony-amazon-prime-store-card",
   "name": "Amazon Prime Store Card",
   "issuer": "SYNCHRONY",
-  "network": "visa",
+  "network": null,
   "isBusiness": false,
   "currency": "USD",
   "annualFee": 0,
@@ -14,9 +14,24 @@
   "legacyIds": [
     "25e394e76617c0a660b48d7c5c4449ea"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.amazon.com/Synchrony-Bank-Amazon-com-Store-Card/dp/B008A0GNA8"
   ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 0,
+    "lastVerified": "2027-01-01",
+    "notes": "Store card: accepted only at Amazon, Whole Foods Market (with the in-store code) and sites that take Amazon Pay.",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 5,
+        "channel": "any",
+        "merchants": "Amazon.com, Amazon physical stores, Whole Foods Market",
+        "note": "Needs an eligible Prime membership. Not combined with special financing or equal monthly payments; Amazon Pay purchases earn nothing."
+      }
+    ]
+  },
   "benefits": []
 }

@@ -16,12 +16,12 @@
     "spend": 8000,
     "days": 180,
     "details": "As high as 100,000; your offer may be lower.",
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "cafe43d37256bec116dff4be6cced2cf"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
     "https://upgradedpoints.com/news/amex-gold-easier-to-use-benefits-refresh/",
@@ -30,7 +30,7 @@
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "dining",

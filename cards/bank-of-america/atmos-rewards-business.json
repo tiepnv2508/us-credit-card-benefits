@@ -6,29 +6,61 @@
   "network": "visa",
   "isBusiness": true,
   "currency": "ALASKA",
-  "annualFee": 95,
+  "annualFee": 195,
   "afWaivedFirstYear": false,
   "discontinued": false,
-  "url": "https://www.bankofamerica.com/smallbusiness/credit-cards/products/alaska-airlines-business-credit-card/",
+  "url": "https://business.bankofamerica.com/en/credit-cards/atmos-rewards",
+  "notes": "Relaunched November 18, 2026 with a flat $195 company fee (no fee for employee cards). Accounts opened before that date keep an earlier benefit list: annual Companion Fare, 2x on gas, EV charging, shipping and local transit, and no lounge passes.",
   "imageUrl": "https://news.alaskaair.com/wp-content/uploads/2025/08/AS-Atmos-Business-Card.png",
   "signupBonus": {
     "amount": 90000,
     "spend": 6000,
     "days": 90,
     "details": "Limited-time online offer.",
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "9e42d6cf9c6dcfda0cf7d5f5f015285d"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.bankofamerica.com/smallbusiness/credit-cards/products/alaska-airlines-business-credit-card/",
     "https://upgradedpoints.com/credit-cards/reviews/atmos-rewards-visa-business-card/",
     "https://www.nerdwallet.com/business/credit-cards/reviews/atmos-rewards-visa-signature-business",
     "https://www.alaskaair.com/atmosrewards/content/credit-cards/visa-small-business",
-    "https://www.bankofamerica.com/smallbusiness/credit-cards/"
+    "https://www.bankofamerica.com/smallbusiness/credit-cards/",
+    "https://business.bankofamerica.com/en/credit-cards/atmos-rewards",
+    "https://www.bankofamerica.com/smallbusiness/credit-cards/terms-and-conditions/?campaignid=4082063&productoffercode=K8&locale=en_US",
+    "https://www.alaskaair.com/atmosrewards/content/credit-cards/benefits/visa-small-business"
   ],
+  "earn": {
+    "unit": "points",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "notes": "10% bonus on points with an eligible BofA small business or Merrill business account. Accounts opened before November 18, 2026 earn 3x Alaska/Hawaiian and 2x gas, EV charging, shipping and local transit instead.",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 10,
+        "channel": "direct",
+        "merchants": "Flights booked on the Atmos for Business site",
+        "note": "Not stacked with the 3x rate; seat upgrades and bookings elsewhere do not count."
+      },
+      {
+        "category": "brand",
+        "rate": 3,
+        "channel": "direct",
+        "merchants": "Alaska Airlines and Hawaiian Airlines",
+        "note": "Tickets, flight subscriptions, inflight and in-lounge food/drink, lounge memberships, cargo, vacation packages booked directly with Alaska/Hawaiian."
+      },
+      {
+        "category": "dining",
+        "rate": 2,
+        "channel": "any",
+        "note": "Restaurants, fast food, caterers and bars."
+      }
+    ]
+  },
   "benefits": [
     {
       "inApp": false,
@@ -40,13 +72,142 @@
       "matchKeywords": [],
       "matchVerified": false,
       "id": "companion-fare",
-      "name": "Companion Fare",
+      "name": "Companion Fare (older accounts)",
       "type": "perk",
       "value": null,
       "frequency": "annual",
       "alignment": "anniversary",
       "category": "travel",
-      "notes": "$99 Companion Fare (plus taxes and fees from $23) issued each account anniversary after $6,000+ in purchases during the anniversary year. Annual fee is $70 per company + $25 per card."
+      "notes": "Only for accounts opened before November 18, 2026: $99 Companion Fare (plus taxes and fees from $23) issued each account anniversary after $6,000+ in purchases during the anniversary year. The fee on those accounts was $70 per company + $25 per card."
+    },
+    {
+      "inApp": false,
+      "enrollmentRequired": false,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "id": "alaska-lounge-passes",
+      "name": "Alaska Lounge pass",
+      "type": "perk",
+      "value": null,
+      "frequency": "quarterly",
+      "alignment": "calendar",
+      "category": "lounge",
+      "notes": "1 Alaska Lounge pass each calendar quarter (4 a year), credited January 1, April 1, July 1 and October 1. Passes expire at the end of the quarter. Not listed for accounts opened before November 18, 2026."
+    },
+    {
+      "inApp": false,
+      "enrollmentRequired": false,
+      "unlockSpend": {
+        "amount": 100000,
+        "window": "anniversary"
+      },
+      "matchKeywords": [],
+      "matchVerified": false,
+      "id": "global-flight-discount",
+      "name": "50% Global Flight Discount code",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "notes": "50% off the base fare of one eligible Alaska or Hawaiian saver or main cabin ticket for one passenger after $100,000 in purchases in the card anniversary year; a second code after $200,000. Valid 12 months. Not listed for accounts opened before November 18, 2026."
+    },
+    {
+      "inApp": false,
+      "enrollmentRequired": false,
+      "unlockSpend": {
+        "amount": 100000,
+        "window": "anniversary"
+      },
+      "matchKeywords": [],
+      "matchVerified": false,
+      "id": "status-points-award",
+      "name": "10,000 status points award",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "bonus",
+      "notes": "10,000 Atmos status points after $100,000 in purchases in the card anniversary year; another 10,000 after $200,000. Not listed for accounts opened before November 18, 2026."
+    },
+    {
+      "inApp": false,
+      "enrollmentRequired": false,
+      "matchKeywords": [
+        "precheck",
+        "tsa",
+        "global"
+      ],
+      "matchVerified": false,
+      "id": "global-entry-precheck",
+      "name": "Global Entry / PreCheck",
+      "type": "credit",
+      "value": 120,
+      "frequency": "custom",
+      "intervalMonths": 48,
+      "alignment": "anniversary",
+      "category": "security",
+      "notes": "Up to $120 per account toward TSA PreCheck or Global Entry application fees every four years. Not listed for accounts opened before November 18, 2026."
+    },
+    {
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "id": "free-checked-bag",
+      "name": "Free first checked bag",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "notes": "First checked bag free for any cardholder and up to 6 guests on the same reservation when the flight is paid with the card (Alaska, Hawaiian, Horizon or SkyWest operated)."
+    },
+    {
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "id": "preferred-boarding",
+      "name": "Preferred boarding",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "notes": "Any cardholder and up to 6 guests on the same reservation board before general boarding when airfare is paid with the card and the Atmos Rewards number is on the reservation."
+    },
+    {
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "id": "inflight-cashback",
+      "name": "20% back on inflight",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "notes": "20% statement credit on onboard food and drink (and Wi-Fi on Alaska Airlines) paid with the card."
+    },
+    {
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "id": "same-day-change-waiver",
+      "name": "Same-day change fee waiver",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "notes": "No fee for same-day confirmed changes on Alaska-operated flights for the primary cardholder. Saver fares excluded. Not listed for accounts opened before November 18, 2026."
     }
   ]
 }

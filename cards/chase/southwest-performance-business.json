@@ -15,12 +15,12 @@
     "amount": 80000,
     "spend": 5000,
     "days": 90,
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "682a4f0c425d15b5ca34214378cfc3de"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
     "https://www.instacart.com/p/chase-southwest-airlines",
@@ -30,7 +30,8 @@
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
+    "notes": "Also earns 1 Tier Qualifying Point (TQP) toward Rapid Rewards tier status per $1 in purchases from 1/1/2027.",
     "rates": [
       {
         "category": "brand",
@@ -264,7 +265,7 @@
         "window": "calendar"
       },
       "endDate": "2026-12-31",
-      "notes": "2,500 tier qualifying points toward A-List / A-List Preferred for each $5,000 in purchases in the year (year runs to the December statement). Chase lists it through 12/31/2026. From 1/1/2027 the card instead earns 1 TQP per $1 in purchases (not a threshold perk)."
+      "notes": "Ended 12/31/2026: 2,500 tier qualifying points (TQPs) toward Rapid Rewards status for each $5,000 in purchases posted by then. Replaced from 1/1/2027 by 1 TQP per $1 in purchases, with no threshold."
     }
   ]
 }

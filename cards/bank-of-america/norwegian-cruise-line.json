@@ -16,12 +16,38 @@
     "spend": 1500,
     "days": 90,
     "details": "Limited-time online offer ($300 onboard credit value).",
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.bankofamerica.com/credit-cards/products/norwegian-cruise-lines-credit-card/",
-    "https://www.ncl.com/world-points"
+    "https://www.ncl.com/world-points",
+    "https://www.bankofamerica.com/credit-cards/terms-and-conditions/?campaignid=4079074&productoffercode=9Y&locale=en_US"
   ],
+  "earn": {
+    "unit": "points",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 3,
+        "channel": "any",
+        "merchants": "Norwegian Cruise Line",
+        "note": "The statement line must show Norwegian Cruise Line or one of its ships."
+      },
+      {
+        "category": "flights",
+        "rate": 2,
+        "channel": "any",
+        "note": "Airline purchases."
+      },
+      {
+        "category": "hotels",
+        "rate": 2,
+        "channel": "any"
+      }
+    ]
+  },
   "benefits": []
 }

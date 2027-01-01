@@ -15,19 +15,20 @@
     "amount": 40000,
     "spend": 1000,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "2745fd62ecf1bba1056f7933b1ab285e"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://creditcards.wellsfargo.com/wells-fargo-choice-privileges-credit-cards"
+    "https://creditcards.wellsfargo.com/wells-fargo-choice-privileges-credit-cards",
+    "https://www.wellsfargo.com/credit-cards/documents/choice-benefits/"
   ],
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-11-11",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "brand",
@@ -65,5 +66,21 @@
       }
     ]
   },
-  "benefits": []
+  "benefits": [
+    {
+      "id": "gold-elite-status",
+      "name": "Choice Privileges Gold Elite status",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "hotel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "10 Elite Qualifying Nights each calendar year, enough for Gold Elite. Posts within 14 days of account opening, then within 14 days of January 1."
+    }
+  ]
 }

@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-01",
+  "asOf": "2027-01-01",
   "unit": "US cents per point or mile",
   "method": "Median of the published estimates below, rounded to 0.05. An estimate for comparing currencies, never a promised redemption value.",
   "ownerSet": { "HYATT": "Set by the app owner on 2026-11-01 instead of the median. Do not change without the owner." },
@@ -29,8 +29,8 @@
     "MARRIOTT": 0.7,
     "HYATT": 1.4,
     "IHG": 0.55,
-    "WYNDHAM": 0.6,
-    "CHOICE": 0.7,
+    "WYNDHAM": 0.55,
+    "CHOICE": 0.8,
     "BEST_WESTERN": 0.6
   }
 }

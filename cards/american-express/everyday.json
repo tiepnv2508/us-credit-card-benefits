@@ -14,10 +14,54 @@
   "legacyIds": [
     "54fddf9e59dfad730320eb65a04b7ea5"
   ],
-  "lastVerified": "2026-11-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://global.americanexpress.com/card-benefits/view-all/amex-everyday",
-    "https://www.americanexpress.com/us/credit-cards/view-all-personal-credit-cards/"
+    "https://www.americanexpress.com/us/credit-cards/view-all-personal-credit-cards/",
+    "https://global.americanexpress.com/card-benefits/terms/amex-everyday"
   ],
+  "earn": {
+    "unit": "points",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "notes": "20 or more purchases in a billing period earn 20% extra points on those purchases, less returns and credits. Not included in the rates shown.",
+    "rates": [
+      {
+        "category": "groceries",
+        "rate": 2,
+        "channel": "any",
+        "cap": {
+          "amount": 6000,
+          "period": "year"
+        },
+        "merchants": "U.S. supermarkets",
+        "note": "Per calendar year, then 1X. Superstores, warehouse clubs, convenience stores and meal-kit delivery are not supermarkets."
+      },
+      {
+        "category": "flights",
+        "rate": 2,
+        "channel": "issuer_portal",
+        "merchants": "AmexTravel.com or Amex Travel App"
+      },
+      {
+        "category": "hotels",
+        "rate": 2,
+        "channel": "issuer_portal",
+        "merchants": "Prepaid hotels on AmexTravel.com or Amex Travel App"
+      },
+      {
+        "category": "car_rental",
+        "rate": 2,
+        "channel": "issuer_portal",
+        "merchants": "Prepaid car rentals on AmexTravel.com or Amex Travel App"
+      },
+      {
+        "category": "travel",
+        "rate": 2,
+        "channel": "issuer_portal",
+        "merchants": "Cruises and prepaid short-term rentals on AmexTravel.com or Amex Travel App"
+      }
+    ]
+  },
   "benefits": []
 }

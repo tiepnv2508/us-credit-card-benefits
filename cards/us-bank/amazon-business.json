@@ -10,11 +10,189 @@
   "afWaivedFirstYear": false,
   "discontinued": false,
   "url": "https://www.usbank.com/business-banking/business-credit-cards/amazon-business-credit-cards.html",
+  "notes": "Earns 3% back at Amazon without Prime; the account becomes the Prime Business Card (5%) if the business owner has an eligible Prime membership. The welcome offer is shown only after signing in to Amazon.",
   "imageUrl": "https://m.media-amazon.com/images/G/01/SBCC/ZenithTest/DetailPage/SBCC_US_Core_DP_Comparison_2x_280x176.png",
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.usbank.com/business-banking/business-credit-cards.html",
-    "https://www.usbank.com/business-banking/business-credit-cards/amazon-business-credit-cards.html"
+    "https://www.usbank.com/business-banking/business-credit-cards/amazon-business-credit-cards.html",
+    "https://onboarding.usbank.com/access/terms-HD8W35MF2E55E4S"
   ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 3,
+        "channel": "any",
+        "merchants": "Amazon.com, Amazon Business, AWS, Whole Foods Market (U.S.)",
+        "cap": {
+          "amount": 150000,
+          "period": "year"
+        },
+        "note": "All cardmembers combined per calendar year, then 1%. Excludes Amazon Pharmacy, Advertising, Shipping, Pay and non-U.S. sites. No rewards when you choose an ExtendPay plan."
+      },
+      {
+        "category": "travel",
+        "rate": 3,
+        "channel": "issuer_portal",
+        "merchants": "Prepaid travel in the U.S. Bank Travel Center"
+      },
+      {
+        "category": "advertising",
+        "rate": 2,
+        "channel": "any",
+        "cap": {
+          "amount": 150000,
+          "period": "year"
+        },
+        "note": "Only if among your top 3 categories outside Amazon that billing cycle. $150,000 cap combined per calendar year, then 1%."
+      },
+      {
+        "category": "other",
+        "rate": 2,
+        "channel": "any",
+        "merchants": "Computer and software services; accounting and tax services",
+        "cap": {
+          "amount": 150000,
+          "period": "year"
+        },
+        "note": "Only if among your top 3 categories outside Amazon that billing cycle. $150,000 cap combined per calendar year, then 1%."
+      },
+      {
+        "category": "office_supplies",
+        "rate": 2,
+        "channel": "any",
+        "cap": {
+          "amount": 150000,
+          "period": "year"
+        },
+        "note": "Only if among your top 3 categories outside Amazon that billing cycle. $150,000 cap combined per calendar year, then 1%."
+      },
+      {
+        "category": "flights",
+        "rate": 2,
+        "channel": "any",
+        "cap": {
+          "amount": 150000,
+          "period": "year"
+        },
+        "note": "Only if among your top 3 categories outside Amazon that billing cycle. $150,000 cap combined per calendar year, then 1%."
+      },
+      {
+        "category": "hotels",
+        "rate": 2,
+        "channel": "any",
+        "cap": {
+          "amount": 150000,
+          "period": "year"
+        },
+        "note": "Only if among your top 3 categories outside Amazon that billing cycle. $150,000 cap combined per calendar year, then 1%."
+      },
+      {
+        "category": "utilities",
+        "rate": 2,
+        "channel": "any",
+        "cap": {
+          "amount": 150000,
+          "period": "year"
+        },
+        "note": "Only if among your top 3 categories outside Amazon that billing cycle. $150,000 cap combined per calendar year, then 1%."
+      },
+      {
+        "category": "phone_internet",
+        "rate": 2,
+        "channel": "any",
+        "merchants": "Cell phone service providers",
+        "cap": {
+          "amount": 150000,
+          "period": "year"
+        },
+        "note": "Only if among your top 3 categories outside Amazon that billing cycle. $150,000 cap combined per calendar year, then 1%."
+      },
+      {
+        "category": "drugstores",
+        "rate": 2,
+        "channel": "any",
+        "cap": {
+          "amount": 150000,
+          "period": "year"
+        },
+        "note": "Only if among your top 3 categories outside Amazon that billing cycle. $150,000 cap combined per calendar year, then 1%."
+      },
+      {
+        "category": "gas",
+        "rate": 2,
+        "channel": "any",
+        "cap": {
+          "amount": 150000,
+          "period": "year"
+        },
+        "note": "Only if among your top 3 categories outside Amazon that billing cycle. $150,000 cap combined per calendar year, then 1%."
+      },
+      {
+        "category": "ev_charging",
+        "rate": 2,
+        "channel": "any",
+        "cap": {
+          "amount": 150000,
+          "period": "year"
+        },
+        "note": "Only if among your top 3 categories outside Amazon that billing cycle. $150,000 cap combined per calendar year, then 1%."
+      },
+      {
+        "category": "shipping",
+        "rate": 2,
+        "channel": "any",
+        "cap": {
+          "amount": 150000,
+          "period": "year"
+        },
+        "note": "Only if among your top 3 categories outside Amazon that billing cycle. $150,000 cap combined per calendar year, then 1%."
+      },
+      {
+        "category": "car_rental",
+        "rate": 2,
+        "channel": "any",
+        "cap": {
+          "amount": 150000,
+          "period": "year"
+        },
+        "note": "Only if among your top 3 categories outside Amazon that billing cycle. $150,000 cap combined per calendar year, then 1%."
+      },
+      {
+        "category": "dining",
+        "rate": 2,
+        "channel": "any",
+        "cap": {
+          "amount": 150000,
+          "period": "year"
+        },
+        "note": "Only if among your top 3 categories outside Amazon that billing cycle. $150,000 cap combined per calendar year, then 1%."
+      },
+      {
+        "category": "entertainment",
+        "rate": 2,
+        "channel": "any",
+        "cap": {
+          "amount": 150000,
+          "period": "year"
+        },
+        "note": "Only if among your top 3 categories outside Amazon that billing cycle. $150,000 cap combined per calendar year, then 1%."
+      },
+      {
+        "category": "groceries",
+        "rate": 2,
+        "channel": "any",
+        "cap": {
+          "amount": 150000,
+          "period": "year"
+        },
+        "note": "Only if among your top 3 categories outside Amazon that billing cycle. $150,000 cap combined per calendar year, then 1%."
+      }
+    ]
+  },
   "benefits": []
 }

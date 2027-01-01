@@ -15,16 +15,58 @@
     "amount": 60000,
     "spend": 3000,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "c68bed03d88b439b70c905e490757271"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://creditcards.wellsfargo.com/wells-fargo-choice-privileges-credit-cards",
-    "https://frequentmiler.com/ChoiceSelect/"
+    "https://frequentmiler.com/ChoiceSelect/",
+    "https://www.wellsfargo.com/credit-cards/documents/choice-select-benefits/"
   ],
+  "earn": {
+    "unit": "points",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 10,
+        "channel": "direct",
+        "merchants": "Stays at participating Choice Hotels, and Choice Privileges point purchases",
+        "note": "Stays billed by the Choice hotel, booked via choicehotels.com, the hotel or the Choice Hotels Service Center."
+      },
+      {
+        "category": "gas",
+        "rate": 5,
+        "channel": "any"
+      },
+      {
+        "category": "ev_charging",
+        "rate": 5,
+        "channel": "any"
+      },
+      {
+        "category": "groceries",
+        "rate": 5,
+        "channel": "any"
+      },
+      {
+        "category": "phone_internet",
+        "rate": 5,
+        "channel": "any",
+        "merchants": "Landline and cell phone providers"
+      },
+      {
+        "category": "other",
+        "rate": 5,
+        "channel": "any",
+        "merchants": "Home improvement, hardware, garden, furniture and appliance stores; contractors"
+      }
+    ]
+  },
   "benefits": [
     {
       "inApp": false,
@@ -59,6 +101,21 @@
       "alignment": "anniversary",
       "category": "security",
       "notes": "Wells Fargo page says up to $120; some older sources say $100."
+    },
+    {
+      "id": "platinum-elite-status",
+      "name": "Choice Privileges Platinum Elite status",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "hotel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "20 Elite Qualifying Nights each calendar year, enough for Platinum Elite. Posts within 14 days of account opening, then within 14 days of January 1."
     }
   ]
 }

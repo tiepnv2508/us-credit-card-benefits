@@ -13,16 +13,23 @@
   "legacyIds": [
     "879d4dccd8e59ba55a3a688adeb2c773"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://www.penfed.org/credit-cards/power-cash-rewards-visa"
+    "https://www.penfed.org/credit-cards/power-cash-rewards-visa",
+    "https://www.penfed.org/credit-cards"
   ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 1.5,
+    "lastVerified": "2027-01-01",
+    "rates": []
+  },
   "benefits": [],
   "signupBonus": {
-    "amount": 100,
+    "amount": 200,
     "spend": 1500,
     "days": 90,
     "details": "Statement credit.",
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   }
 }

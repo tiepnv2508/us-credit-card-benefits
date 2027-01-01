@@ -15,12 +15,12 @@
     "amount": 85000,
     "spend": 4000,
     "days": 90,
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "fb5e3887059d5d8600b2a5eaed7ddaf7"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bountiful",
     "https://www.instacart.com/p/chase-cobrands",
@@ -29,7 +29,7 @@
   "earn": {
     "unit": "points",
     "baseRate": 2,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "brand",

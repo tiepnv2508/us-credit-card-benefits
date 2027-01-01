@@ -8,15 +8,61 @@
   "currency": "BARCLAYS",
   "annualFee": 0,
   "afWaivedFirstYear": false,
-  "discontinued": false,
+  "discontinued": true,
   "url": "https://cards.barclaycardus.com/banking/cards/xbox-mastercard/",
   "imageUrl": "https://cards.barclaycardus.com/content/dam/bcuspublic/card-plastic/card-angled/XBO_card_Xbox_MC_Angle_359x246.png",
   "legacyIds": [
     "274b5ad3d42b14ff81fb588dd8938aa6"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://cards.barclaycardus.com/banking/cards/xbox-mastercard/"
+    "https://cards.barclaycardus.com/banking/cards/xbox-mastercard/",
+    "https://cards.barclaycardus.com/banking/cards/",
+    "https://www.barclaycardus.com/applycontent/TnCs.jsp?tc48336"
   ],
-  "benefits": []
+  "earn": {
+    "unit": "points",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "notes": "Bonus rates may not apply via mobile/wireless card readers, mobile or digital wallets, marketplaces/resellers or third-party payment accounts.",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 5,
+        "channel": "direct",
+        "merchants": "Digital Microsoft Store: web, Xbox console and apps (games, consoles, PCs, software)",
+        "note": "Excludes game-proprietary in-game stores (e.g. Minecraft Store), Battle.net, Xbox Gear Shop and third-party retailers."
+      },
+      {
+        "category": "streaming",
+        "rate": 3,
+        "channel": "any",
+        "note": "Listed video, music and audio/e-book services (Netflix, Disney+, Spotify, Audible and others)."
+      },
+      {
+        "category": "dining",
+        "rate": 3,
+        "channel": "any",
+        "merchants": "Dining delivery services (DoorDash, Grubhub, Uber Eats and others)",
+        "note": "Third-party delivery only; not delivery run by restaurants or meal kits."
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "id": "microsoft-rewards-level-2",
+      "name": "Microsoft Rewards Level 2",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "entertainment",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "The primary cardmember's Microsoft account is upgraded to Level 2 in Microsoft Rewards while linked to the card."
+    }
+  ]
 }

@@ -3,7 +3,7 @@
   "id": "capitalone-savor-student",
   "name": "Savor Student",
   "issuer": "CAPITAL_ONE",
-  "network": null,
+  "network": "mastercard",
   "isBusiness": false,
   "currency": "USD",
   "annualFee": 0,
@@ -13,20 +13,22 @@
   "notes": "For students.",
   "imageUrl": "https://ecm.capitalone.com/WCM/card/products/new-savor-card-art/mobile.png",
   "signupBonus": {
-    "amount": 50,
-    "spend": 100,
+    "amount": 100,
+    "spend": 300,
     "days": 90,
-    "asOf": "2026-12-01"
+    "details": "Limited-time offer.",
+    "asOf": "2027-01-01"
   },
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.capitalone.com/credit-cards/savor-student/",
-    "https://www.capitalone.com/credit-cards/"
+    "https://www.capitalone.com/credit-cards/",
+    "https://www.capitalone.com/credit-cards/disclosures/additional-benefit-terms/"
   ],
   "earn": {
     "unit": "cashback_percent",
     "baseRate": 1,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "dining",
@@ -56,7 +58,7 @@
         "rate": 8,
         "channel": "issuer_portal",
         "merchants": "Capital One Entertainment purchases only",
-        "note": "Tickets bought on the Capital One Entertainment platform only; Capital One Hall/Arena ticketing excluded."
+        "note": "Tickets bought on the Capital One Entertainment platform only; cardholder-exclusive pre-sale tickets and Capital One Hall/Arena ticketing excluded."
       },
       {
         "category": "hotels",
@@ -72,5 +74,21 @@
       }
     ]
   },
-  "benefits": []
+  "benefits": [
+    {
+      "inApp": false,
+      "enrollmentRequired": true,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "type": "perk",
+      "id": "hertz-five-star",
+      "name": "Hertz Five Star status",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "notes": "Enroll in Hertz Gold Plus Rewards status upgrade via the Benefits tab in your Capital One account."
+    }
+  ]
 }

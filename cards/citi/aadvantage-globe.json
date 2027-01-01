@@ -15,16 +15,17 @@
     "amount": 60000,
     "spend": 4000,
     "days": 90,
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "c6b04cf07dd821ddcfba3dbe398a4b31"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://creditcards.aa.com/credit-cards/citi-globe-card-american-airlines-direct/",
     "https://creditcards.aa.com/globe_standard/",
-    "https://www.citi.com/credit-cards/citi-aadvantage-globe-mastercard"
+    "https://www.citi.com/credit-cards/citi-aadvantage-globe-mastercard",
+    "https://creditcards.aa.com/card-benefits/globe-terms/"
   ],
   "earn": {
     "unit": "miles",
@@ -60,7 +61,7 @@
         "channel": "any"
       }
     ],
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2027-01-01"
   },
   "benefits": [
     {

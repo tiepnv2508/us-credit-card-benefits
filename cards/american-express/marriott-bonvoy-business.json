@@ -15,12 +15,12 @@
     "amount": 75000,
     "spend": 6000,
     "days": 180,
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "1129280627d633940e575deabdaa105f"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.marriott.com/credit-cards/marriott-bonvoy-business-american-express-card.mi",
     "https://onemileatatime.com/reviews/credit-cards/american-express/marriott-bonvoy-business-card/",
@@ -30,7 +30,7 @@
   "earn": {
     "unit": "points",
     "baseRate": 2,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "brand",

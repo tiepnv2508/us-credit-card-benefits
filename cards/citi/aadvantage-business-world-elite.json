@@ -10,22 +10,25 @@
   "afWaivedFirstYear": true,
   "discontinued": false,
   "url": "https://creditcards.aa.com/credit-cards/citi-business-card-american-airlines-direct/",
+  "notes": "From January 24, 2027: Citi lists a $150 annual fee (now $99), a $100/year inflight credit, a Global Entry/PreCheck credit, 3X on AA's hotel and car sites, and 2X on one chosen category (shipping, office supplies or advertising). Not active before that date.",
   "imageUrl": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/citibusiness-aadvantage-platinum-select-credit-card/citibusiness-aadvantage-platinum-select-credit-card_306x192.webp",
   "signupBonus": {
     "amount": 75000,
     "spend": 5000,
     "days": 150,
     "details": "Limited-time offer.",
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "f6ff3383cc6c52a81eb4715eb8d5de03"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://creditcards.aa.com/credit-cards/citi-business-card-american-airlines-direct/",
     "https://creditcards.aa.com/cbaa_standard/",
-    "https://www.citi.com/credit-cards/citi-aadvantage-business-credit-card"
+    "https://www.citi.com/credit-cards/citi-aadvantage-business-credit-card",
+    "https://creditcards.aa.com/card-benefits/business-terms/",
+    "https://citicards.citi.com/usc/aabusinessrefresh/default.htm"
   ],
   "earn": {
     "unit": "miles",
@@ -56,7 +59,7 @@
         "note": "Certain telecommunications merchants and cable/satellite providers."
       }
     ],
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2027-01-01"
   },
   "benefits": [
     {

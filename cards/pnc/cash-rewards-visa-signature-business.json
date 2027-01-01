@@ -15,14 +15,20 @@
     "spend": 3000,
     "days": 90,
     "details": "Statement credit. Spend is net purchases within the first three billing cycles.",
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "dfaa58e5c67e69cb711960cfd4567f9c"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.pnc.com/en/small-business/borrowing/business-credit-cards/pnc-cash-rewards-visa-signature-business-credit-card.html"
   ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 1.5,
+    "lastVerified": "2027-01-01",
+    "rates": []
+  },
   "benefits": []
 }

@@ -15,12 +15,13 @@
     "amount": 200000,
     "spend": 30000,
     "days": 180,
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01",
+    "details": "Page marks the offer \"ending soon\"; it replaces a 150,000-point offer shown struck through."
   },
   "legacyIds": [
     "5d8c589d1e7c1294d04fa6e4a2685624"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://creditcards.chase.com/business-credit-cards/sapphire/reserve",
     "https://www.chase.com/sapphire-cards/business/reserve",
@@ -30,7 +31,7 @@
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "notes": "Purchases covered by the $300 travel credit or The Edit credit earn no points.",
     "rates": [
       {
@@ -57,7 +58,7 @@
           "amount": 1000000,
           "period": "year"
         },
-        "note": "Social media and search engine advertising. Uncapped until 2026-11-14; the cap per account anniversary year starts 2026-11-15."
+        "note": "Social media and search engine advertising. The $1,000,000 cap is per account anniversary year."
       },
       {
         "category": "rideshare",
@@ -90,7 +91,7 @@
       "id": "the-edit-credit",
       "name": "The Edit hotel credit",
       "type": "credit",
-      "value": 500,
+      "value": 1000,
       "frequency": "annual",
       "alignment": "calendar",
       "category": "hotel",
@@ -100,7 +101,7 @@
         "edit"
       ],
       "matchVerified": false,
-      "notes": "Up to $250 per prepaid 2+ night stay booked through The Edit, $500 per calendar year. From 1/1/2027: four $250 credits ($1,000/yr). Not for employee cards."
+      "notes": "Up to $250 per transaction on prepaid (\"Pay Now\") 2+ night stays booked through The Edit by Chase Travel, up to $1,000 per calendar year from 1/1/2027 (was $500 in 2026). Not for employee cards."
     },
     {
       "id": "select-hotels-credit",
@@ -245,7 +246,7 @@
       "alignment": "anniversary",
       "category": "lounge",
       "inApp": false,
-      "enrollmentRequired": true,
+      "enrollmentRequired": false,
       "autoApplied": true,
       "matchKeywords": [],
       "matchVerified": false,
@@ -357,7 +358,7 @@
       },
       "matchKeywords": [],
       "matchVerified": false,
-      "notes": "Southwest Rapid Rewards A-List status after $120,000 in purchases in a calendar year, through the following calendar year; activate by linking your Rapid Rewards account (name must match)."
+      "notes": "Southwest Rapid Rewards A-List status after $120,000 in purchases in a calendar year, through the following calendar year; activate by linking your Rapid Rewards account (name must match). As of 2027-01-01 Chase no longer lists A-List among the $120,000 benefits and gives no end date; check your Chase benefits page before spending for it."
     }
   ]
 }

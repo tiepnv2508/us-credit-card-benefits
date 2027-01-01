@@ -1,0 +1,62 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "barclays-barnes-noble",
+  "name": "Barnes & Noble",
+  "issuer": "BARCLAYS",
+  "network": "mastercard",
+  "isBusiness": false,
+  "currency": "USD",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.barnesandnoble.com/pages/bn-mastercard",
+  "imageUrl": "https://cards.barclaycardus.com/content/dam/bcuspublic/card-plastic/card-front/BN1_card_BarnesNoble_MC_230x157.png",
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://www.barnesandnoble.com/pages/bn-mastercard",
+    "https://cards.barclaycardus.com/banking/cards/",
+    "https://www.barclaycardus.com/applycontent/TnCs.jsp?tc45593",
+    "https://cards.barclaycardus.com/banking/about-us/newsroom/barclays-renews-long-standing-credit-card-partnership-with-barnes-noble/"
+  ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "notes": "The 2% and 1% rates are points (2 and 1 per $1) paid as a $25 Barnes & Noble Gift Card per 2,500 points; the 5% at Barnes & Noble is a statement credit.",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 5,
+        "channel": "any",
+        "merchants": "Barnes & Noble, bn.com and Paper Source",
+        "note": "Paid as a statement credit."
+      },
+      {
+        "category": "dining",
+        "rate": 2,
+        "channel": "any",
+        "note": "Restaurants and fast food; excludes Barnes & Noble Café."
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "id": "premium-membership",
+      "name": "12 months of B&N Premium Membership",
+      "type": "perk",
+      "value": 39.99,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "shopping",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "unlockSpend": {
+        "amount": 7500,
+        "window": "anniversary"
+      },
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "12 months of Barnes & Noble Premium Membership (worth $39.99) after $7,500 in purchases in each 12-month period ending on the account anniversary."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "discover-discover-it-balance-transfer",
+  "name": "Discover It Balance Transfer",
+  "issuer": "DISCOVER",
+  "network": "discover",
+  "isBusiness": false,
+  "currency": "USD",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.discover.com/credit-cards/balance-transfer-credit-cards/cash-back-bt-card/",
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://www.discover.com/credit-cards/balance-transfer-credit-cards/cash-back-bt-card/",
+    "https://www.discover.com/credit-cards/",
+    "https://www.discover.com/credit-cards/cash-back/cashback-calendar.html"
+  ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "notes": "New cardmembers: Cashback Match doubles all cash back earned in the first 365 days (one-time promo, may not be offered in future).",
+    "rates": [
+      {
+        "category": "rotating",
+        "rate": 5,
+        "channel": "any",
+        "cap": {
+          "amount": 1500,
+          "period": "quarter"
+        },
+        "note": "Activate each quarter; $1,500 is combined across that quarter's categories, then 1%. Q1 2027 (to 3/31): grocery, home improvement and department stores. Next quarter is announced March 1."
+      }
+    ]
+  },
+  "benefits": []
+}

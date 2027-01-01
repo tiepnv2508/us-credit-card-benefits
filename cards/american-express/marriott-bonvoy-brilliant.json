@@ -15,12 +15,12 @@
     "amount": 100000,
     "spend": 6000,
     "days": 180,
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "4d2115812f09d194440ef99b1a5210cd"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-brilliant/",
     "https://www.uscreditcardguide.com/amex-spg-luxury-credit-card/",
@@ -30,7 +30,7 @@
   "earn": {
     "unit": "points",
     "baseRate": 2,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "brand",
@@ -62,7 +62,7 @@
       "alignment": "calendar",
       "category": "dining",
       "inApp": false,
-      "enrollmentRequired": true,
+      "enrollmentRequired": false,
       "matchKeywords": [
         "dining"
       ],

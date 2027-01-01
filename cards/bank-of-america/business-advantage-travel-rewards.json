@@ -16,14 +16,29 @@
     "spend": 5000,
     "days": 90,
     "details": "Online offer.",
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "1e75cf9ca2ccded9a621d5e8f5630c3c"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://business.bankofamerica.com/en/credit-cards/business-advantage-travel-rewards"
+    "https://business.bankofamerica.com/en/credit-cards/business-advantage-travel-rewards",
+    "https://www.bankofamerica.com/smallbusiness/credit-cards/terms-and-conditions/?campaignid=4078683&productoffercode=4X&locale=en_US"
   ],
+  "earn": {
+    "unit": "points",
+    "baseRate": 1.5,
+    "lastVerified": "2027-01-01",
+    "notes": "Preferred Rewards for Business members (with a BofA business checking account) earn 25%/50%/75% more by tier (Gold/Platinum/Platinum Honors).",
+    "rates": [
+      {
+        "category": "travel",
+        "rate": 3,
+        "channel": "issuer_portal",
+        "note": "Booked through BofA Travel (the Travel Center); no limit."
+      }
+    ]
+  },
   "benefits": []
 }

@@ -3,21 +3,22 @@
   "id": "capitalone-savorone",
   "name": "SavorOne",
   "issuer": "CAPITAL_ONE",
-  "network": null,
+  "network": "mastercard",
   "isBusiness": false,
   "currency": "USD",
   "annualFee": 39,
   "afWaivedFirstYear": false,
   "discontinued": false,
   "url": "https://www.capitalone.com/credit-cards/savorone/",
-  "lastVerified": "2026-12-01",
+  "imageUrl": "https://ecm.capitalone.com/WCM/card/products/savorone-2025-cardart.png",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.capitalone.com/credit-cards/savorone/"
   ],
   "earn": {
     "unit": "cashback_percent",
     "baseRate": 1,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "dining",
@@ -47,7 +48,7 @@
         "rate": 8,
         "channel": "issuer_portal",
         "merchants": "Capital One Entertainment purchases only",
-        "note": "Tickets bought on the Capital One Entertainment platform only; Capital One Hall/Arena ticketing excluded."
+        "note": "Tickets bought on the Capital One Entertainment platform only; cardholder-exclusive pre-sale tickets and Capital One Hall/Arena ticketing excluded."
       },
       {
         "category": "hotels",

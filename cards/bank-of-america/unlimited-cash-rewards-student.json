@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "boa-unlimited-cash-rewards-student",
+  "name": "Unlimited Cash Rewards Student",
+  "issuer": "BANK_OF_AMERICA",
+  "network": "visa",
+  "isBusiness": false,
+  "currency": "USD",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-student-credit-card/",
+  "notes": "For students.",
+  "signupBonus": {
+    "amount": 250,
+    "spend": 1000,
+    "days": 90,
+    "details": "Online cash rewards bonus. Limited-time offer.",
+    "asOf": "2027-01-01"
+  },
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-student-credit-card/",
+    "https://www.bankofamerica.com/credit-cards/terms-and-conditions/?campaignid=4082120&productoffercode=WV&locale=en_US",
+    "https://www.bankofamerica.com/credit-cards/"
+  ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 1.5,
+    "lastVerified": "2027-01-01",
+    "notes": "Unlimited 1.5% on all purchases, no categories or caps. BofA Rewards members earn 10%–75% more cash back on every purchase (relationship bonus by tier); base rates shown.",
+    "rates": []
+  },
+  "benefits": []
+}

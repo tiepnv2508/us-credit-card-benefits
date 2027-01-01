@@ -13,10 +13,46 @@
   "legacyIds": [
     "b52f6b684aec5d5b2465c27e6ccd1adc"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://cards.barclaycardus.com/banking/cards/breeze-airways/"
+    "https://cards.barclaycardus.com/banking/cards/breeze-airways/",
+    "https://cards.barclaycardus.com/banking/cards/",
+    "https://www.barclaycardus.com/applycontent/TnCs.jsp?tc48953"
   ],
+  "earn": {
+    "unit": "points",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "notes": "Bonus rates may not apply via mobile/wireless card readers, mobile or digital wallets, marketplaces/resellers or third-party payment accounts.",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 5,
+        "channel": "direct",
+        "merchants": "Breeze Nicer and Nicest bundles, and trip add-ons bought with them",
+        "note": "Breeze may award 5 more points per $1 after the flight."
+      },
+      {
+        "category": "brand",
+        "rate": 2,
+        "channel": "direct",
+        "merchants": "Breeze Nice bundles, and trip add-ons bought with them",
+        "note": "Breeze may award 2 more points per $1 after the flight."
+      },
+      {
+        "category": "dining",
+        "rate": 2,
+        "channel": "any",
+        "note": "Restaurants, bars, fast food and Breeze inflight food and drinks."
+      },
+      {
+        "category": "groceries",
+        "rate": 2,
+        "channel": "any",
+        "note": "Excludes Target, Walmart, warehouse clubs, drugstores and discount stores."
+      }
+    ]
+  },
   "benefits": [
     {
       "id": "anniversary-points",
@@ -28,16 +64,50 @@
       "category": "bonus",
       "inApp": false,
       "enrollmentRequired": false,
+      "unlockSpend": {
+        "amount": 10000,
+        "window": "anniversary"
+      },
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "7,500 BreezePoints at each card anniversary after $10,000 in purchases in the cardmembership year (BreezePoints are worth 1 cent each)."
+    },
+    {
+      "id": "inflight-wifi",
+      "name": "Free inflight WiFi",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
       "autoApplied": true,
       "matchKeywords": [],
       "matchVerified": false,
-      "notes": "7,500 BreezePoints after every account anniversary with eligible purchases (BreezePoints are worth 1 cent each)."
+      "notes": "Complimentary WiFi on WiFi-equipped Breeze flights for the primary cardmember and companions on the same reservation."
+    },
+    {
+      "id": "priority-boarding",
+      "name": "Zone 1 priority boarding",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Zone 1 boarding on Breeze flights for the primary cardmember and companions on the same reservation."
     }
   ],
   "signupBonus": {
     "amount": 40000,
     "spend": 1000,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01",
+    "details": "Also earns Breezy 1 status with the same $1,000 spend."
   }
 }

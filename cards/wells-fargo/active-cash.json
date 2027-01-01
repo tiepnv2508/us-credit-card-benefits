@@ -15,19 +15,19 @@
     "amount": 100,
     "spend": 500,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "df2960b75b50536daa6e05a33479b198"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://creditcards.wellsfargo.com/active-cash-credit-card/"
   ],
   "earn": {
     "unit": "cashback_percent",
     "baseRate": 2,
-    "lastVerified": "2026-11-11",
+    "lastVerified": "2027-01-01",
     "rates": []
   },
   "benefits": []

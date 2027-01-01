@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "boa-travel-rewards-student",
+  "name": "Travel Rewards Student",
+  "issuer": "BANK_OF_AMERICA",
+  "network": "visa",
+  "isBusiness": false,
+  "currency": "BANK_OF_AMERICA",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.bankofamerica.com/credit-cards/products/student-rewards-credit-card/",
+  "notes": "For students.",
+  "imageUrl": "https://www.bankofamerica.com/content/images/ContextualSiteGraphics/CreditCardArt/en_US/Approved_PCM/8blm_trvsigcm_v_250x158.png",
+  "signupBonus": {
+    "amount": 25000,
+    "spend": 1000,
+    "days": 90,
+    "asOf": "2027-01-01"
+  },
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://www.bankofamerica.com/credit-cards/products/student-rewards-credit-card/",
+    "https://www.bankofamerica.com/credit-cards/terms-and-conditions/?campaignid=4079335&productoffercode=A4&locale=en_US",
+    "https://www.bankofamerica.com/credit-cards/"
+  ],
+  "earn": {
+    "unit": "points",
+    "baseRate": 1.5,
+    "lastVerified": "2027-01-01",
+    "notes": "BofA Rewards members earn 10%–75% more points on every purchase (relationship bonus by tier); base rates shown.",
+    "rates": [
+      {
+        "category": "travel",
+        "rate": 3,
+        "channel": "issuer_portal",
+        "note": "Booked through the Bank of America Travel Center; no limit."
+      }
+    ]
+  },
+  "benefits": []
+}

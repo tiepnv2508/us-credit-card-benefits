@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "pnc-cash-unlimited",
+  "name": "Cash Unlimited",
+  "issuer": "PNC",
+  "network": "visa",
+  "isBusiness": false,
+  "currency": "USD",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.pnc.com/en/personal-banking/banking/credit-cards/pnc-cash-unlimited-visa-credit-card.html",
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://www.pnc.com/en/personal-banking/banking/credit-cards/pnc-cash-unlimited-visa-credit-card.html",
+    "https://www.pnc.com/en/personal-banking/banking/credit-cards.html",
+    "https://www.pnc.com/content/dam/pnc-com/pdf/personal/CreditCards/cash-unlimited-terms-conditions.pdf",
+    "https://www.pnc.com/content/dam/pnc-com/pdf/personal/CreditCards/cash-unlimited-rates.pdf"
+  ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 2,
+    "lastVerified": "2027-01-01",
+    "rates": []
+  },
+  "benefits": []
+}

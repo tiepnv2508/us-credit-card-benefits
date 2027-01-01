@@ -16,12 +16,115 @@
     "spend": 15000,
     "days": 150,
     "details": "Awarded as 100,000 points.",
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   },
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.usbank.com/business-banking/business-credit-cards.html",
-    "https://www.usbank.com/business-banking/business-credit-cards/business-essentials-plus-credit-card.html"
+    "https://www.usbank.com/business-banking/business-credit-cards/business-essentials-plus-credit-card.html",
+    "https://rewards.usbank.com/benefits/card/BizEssentialsPlusVSBenefits"
   ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 2,
+    "lastVerified": "2027-01-01",
+    "notes": "With a 30-day average balance in a qualifying U.S. Bank business checking account: 2.5% ($15,000-$74,999), 3% ($75,000-$149,999) or 3.5% ($150,000+) on the first $200,000 of eligible purchases per account year.",
+    "rates": [
+      {
+        "category": "hotels",
+        "rate": 10,
+        "channel": "issuer_portal",
+        "note": "Prepaid, booked in the U.S. Bank Travel Center."
+      },
+      {
+        "category": "car_rental",
+        "rate": 10,
+        "channel": "issuer_portal",
+        "note": "Prepaid, booked in the U.S. Bank Travel Center."
+      },
+      {
+        "category": "other",
+        "rate": 5,
+        "channel": "any",
+        "merchants": "Accounting and tax services",
+        "cap": {
+          "amount": 200000,
+          "period": "year"
+        },
+        "note": "Only if it is your top eligible category that month. $200,000 cap combined per account year, then 2%."
+      },
+      {
+        "category": "flights",
+        "rate": 5,
+        "channel": "any",
+        "cap": {
+          "amount": 200000,
+          "period": "year"
+        },
+        "note": "Only if it is your top eligible category that month. $200,000 cap combined per account year, then 2%."
+      },
+      {
+        "category": "phone_internet",
+        "rate": 5,
+        "channel": "any",
+        "merchants": "Cell phone service providers",
+        "cap": {
+          "amount": 200000,
+          "period": "year"
+        },
+        "note": "Only if it is your top eligible category that month. $200,000 cap combined per account year, then 2%."
+      },
+      {
+        "category": "dining",
+        "rate": 5,
+        "channel": "any",
+        "cap": {
+          "amount": 200000,
+          "period": "year"
+        },
+        "note": "Only if it is your top eligible category that month. $200,000 cap combined per account year, then 2%."
+      },
+      {
+        "category": "entertainment",
+        "rate": 5,
+        "channel": "any",
+        "cap": {
+          "amount": 200000,
+          "period": "year"
+        },
+        "note": "Only if it is your top eligible category that month. $200,000 cap combined per account year, then 2%."
+      },
+      {
+        "category": "office_supplies",
+        "rate": 5,
+        "channel": "any",
+        "cap": {
+          "amount": 200000,
+          "period": "year"
+        },
+        "note": "Only if it is your top eligible category that month. $200,000 cap combined per account year, then 2%."
+      },
+      {
+        "category": "shipping",
+        "rate": 5,
+        "channel": "any",
+        "cap": {
+          "amount": 200000,
+          "period": "year"
+        },
+        "note": "Only if it is your top eligible category that month. $200,000 cap combined per account year, then 2%."
+      },
+      {
+        "category": "utilities",
+        "rate": 5,
+        "channel": "any",
+        "cap": {
+          "amount": 200000,
+          "period": "year"
+        },
+        "note": "Only if it is your top eligible category that month. $200,000 cap combined per account year, then 2%."
+      }
+    ]
+  },
   "benefits": []
 }

@@ -15,14 +15,31 @@
     "amount": 10000,
     "spend": 1000,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "90d9bd31d33bc6cfbdb1eb0962cbce57"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.skypassvisa.com/credit/visaSkyBlueCard.do"
   ],
+  "earn": {
+    "unit": "miles",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "rates": [
+      {
+        "category": "rideshare",
+        "rate": 2,
+        "channel": "any"
+      },
+      {
+        "category": "streaming",
+        "rate": 2,
+        "channel": "any"
+      }
+    ]
+  },
   "benefits": []
 }

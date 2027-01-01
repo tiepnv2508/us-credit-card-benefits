@@ -14,14 +14,15 @@
   "legacyIds": [
     "eb105ba41f6ad2ea3b5f151f03f3dcfa"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://www.gemini.com/credit-card"
+    "https://www.gemini.com/credit-card",
+    "https://www.gemini.com/legal/credit-card-rewards-agreement"
   ],
   "earn": {
     "unit": "cashback_percent",
     "baseRate": 1,
-    "lastVerified": "2026-11-11",
+    "lastVerified": "2027-01-01",
     "notes": "Paid in crypto (your chosen asset) at the value at time of purchase; instant rewards. 10% Vault Rewards are separate merchant offers.",
     "rates": [
       {

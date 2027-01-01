@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "fnbo-evergreen",
+  "name": "Evergreen",
+  "issuer": "FNBO",
+  "network": "visa",
+  "isBusiness": false,
+  "currency": "USD",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.fnbo.com/personal-banking/credit-cards/evergreen",
+  "signupBonus": {
+    "amount": 200,
+    "spend": 1000,
+    "days": 90,
+    "details": "20,000 points, worth $200. Within the first 3 billing cycles.",
+    "asOf": "2027-01-01"
+  },
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://www.fnbo.com/personal-banking/credit-cards/evergreen",
+    "https://www.fnbo.com/personal-banking/credit-cards",
+    "https://www.firstbankcard.com/lynx/#/soct/GJDKY5GHSBTXT"
+  ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 2,
+    "lastVerified": "2027-01-01",
+    "notes": "Earned as 2 points per $1, equal to 2% cash back. Points expire on or after the third anniversary of when they were awarded.",
+    "rates": []
+  },
+  "benefits": []
+}

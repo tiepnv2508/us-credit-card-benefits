@@ -16,12 +16,12 @@
     "spend": 6000,
     "days": 180,
     "details": "Limited-time offer, ends 1/13/27.",
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "59c1e4c423d078c91e9b7c51d72e893d"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.hilton.com/en/hilton-honors/credit-cards/",
     "https://upgradedpoints.com/news/hilton-honors-aspire-surpass-card-changes/",
@@ -31,7 +31,7 @@
   "earn": {
     "unit": "points",
     "baseRate": 3,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "brand",
@@ -75,7 +75,7 @@
       "alignment": "calendar",
       "category": "hotel",
       "inApp": false,
-      "enrollmentRequired": true,
+      "enrollmentRequired": false,
       "matchKeywords": [
         "hilton"
       ],
@@ -94,7 +94,7 @@
       "alignment": "calendar",
       "category": "travel",
       "inApp": false,
-      "enrollmentRequired": true,
+      "enrollmentRequired": false,
       "matchKeywords": [
         "flight",
         "airline",
@@ -134,7 +134,7 @@
       "enrollmentRequired": false,
       "matchKeywords": [],
       "matchVerified": false,
-      "notes": "One weekend/weeknight Free Night Reward each card anniversary."
+      "notes": "One Free Night Reward in the first year of Card Membership and another at each card renewal; expires one year from issuance."
     },
     {
       "id": "free-night-30k",

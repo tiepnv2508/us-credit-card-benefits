@@ -15,16 +15,51 @@
     "amount": 60000,
     "spend": 5000,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "aceef720d7ec6cf06ee46865fc39d612"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.skypassvisa.com/credit/visaSelectCard.do",
-    "https://upgradedpoints.com/credit-cards/reviews/skypass-select-visa-signature-card/"
+    "https://mycardgtb.com/skypassselect"
   ],
+  "earn": {
+    "unit": "miles",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 3,
+        "channel": "any",
+        "merchants": "Korean Air tickets with Korean Air as the merchant of record"
+      },
+      {
+        "category": "flights",
+        "rate": 2,
+        "channel": "any",
+        "merchants": "Airlines other than Korean Air"
+      },
+      {
+        "category": "hotels",
+        "rate": 2,
+        "channel": "any"
+      },
+      {
+        "category": "car_rental",
+        "rate": 2,
+        "channel": "any"
+      },
+      {
+        "category": "dining",
+        "rate": 2,
+        "channel": "any",
+        "note": "Restaurants, fast food, bars, takeout and delivery."
+      }
+    ]
+  },
   "benefits": [
     {
       "inApp": false,
@@ -83,7 +118,7 @@
       "frequency": "annual",
       "alignment": "anniversary",
       "category": "shopping",
-      "notes": "Two $25 Korean Air in-flight duty-free coupons each year."
+      "notes": "Two $25 Korean Air in-flight duty-free coupons each year. Each needs an onboard purchase of $50 or more; not valid online or in airports."
     },
     {
       "inApp": false,
@@ -116,7 +151,43 @@
       "intervalMonths": 48,
       "alignment": "anniversary",
       "category": "security",
-      "notes": "Up to $120 toward TSA PreCheck or Global Entry application fee (issuer lists as periodic, typically every four years)."
+      "notes": "Up to $120 in statement credits for a TSA PreCheck or Global Entry application fee once every four years."
+    },
+    {
+      "id": "spend-bonus-miles-5k",
+      "name": "5,000 bonus miles ($15k spend)",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "bonus",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "unlockSpend": {
+        "amount": 15000,
+        "window": "anniversary"
+      },
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "5,000 SKYPASS miles after $15,000 in net purchases within each 12 months from account opening. Posts 6-8 weeks after the requirement is met."
+    },
+    {
+      "id": "renewal-bonus-miles-10k",
+      "name": "10,000 renewal miles ($35k spend)",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "bonus",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "unlockSpend": {
+        "amount": 35000,
+        "window": "anniversary"
+      },
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "10,000 SKYPASS miles at renewal after $35,000 in net purchases within each 12 months from account opening. Posts within 8-10 weeks of the anniversary."
     }
   ]
 }

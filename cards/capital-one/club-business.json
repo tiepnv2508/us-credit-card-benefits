@@ -1,0 +1,43 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "capitalone-club-business",
+  "name": "Bass Pro Shops and Cabela's CLUB Business",
+  "issuer": "CAPITAL_ONE",
+  "network": "mastercard",
+  "isBusiness": true,
+  "currency": "USD",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.capitalone.com/credit-cards/club-business/",
+  "notes": "CLUB Points redeemable at Bass Pro Shops and Cabela's.",
+  "imageUrl": "https://ecm.capitalone.com/WCM/card/products/smallbusinesscard_club_120120.jpg",
+  "signupBonus": {
+    "amount": 75,
+    "spend": 1000,
+    "days": 60,
+    "details": "Paid as $75 in CLUB Points.",
+    "asOf": "2027-01-01"
+  },
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://www.capitalone.com/credit-cards/club-business/",
+    "https://www.capitalone.com/credit-cards/compare/",
+    "https://disclosures.capitalone.com/disclosure.43938.en-US.html"
+  ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 1.5,
+    "lastVerified": "2027-01-01",
+    "notes": "Earns CLUB Points (100 points = $1). Paying through a digital wallet or third-party payment account earns only the base rate.",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 5,
+        "channel": "any",
+        "merchants": "Bass Pro Shops, Cabela's, Mack's Prairie Wings"
+      }
+    ]
+  },
+  "benefits": []
+}

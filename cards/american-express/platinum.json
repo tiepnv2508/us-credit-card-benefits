@@ -16,12 +16,12 @@
     "spend": 12000,
     "days": 180,
     "details": "As high as 175,000; your offer may be lower.",
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "ec1872dfd8a65491a33bae2da4dd487f"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.americanexpress.com/us/credit-cards/card/platinum/",
     "https://upgradedpoints.com/credit-cards/reviews/american-express-platinum-card/benefits/",
@@ -32,7 +32,7 @@
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "flights",
@@ -93,7 +93,7 @@
         "lodging"
       ],
       "matchVerified": false,
-      "notes": "Up to $300 Jan-Jun and $300 Jul-Dec on prepaid Fine Hotels + Resorts or The Hotel Collection bookings via Amex Travel, or prepaid Airbnb Luxe bookings via AmexTravel.com / Amex Travel App. The Hotel Collection needs a 2-night minimum; Fine Hotels + Resorts bookings need one from Jan 1, 2027. Business Platinum posts as \"Platinum Hotel Credit\"."
+      "notes": "Up to $300 Jan-Jun and $300 Jul-Dec on prepaid Fine Hotels + Resorts or The Hotel Collection bookings via Amex Travel, or prepaid Airbnb Luxe bookings via AmexTravel.com / Amex Travel App. All need a minimum 2-night stay (Fine Hotels + Resorts too since Jan 1, 2027). Business Platinum posts as \"Platinum Hotel Credit\"."
     },
     {
       "id": "resy-credit",

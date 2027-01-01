@@ -13,7 +13,7 @@
   "legacyIds": [
     "918c978a06c7c36f9a321b2efa0ff974"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bold",
     "https://www.instacart.com/p/chase-cobrands",
@@ -22,7 +22,7 @@
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "brand",
@@ -144,6 +144,6 @@
     "amount": 45000,
     "spend": 1000,
     "days": 90,
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   }
 }

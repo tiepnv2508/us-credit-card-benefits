@@ -16,15 +16,44 @@
     "spend": 4000,
     "days": 90,
     "details": "Also requires paying the annual fee in full within the first 90 days.",
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "499685453910108ad817d64f9728eb46"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://cards.barclaycardus.com/banking/cards/jetblue-business-card/"
+    "https://cards.barclaycardus.com/banking/cards/jetblue-business-card/",
+    "https://www.jetblue.com/trueblue/credit-cards/jetblue-card-comparison",
+    "https://www.barclaycardus.com/applycontent/TnCs.jsp?tc48031"
   ],
+  "earn": {
+    "unit": "points",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "notes": "Bonus rates may not apply via mobile/wireless card readers, mobile or digital wallets, marketplaces/resellers or third-party payment accounts.",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 6,
+        "channel": "direct",
+        "merchants": "JetBlue, JetBlue Vacations and TrueBlue Travel (truebluetravel.com)",
+        "note": "Billed by JetBlue/JetBlue Vacations via their own channels; buying points excluded. TrueBlue Travel excludes pay-later hotels, insurance and fees."
+      },
+      {
+        "category": "dining",
+        "rate": 2,
+        "channel": "any",
+        "note": "Restaurants, bars and fast food."
+      },
+      {
+        "category": "office_supplies",
+        "rate": 2,
+        "channel": "any",
+        "note": "Stand-alone office supply stores."
+      }
+    ]
+  },
   "benefits": [
     {
       "id": "anniversary-points",
@@ -57,6 +86,66 @@
       ],
       "matchVerified": false,
       "notes": "$100 statement credit after buying a JetBlue Vacations package of $100 or more with the card; one per calendar year."
+    },
+    {
+      "id": "free-checked-bag",
+      "name": "Free first checked bag",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "First checked bag free for the primary cardmember and up to 3 companions on the same reservation; JetBlue-operated flights, ticket bought with the card, TrueBlue number entered at booking."
+    },
+    {
+      "id": "group-3-boarding",
+      "name": "Group 3 boarding",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Early (Group 3) boarding for the cardmember and up to 4 companions on the same JetBlue reservation."
+    },
+    {
+      "id": "inflight-savings",
+      "name": "50% back on inflight food and drinks",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "50% statement credit on eligible food and drink purchases on JetBlue-operated flights."
+    },
+    {
+      "id": "award-flight-rebate",
+      "name": "10% points back on award flights",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "bonus",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "10% of TrueBlue points redeemed for a JetBlue-operated flight return as a bonus after travel; no annual maximum."
     }
   ]
 }

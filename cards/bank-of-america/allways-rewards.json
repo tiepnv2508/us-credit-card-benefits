@@ -15,12 +15,64 @@
     "amount": 30000,
     "spend": 1500,
     "days": 90,
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.bankofamerica.com/credit-cards/products/allegiant-credit-card/",
-    "https://www.allegiantair.com/allegiant-credit-card-benefits"
+    "https://www.allegiantair.com/allegiant-credit-card-benefits",
+    "https://www.bankofamerica.com/credit-cards/terms-and-conditions/?campaignid=4079148&productoffercode=MP&locale=en_US"
   ],
-  "benefits": []
+  "earn": {
+    "unit": "points",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 3,
+        "channel": "direct",
+        "merchants": "Allegiant",
+        "note": "Air, hotel, car rental, attractions and onboard purchases where Allegiant is the merchant of record."
+      },
+      {
+        "category": "dining",
+        "rate": 2,
+        "channel": "any",
+        "note": "Restaurants, caterers and bars; fast food is excluded."
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "id": "priority-boarding",
+      "name": "Priority boarding + free drink",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "notes": "Priority check-in, priority boarding and one free beverage on Allegiant flights; show the card. Drinks may not be available on short flights."
+    },
+    {
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "id": "bogo-airfare",
+      "name": "Buy one, get one airfare",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "travel",
+      "notes": "One round-trip companion airfare free per itinerary, any number of times, when the primary cardholder buys flights with the card plus 4+ hotel nights or a 7+ day car rental through Allegiant Member Services by phone. Not valid with points."
+    }
+  ]
 }

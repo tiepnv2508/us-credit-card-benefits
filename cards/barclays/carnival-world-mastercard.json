@@ -9,22 +9,70 @@
   "annualFee": 0,
   "afWaivedFirstYear": false,
   "discontinued": false,
-  "url": "https://cards.barclaycardus.com/banking/cards/carnival-rewards-mastercard/",
+  "url": "https://www.carnival.com/carnival-rewards/carnival-rewards-mastercard",
   "imageUrl": "https://cards.barclaycardus.com/content/dam/bcuspublic/credit-card/carnival/card-art/SMC_LP_Card_Carnival_447x281.png",
   "signupBonus": {
-    "amount": 20000,
+    "amount": 30000,
     "spend": 1000,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01",
+    "details": "Offer on Carnival's card page; Barclays' own card listing shows 20,000 points for the same spend."
   },
   "legacyIds": [
     "eddb365c3098a64170b9e4fb322b2a05"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://cards.barclaycardus.com/banking/cards/carnival-rewards-mastercard/",
     "https://cards.barclaycardus.com/banking/about-us/newsroom/carnival-cruise-line-and-barclays-launch-new-carnival-rewards-mastercard-to-accelerate-travel-experience-through-everyday-purchase-power/",
-    "https://www.carnival.com/carnival-rewards/carnival-rewards-mastercard"
+    "https://www.carnival.com/carnival-rewards/carnival-rewards-mastercard",
+    "https://www.barclaycardus.com/applycontent/TnCs.jsp?tc49183"
   ],
-  "benefits": []
+  "earn": {
+    "unit": "points",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "notes": "Bonus rates may not apply via mobile/wireless card readers, digital wallets, marketplaces or third-party payment accounts. Also earns 1 Status Qualifying Star per $1.",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 3,
+        "channel": "direct",
+        "merchants": "Carnival Cruise Line",
+        "note": "Items billed directly by Carnival Cruise Line; membership in Carnival Rewards can add up to 3 more points."
+      },
+      {
+        "category": "dining",
+        "rate": 2,
+        "channel": "any",
+        "note": "Restaurants and fast food."
+      },
+      {
+        "category": "groceries",
+        "rate": 2,
+        "channel": "any",
+        "note": "Excludes Target and Walmart; warehouse clubs, drugstores and discount stores generally don't qualify."
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "id": "anniversary-points",
+      "name": "2,500 anniversary points",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "bonus",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "unlockSpend": {
+        "amount": 2000,
+        "window": "anniversary"
+      },
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "2,500 Carnival Rewards points at each account anniversary after $2,000 in purchases in the cardmembership year."
+    }
+  ]
 }

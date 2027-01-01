@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "fnbo-greenselect",
+  "name": "GreenSelect",
+  "issuer": "FNBO",
+  "network": "visa",
+  "isBusiness": false,
+  "currency": "USD",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.fnbo.com/personal-banking/credit-cards/greenselect",
+  "notes": "Low-rate card with no rewards program on its page.",
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://www.fnbo.com/personal-banking/credit-cards/greenselect",
+    "https://www.fnbo.com/personal-banking/credit-cards"
+  ],
+  "benefits": []
+}

@@ -14,10 +14,52 @@
   "legacyIds": [
     "8de694e89b9c26c9f72fc7450c66665b"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.usbank.com/credit-cards.html",
-    "https://www.usbank.com/credit-cards/shopper-cash-rewards-visa-signature-credit-card.html"
+    "https://www.usbank.com/credit-cards/shopper-cash-rewards-visa-signature-credit-card.html",
+    "https://rewards.usbank.com/benefits/card/ShopperCashBenefits"
   ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 1.5,
+    "lastVerified": "2027-01-01",
+    "rates": [
+      {
+        "category": "hotels",
+        "rate": 5.5,
+        "channel": "issuer_portal",
+        "note": "Prepaid, booked in the U.S. Bank Travel Center."
+      },
+      {
+        "category": "car_rental",
+        "rate": 5.5,
+        "channel": "issuer_portal",
+        "note": "Prepaid, booked in the U.S. Bank Travel Center."
+      },
+      {
+        "category": "chosen_category",
+        "rate": 6,
+        "channel": "any",
+        "merchants": "Two retailers you choose each quarter",
+        "cap": {
+          "amount": 1500,
+          "period": "quarter"
+        },
+        "note": "Cap combined across both retailers; 1.5% after the cap or if you do not enroll for the quarter."
+      },
+      {
+        "category": "chosen_category",
+        "rate": 3,
+        "channel": "any",
+        "merchants": "One everyday category you choose each quarter",
+        "cap": {
+          "amount": 1500,
+          "period": "quarter"
+        },
+        "note": "1.5% after the cap or if you do not enroll for the quarter."
+      }
+    ]
+  },
   "benefits": []
 }

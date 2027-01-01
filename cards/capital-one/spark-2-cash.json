@@ -3,33 +3,42 @@
   "id": "capitalone-spark-2-cash",
   "name": "Spark 2% Cash",
   "issuer": "CAPITAL_ONE",
-  "network": null,
+  "network": "mastercard",
   "isBusiness": true,
   "currency": "USD",
   "annualFee": 95,
   "afWaivedFirstYear": true,
   "discontinued": false,
   "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash/",
-  "lastVerified": "2026-12-01",
+  "imageUrl": "https://ecm.capitalone.com/WCM/card/products/image-optimization/spark-2-card-art.png",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://www.capitalone.com/small-business/credit-cards/spark-cash/"
+    "https://www.capitalone.com/small-business/credit-cards/spark-cash/",
+    "https://disclosures.capitalone.com/disclosure.43721.en-US.html"
   ],
   "earn": {
     "unit": "cashback_percent",
     "baseRate": 2,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "hotels",
         "rate": 5,
         "channel": "issuer_portal",
-        "note": "Also vacation rentals (page FAQ). Capital One Business Travel only."
+        "note": "Also vacation rentals. Capital One Business Travel only."
       },
       {
         "category": "car_rental",
         "rate": 5,
         "channel": "issuer_portal",
         "note": "Capital One Business Travel only."
+      },
+      {
+        "category": "entertainment",
+        "rate": 5,
+        "channel": "issuer_portal",
+        "merchants": "Capital One Entertainment purchases only",
+        "note": "Tickets bought on the Capital One Entertainment platform only; cardholder-exclusive pre-sale tickets and Capital One Hall/Arena ticketing excluded."
       }
     ]
   },
@@ -38,6 +47,6 @@
     "amount": 1000,
     "spend": 10000,
     "days": 90,
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   }
 }

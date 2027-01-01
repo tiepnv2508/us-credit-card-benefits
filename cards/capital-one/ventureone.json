@@ -3,7 +3,7 @@
   "id": "capitalone-ventureone",
   "name": "VentureOne",
   "issuer": "CAPITAL_ONE",
-  "network": "visa",
+  "network": "mastercard",
   "isBusiness": false,
   "currency": "CAPITAL_ONE",
   "annualFee": 0,
@@ -15,25 +15,25 @@
     "amount": 20000,
     "spend": 500,
     "days": 90,
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "d0298263cc453d34160558a93fd1bcb2"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.capitalone.com/credit-cards/ventureone/"
   ],
   "earn": {
     "unit": "miles",
     "baseRate": 1.25,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "hotels",
         "rate": 5,
         "channel": "issuer_portal",
-        "note": "Also vacation rentals. Capital One Travel only."
+        "note": "Also vacation rentals and activities. Capital One Travel only."
       },
       {
         "category": "car_rental",

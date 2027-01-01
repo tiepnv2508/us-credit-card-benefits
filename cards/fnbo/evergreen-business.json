@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "fnbo-evergreen-business",
+  "name": "Evergreen Business Edition",
+  "issuer": "FNBO",
+  "network": "mastercard",
+  "isBusiness": true,
+  "currency": "USD",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.fnbo.com/small-business/credit-cards/evergreen",
+  "signupBonus": {
+    "amount": 200,
+    "spend": 3000,
+    "days": 90,
+    "details": "20,000 points, worth $200. Within the first 3 billing cycles.",
+    "asOf": "2027-01-01"
+  },
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://www.fnbo.com/small-business/credit-cards/evergreen",
+    "https://www.firstbankcard.com/lynx/#/soct/NRS4F6ZNB8KDW"
+  ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 2,
+    "lastVerified": "2027-01-01",
+    "notes": "Earned as 2 points per $1, equal to 2% back.",
+    "rates": []
+  },
+  "benefits": [
+    {
+      "id": "annual-bonus-points",
+      "name": "10,000 annual bonus points",
+      "type": "perk",
+      "value": 100,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "bonus",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "unlockSpend": {
+        "amount": 10000,
+        "window": "anniversary"
+      },
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "10,000 points (worth $100 at the card's 1 cent per point) each account year in which net purchases reach $10,000. Allow up to 8 weeks after the year ends."
+    }
+  ]
+}

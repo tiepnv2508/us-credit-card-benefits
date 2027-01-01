@@ -7,7 +7,7 @@
   "isBusiness": false,
   "currency": "WYNDHAM",
   "annualFee": 95,
-  "afWaivedFirstYear": false,
+  "afWaivedFirstYear": true,
   "discontinued": false,
   "url": "https://www.wyndhamrewardscreditcard.com/#earnerplus",
   "imageUrl": "https://cards.barclaycardus.com/content/dam/bcuspublic/card-plastic/card-front/WYF-Earner-Plus_VS_noBleed_230x157.png",
@@ -16,22 +16,22 @@
     "spend": 1000,
     "days": 90,
     "details": "Plus 45,000 more points after spending $500 at Hotels by Wyndham in the first 180 days.",
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "b910f422064772c65840288c632cf900"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-plus-card/",
     "https://www.wyndhamrewardscreditcard.com/",
-    "https://www.doctorofcredit.com/barclays-refreshes-wyndham-personal-business-cards-increased-fees-added-credits-changed-points-earning/",
-    "https://www.barclaycardus.com/applycontent/TnCs.jsp?tc49153"
+    "https://www.barclaycardus.com/applycontent/TnCs.jsp?tc49153",
+    "https://www.wyndhamrewardscreditcard.com/earner-plus/"
   ],
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-11-11",
+    "lastVerified": "2027-01-01",
     "notes": "Bonus rates may not apply via mobile/wireless card readers, mobile or digital wallets, marketplaces/resellers or third-party payment accounts. Timeshare down payments earn nothing.",
     "rates": [
       {
@@ -133,6 +133,65 @@
       ],
       "matchVerified": false,
       "notes": "Up to $25 back every six months ($50 per calendar year) on eligible meal delivery purchases. Added in the June 2026 refresh; legacy cardholders who kept the $75 fee may not have it. Exact eligible merchants not published."
+    },
+    {
+      "id": "wyndham-status",
+      "name": "Wyndham Rewards Diamond / Platinum",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "hotel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Wyndham Rewards Diamond level for the first 12 months, then Platinum while the card is open (primary cardmember)."
+    },
+    {
+      "id": "national-executive-status",
+      "name": "National Emerald Club Executive",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": true,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Complimentary National Emerald Club Executive status; see the Barclays account for how to link it."
+    },
+    {
+      "id": "free-night-discount",
+      "name": "10% fewer points for free nights",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "hotel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Free nights cost 10% fewer Wyndham Rewards points. Cardmembers also get a booking discount (Wyndham Rewards Rate) at participating hotels."
+    },
+    {
+      "id": "stay-5-nights-points",
+      "name": "15,000 points after 5 nights",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "hotel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "15,000 Wyndham Rewards points after 5 qualified nights (consecutive or not) booked and paid with the card at participating Hotels by Wyndham; once per calendar year."
     }
   ]
 }

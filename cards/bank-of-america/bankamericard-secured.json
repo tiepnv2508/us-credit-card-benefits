@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "boa-bankamericard-secured",
+  "name": "BankAmericard Secured",
+  "issuer": "BANK_OF_AMERICA",
+  "network": "mastercard",
+  "isBusiness": false,
+  "currency": "USD",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.bankofamerica.com/credit-cards/products/secured-credit-card/",
+  "notes": "Secured card: $200 minimum security deposit (maximum $5,000).",
+  "imageUrl": "https://www.bankofamerica.com/content/images/ContextualSiteGraphics/CreditCardArt/en_US/Approved_PCM/8cae_nrwcm_mc_250x158.png",
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://www.bankofamerica.com/credit-cards/products/secured-credit-card/",
+    "https://www.bankofamerica.com/credit-cards/terms-and-conditions/?campaignid=4079410&productoffercode=SP&locale=en_US",
+    "https://www.bankofamerica.com/credit-cards/"
+  ],
+  "benefits": []
+}

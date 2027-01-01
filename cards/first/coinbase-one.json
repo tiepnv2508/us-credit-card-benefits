@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "first-coinbase-one",
+  "name": "Coinbase One",
+  "issuer": "FIRST",
+  "network": "amex",
+  "isBusiness": false,
+  "currency": "USD",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.coinbase.com/creditcard",
+  "notes": "No card fee, but it needs an active paid Coinbase One membership (from $49.99 a year for the annual Basic plan).",
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://www.coinbase.com/creditcard",
+    "https://coinbase.com/legal/creditcard/rewards",
+    "https://legal.cardless.com/cardholder_agreement/coinbase/cardholder_agreement.pdf"
+  ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 2,
+    "lastVerified": "2027-01-01",
+    "notes": "Lowest tier. Assets held on Coinbase raise the base rate: 2.5% from $10,000, 3% from $50,000, 4% from $200,000, on the first $10,000 of purchases per calendar month, then 2%. Rewards are paid in Bitcoin by default, or other crypto, stock or cash.",
+    "rates": [
+      {
+        "category": "travel",
+        "rate": 5,
+        "channel": "issuer_portal",
+        "note": "Flights, hotels and cars booked through Coinbase One Card Travel; outside the monthly cap."
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "id": "travel-portal-credit",
+      "name": "Travel portal credit (paid tiers)",
+      "type": "perk",
+      "value": null,
+      "frequency": "semiannual",
+      "alignment": "calendar",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Statement credit on Coinbase One Card Travel portal bookings, January-June and July-December: up to $50 each with Coinbase One Preferred, up to $300 each with Premium, nothing with Basic. Unused credit does not roll over."
+    }
+  ]
+}

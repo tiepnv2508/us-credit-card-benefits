@@ -10,19 +10,73 @@
   "afWaivedFirstYear": false,
   "discontinued": false,
   "url": "https://qatarairways.cardless.com/compare",
+  "notes": "Comes with Privilege Club Silver status (oneworld Ruby) for the first card year only; after that you renew it under the program's own rules.",
   "legacyIds": [
     "684de802ca5bf73c791a752537da84c5"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://qatarairways.cardless.com/compare"
+    "https://qatarairways.cardless.com/compare",
+    "https://legal.cardless.com/offer_terms/qatar_signature/qatar_signature_offer_terms.pdf",
+    "https://legal.cardless.com/schumer/premium-99-qatar/rates_and_fees.pdf"
   ],
-  "benefits": [],
+  "earn": {
+    "unit": "points",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "notes": "Also earns 2 Qpoints per 2,000 Avios earned on purchases.",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 4,
+        "channel": "direct",
+        "merchants": "Qatar Airways",
+        "note": "Charged directly with Qatar Airways. Some on-board purchases, gift cards, vacation packages and Avios purchases may earn 1X."
+      },
+      {
+        "category": "dining",
+        "rate": 2,
+        "channel": "any",
+        "note": "Excludes third-party delivery services, bars, nightclubs, coffee shops and restaurants inside hotels or other venues."
+      },
+      {
+        "category": "rent",
+        "rate": 3,
+        "channel": "issuer_portal",
+        "merchants": "Rent paid through Bilt",
+        "cap": {
+          "amount": 50000,
+          "period": "year"
+        },
+        "note": "Pay through the Bilt rent portal with a linked Bilt account; cap per calendar year, then 1X. Bilt may charge a fee. The issuer can end this at any time."
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "id": "booking-fee-waiver",
+      "name": "Award booking fee waiver",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "unlockSpend": {
+        "amount": 25000,
+        "window": "anniversary"
+      },
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Statement credit refunding the carrier-imposed booking fee on Qatar Airways-operated award flights paid with the card, unlimited for 12 months. The first time it unlocks at $15,000 in purchases within 12 months of account opening; after that it needs $25,000 in the preceding 12-month waiver period. You must be a passenger and the booking must be linked to your Privilege Club account; posts up to 90 days after the whole trip is flown."
+    }
+  ],
   "signupBonus": {
     "amount": 40000,
     "spend": 3000,
     "days": 90,
     "details": "20,000 Avios after the first transaction, then 20,000 after spending $3,000 in the first 90 days.",
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   }
 }

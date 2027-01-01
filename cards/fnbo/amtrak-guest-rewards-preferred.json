@@ -15,17 +15,53 @@
     "amount": 25000,
     "spend": 1500,
     "days": 90,
-    "details": "Within the first 3 billing cycles. Plus 5,000 points for adding an authorized user. Apply by 1/5/27.",
-    "asOf": "2026-11-14"
+    "details": "Within the first 3 billing cycles. Plus 5,000 points for adding an authorized user.",
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "4a2f48392c94bc6b0ef9b6d30153bddc"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.amtrak.com/Apply",
-    "https://upgradedpoints.com/credit-cards/reviews/amtrak-guest-rewards-preferred-mastercard/"
+    "https://upgradedpoints.com/credit-cards/reviews/amtrak-guest-rewards-preferred-mastercard/",
+    "https://www.firstbankcard.com/lynx/#/soct/PTXXS1V3XLPXN"
   ],
+  "earn": {
+    "unit": "points",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 3,
+        "channel": "any",
+        "merchants": "Amtrak",
+        "note": "Includes onboard purchases and Amtrak Vacations."
+      },
+      {
+        "category": "travel",
+        "rate": 2,
+        "channel": "any",
+        "note": "Airlines, hotels, car rentals, cruises, rail, tolls, parking and travel agencies, by merchant code."
+      },
+      {
+        "category": "dining",
+        "rate": 2,
+        "channel": "any"
+      },
+      {
+        "category": "transit",
+        "rate": 2,
+        "channel": "any"
+      },
+      {
+        "category": "rideshare",
+        "rate": 2,
+        "channel": "any"
+      }
+    ]
+  },
   "benefits": [
     {
       "id": "companion-coupon",
@@ -68,6 +104,54 @@
       "matchKeywords": [],
       "matchVerified": false,
       "notes": "One Amtrak station lounge pass each year."
+    },
+    {
+      "id": "onboard-food-rebate",
+      "name": "20% back on onboard food & drinks",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "20% rebate as a statement credit on Amtrak food and beverage purchases charged to the card. Allow up to 8 weeks."
+    },
+    {
+      "id": "points-rebate",
+      "name": "5% points rebate on Amtrak travel",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "5% of your points back when you redeem points for Amtrak travel."
+    },
+    {
+      "id": "tier-qualifying-points",
+      "name": "Tier Qualifying Points from spend",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "bonus",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "unlockSpend": {
+        "amount": 5000,
+        "window": "calendar"
+      },
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "1,000 Tier Qualifying Points (TQPs) toward Amtrak Guest Rewards elite status for every $5,000 in purchases; repeatable. TQPs count toward status by calendar year."
     }
   ]
 }

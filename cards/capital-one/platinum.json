@@ -3,14 +3,15 @@
   "id": "capitalone-platinum",
   "name": "Platinum",
   "issuer": "CAPITAL_ONE",
-  "network": null,
+  "network": "mastercard",
   "isBusiness": false,
   "currency": "USD",
   "annualFee": 0,
   "afWaivedFirstYear": false,
   "discontinued": false,
   "url": "https://www.capitalone.com/credit-cards/platinum/",
-  "lastVerified": "2026-12-01",
+  "imageUrl": "https://ecm.capitalone.com/WCM/card/products/plat_cardart_prim_323x203.png",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.capitalone.com/credit-cards/platinum/"
   ],

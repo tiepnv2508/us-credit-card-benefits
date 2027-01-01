@@ -7,7 +7,7 @@
   "isBusiness": false,
   "currency": "FRONTIER",
   "annualFee": 99,
-  "afWaivedFirstYear": true,
+  "afWaivedFirstYear": false,
   "discontinued": false,
   "url": "https://cards.barclaycardus.com/banking/cards/frontier-airlines-world-mastercard/",
   "imageUrl": "https://cards.barclaycardus.com/content/dam/bcuspublic/adobe-dam/frontier/FTF_card_rRGB_Fee_MC_NoBleed_padding.png",
@@ -15,16 +15,39 @@
     "amount": 50000,
     "spend": 500,
     "days": 90,
-    "details": "Also requires paying the annual fee in full within the first 90 days. Plus 10,000 miles when an authorized user is added and makes a purchase in the first 90 days.",
-    "asOf": "2026-11-14"
+    "details": "Also requires paying the annual fee in full within the first 90 days. Plus a 12-month Discount Den membership for meeting the same requirements.",
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "e33d8701c8e81d5befe82ec5ed5cda23"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
-    "https://cards.barclaycardus.com/banking/cards/frontier-airlines-world-mastercard/"
+    "https://cards.barclaycardus.com/banking/cards/frontier-airlines-world-mastercard/",
+    "https://cards.barclaycardus.com/banking/credit-card/frontier/co_brand_partner_site/prequal/3df40f0d-c215-4347-a77b-1a8f6b74d5d7/",
+    "https://www.barclaycardus.com/applycontent/TnCs.jsp?tc47690"
   ],
+  "earn": {
+    "unit": "miles",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "notes": "Bonus rates may not apply via mobile/wireless card readers, mobile or digital wallets, marketplaces/resellers or third-party payment accounts. Also earns 1 Elite Status Point per $1.",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 5,
+        "channel": "direct",
+        "merchants": "Frontier Airlines",
+        "note": "Excludes car rentals, hotels, Frontier vacation packages and duty free."
+      },
+      {
+        "category": "dining",
+        "rate": 3,
+        "channel": "any",
+        "note": "Restaurants, bars and fast food."
+      }
+    ]
+  },
   "benefits": [
     {
       "id": "flight-voucher",
@@ -43,6 +66,51 @@
       "matchKeywords": [],
       "matchVerified": false,
       "notes": "$100 Frontier flight voucher each account anniversary after spending $2,500+ in the cardmember year. Voucher excludes taxes/fees and is valid 180 days."
+    },
+    {
+      "id": "free-checked-bags",
+      "name": "Two free checked bags",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Two free checked bags for the primary cardmember on Frontier-operated flights; ticket bought with the card directly from Frontier and FRONTIER Miles number on the reservation."
+    },
+    {
+      "id": "priority-boarding",
+      "name": "Zone 2 priority boarding",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Zone 2 boarding on Frontier flights for the primary cardmember; FRONTIER Miles number on the reservation."
+    },
+    {
+      "id": "award-fee-waiver",
+      "name": "Award redemption fee waiver",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Frontier award redemption fees waived for the primary cardmember; taxes and fees must be paid with the card."
     }
   ]
 }

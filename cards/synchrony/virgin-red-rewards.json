@@ -15,18 +15,55 @@
     "amount": 60000,
     "spend": 4000,
     "days": 90,
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "06b77b791c904e42695dd12747e89cd8"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://upgradedpoints.com/credit-cards/reviews/virgin-red-rewards-world-elite-mastercard/",
     "https://www.bankrate.com/credit-cards/reviews/virgin-red-rewards-mastercard",
     "https://www.virgin.com/en-us/virgin-red/rewards-credit-card",
-    "https://virginredrewardscard.syf.com/benefitsdetails"
+    "https://virginredrewardscard.syf.com/benefitsdetails",
+    "https://apply.syf.com/cs/groups/public/documents/et_statusdoc/e074600.html"
   ],
+  "earn": {
+    "unit": "points",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 3,
+        "channel": "any",
+        "merchants": "Virgin Atlantic, Virgin Hotels, Virgin Voyages"
+      },
+      {
+        "category": "groceries",
+        "rate": 2,
+        "channel": "any",
+        "note": "Grocery purchases at superstores such as Walmart or Target may not qualify."
+      },
+      {
+        "category": "dining",
+        "rate": 2,
+        "channel": "any"
+      },
+      {
+        "category": "ev_charging",
+        "rate": 2,
+        "channel": "any",
+        "note": "Excludes parking lots, meters and garages."
+      },
+      {
+        "category": "streaming",
+        "rate": 2,
+        "channel": "any",
+        "note": "Selected services listed by the issuer, such as Netflix, Hulu, Disney+, Spotify and YouTube Premium."
+      }
+    ]
+  },
   "benefits": [
     {
       "inApp": false,
@@ -59,7 +96,7 @@
       "frequency": "annual",
       "alignment": "anniversary",
       "category": "travel",
-      "notes": "Choose one Virgin perk (Virgin Atlantic Flying Club companion/upgrade voucher, Virgin Hotels free night or priority suite upgrade, Virgin Voyages up to $300 bar tab or Blue Extras package) after $15,000 in purchases in a cardholder year, and a second after $30,000. Resets on each account-opening anniversary."
+      "notes": "Choose one Virgin perk (Virgin Atlantic Flying Club companion/upgrade voucher, Virgin Hotels free night or suite upgrade, Virgin Voyages bar tab or Blue Extras package) after $15,000 in purchases in a cardholder year, and a second after $30,000. The bar tab is $300 on cruises of 7+ nights, $150 on shorter ones. You have 12 months to choose. Resets on each account-opening anniversary."
     },
     {
       "inApp": false,
@@ -74,6 +111,20 @@
       "alignment": "anniversary",
       "category": "hotel",
       "notes": "Book 2 nights, get the third free at participating Virgin Hotels once per cardholder year."
+    },
+    {
+      "id": "tier-points",
+      "name": "Flying Club Tier Points from spend",
+      "type": "perk",
+      "value": null,
+      "frequency": "monthly",
+      "alignment": "anniversary",
+      "category": "bonus",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "25 Virgin Atlantic Tier Points when purchases reach $2,500 in a statement month, 50 at $5,000 (the monthly maximum). The threshold is monthly, so it is not tracked as yearly spend."
     }
   ]
 }

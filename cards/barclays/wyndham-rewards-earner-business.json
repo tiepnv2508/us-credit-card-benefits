@@ -9,23 +9,73 @@
   "annualFee": 149,
   "afWaivedFirstYear": false,
   "discontinued": false,
-  "url": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-business-card/",
+  "url": "https://www.wyndhamrewardscreditcard.com/earner-business-card/",
   "imageUrl": "https://cards.barclaycardus.com/content/dam/bcuspublic/card-plastic/card-front/BWY-Earner-Business-Card_VS_noBleed_230x157.png",
   "signupBonus": {
     "amount": 45000,
     "spend": 3000,
     "days": 90,
     "details": "Also requires paying the annual fee in full within the first 90 days.",
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "ba9027fba78b5ca88e4d9471aa9e31bd"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-business-card/",
-    "https://www.doctorofcredit.com/barclays-refreshes-wyndham-personal-business-cards-increased-fees-added-credits-changed-points-earning/"
+    "https://www.wyndhamrewardscreditcard.com/earner-business-card/",
+    "https://www.barclaycardus.com/applycontent/TnCs.jsp?tc48504"
   ],
+  "earn": {
+    "unit": "points",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "notes": "Bonus rates may not apply via mobile/wireless card readers, mobile or digital wallets, marketplaces/resellers or third-party payment accounts. Timeshare down payments earn nothing.",
+    "rates": [
+      {
+        "category": "brand",
+        "rate": 8,
+        "channel": "any",
+        "merchants": "Participating Hotels by Wyndham, incl. Wyndham Travel Bundles",
+        "note": "Folio purchases; direct booking not required. Excludes Echo Suites, WaterWalk unfurnished suites and non-participating hotels."
+      },
+      {
+        "category": "brand",
+        "rate": 5,
+        "channel": "any",
+        "merchants": "Wyndham Destinations resorts, timeshare maintenance fees and loan payments",
+        "note": "Club Wyndham, WorldMark, Margaritaville Vacation Club, Shell Vacations Club resorts not in the Trademark Collection."
+      },
+      {
+        "category": "gas",
+        "rate": 5,
+        "channel": "any",
+        "note": "Fuel dispensers and service stations."
+      },
+      {
+        "category": "ev_charging",
+        "rate": 5,
+        "channel": "any"
+      },
+      {
+        "category": "advertising",
+        "rate": 5,
+        "channel": "any",
+        "note": "Marketing and advertising, incl. digital ad platforms."
+      },
+      {
+        "category": "shipping",
+        "rate": 5,
+        "channel": "any"
+      },
+      {
+        "category": "office_supplies",
+        "rate": 5,
+        "channel": "any"
+      }
+    ]
+  },
   "benefits": [
     {
       "id": "anniversary-points",
@@ -59,6 +109,65 @@
       ],
       "matchVerified": false,
       "notes": "Single $65 statement credit once $65+ is spent per calendar year on wholesale club membership or renewal fees (by merchant category code). Added in the June 2026 refresh with the $149 fee; legacy $95 cardholders may not have it."
+    },
+    {
+      "id": "accounting-software-credit",
+      "name": "Accounting software credit",
+      "type": "perk",
+      "value": 50,
+      "frequency": "annual",
+      "alignment": "calendar",
+      "category": "shopping",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Up to $50 in statement credits per calendar year on accounting software purchases (by merchant category code)."
+    },
+    {
+      "id": "diamond-status",
+      "name": "Wyndham Rewards Diamond",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "hotel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Complimentary Wyndham Rewards Diamond level for the primary cardmember while the card is open."
+    },
+    {
+      "id": "national-executive-status",
+      "name": "National Emerald Club Executive",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "travel",
+      "inApp": false,
+      "enrollmentRequired": true,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Complimentary National Emerald Club Executive status; see the Barclays account for how to link it."
+    },
+    {
+      "id": "free-night-discount",
+      "name": "20% fewer points for free nights",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "hotel",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Free nights cost 20% fewer Wyndham Rewards points. Cardmembers also get a booking discount (Wyndham Rewards Rate) at participating hotels."
     }
   ]
 }

@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "fnbo-business-edition-secured",
+  "name": "Business Edition Secured",
+  "issuer": "FNBO",
+  "network": "mastercard",
+  "isBusiness": true,
+  "currency": "USD",
+  "annualFee": 39,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.fnbo.com/small-business/credit-cards/secured-business-edition",
+  "notes": "Secured card: needs a deposit of $2,000 to $10,000, which earns interest. No rewards program on its page.",
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://www.fnbo.com/small-business/credit-cards/secured-business-edition",
+    "https://www.firstbankcard.com/lynx/#/soct/SJG9GBGFH4PZ7"
+  ],
+  "benefits": []
+}

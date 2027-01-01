@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "barclays-gap-encore",
+  "name": "Gap Encore",
+  "issuer": "BARCLAYS",
+  "network": "mastercard",
+  "isBusiness": false,
+  "currency": "GAP",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://cards.barclaycardus.com/banking/credit-card/gap/combo-app/gap-dual-card-combo-app/",
+  "notes": "Applicants not approved for the Mastercard are considered for a store-only Encore Credit Card. New cardmembers get a first-purchase discount instead of a points bonus.",
+  "imageUrl": "https://cards.barclaycardus.com/content/dam/bcuspublic/card-plastic/card-front/GP_Encore_CD_Flat_Card_Art_230x157.png",
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://cards.barclaycardus.com/banking/credit-card/gap/combo-app/gap-dual-card-combo-app/",
+    "https://cards.barclaycardus.com/banking/cards/",
+    "https://www.barclaycardus.com/applycontent/TnCs.jsp?tc47922"
+  ],
+  "benefits": [
+    {
+      "id": "free-shipping",
+      "name": "Free shipping on $35+ orders",
+      "type": "perk",
+      "value": null,
+      "frequency": "annual",
+      "alignment": "anniversary",
+      "category": "shopping",
+      "inApp": false,
+      "enrollmentRequired": false,
+      "autoApplied": true,
+      "matchKeywords": [],
+      "matchVerified": false,
+      "notes": "Free standard shipping on online orders of $35 or more paid with the card; sign in to the online account. The fine print ties this to the All-Access membership tier."
+    }
+  ]
+}

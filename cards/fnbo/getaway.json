@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "fnbo-getaway",
+  "name": "Getaway",
+  "issuer": "FNBO",
+  "network": "mastercard",
+  "isBusiness": false,
+  "currency": "USD",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.fnbo.com/personal-banking/credit-cards/getaway",
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://www.fnbo.com/personal-banking/credit-cards/getaway",
+    "https://www.fnbo.com/personal-banking/credit-cards",
+    "https://www.firstbankcard.com/lynx/#/soct/Y3WJZY42RTGMC"
+  ],
+  "earn": {
+    "unit": "cashback_percent",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "notes": "Earned as 3 points or 1 point per $1, equal to 3% or 1% back.",
+    "rates": [
+      {
+        "category": "travel",
+        "rate": 3,
+        "channel": "any",
+        "note": "Airlines, hotels, car rentals, cruises, rail, buses, taxis, commuter transit, tolls, travel agencies and amusement parks, by merchant code."
+      },
+      {
+        "category": "dining",
+        "rate": 3,
+        "channel": "any"
+      },
+      {
+        "category": "gas",
+        "rate": 3,
+        "channel": "any"
+      }
+    ]
+  },
+  "benefits": []
+}

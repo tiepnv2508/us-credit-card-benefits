@@ -15,22 +15,21 @@
     "amount": 60000,
     "spend": 3000,
     "days": 90,
-    "asOf": "2026-12-01",
+    "asOf": "2027-01-01",
     "details": "Plus up to 20,000 more bonus points: 50% more (1.5X) on purchases that normally earn 1X in the first 2 months (never held an Aeroplan card)."
   },
   "legacyIds": [
     "7662e34a89a906b869b93bb12a2e1b3b"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://creditcards.chase.com/travel-credit-cards/aircanada/aeroplan",
-    "https://upgradedpoints.com/news/refreshed-chase-aeroplan-card-2026/",
     "https://www.instacart.com/p/chase-cobrands"
   ],
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "brand",

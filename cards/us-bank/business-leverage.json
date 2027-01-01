@@ -14,10 +14,37 @@
   "legacyIds": [
     "4899141df2aa46191c192c6f216b74cf"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.usbank.com/business-banking/business-credit-cards.html",
-    "https://www.usbank.com/business-banking/business-credit-cards/business-leverage-rewards-credit-card.html"
+    "https://www.usbank.com/business-banking/business-credit-cards/business-leverage-rewards-credit-card.html",
+    "https://rewards.usbank.com/benefits/card/BizLeverageBenefits"
   ],
+  "earn": {
+    "unit": "points",
+    "baseRate": 1,
+    "lastVerified": "2027-01-01",
+    "rates": [
+      {
+        "category": "hotels",
+        "rate": 5,
+        "channel": "issuer_portal",
+        "note": "Prepaid, booked in the U.S. Bank Travel Center."
+      },
+      {
+        "category": "car_rental",
+        "rate": 5,
+        "channel": "issuer_portal",
+        "note": "Prepaid, booked in the U.S. Bank Travel Center."
+      },
+      {
+        "category": "other",
+        "rate": 2,
+        "channel": "any",
+        "merchants": "Your top two spending categories each month, applied automatically",
+        "note": "Gas, EV charging and grocery purchases at wholesale clubs and discount stores/supercenters are excluded."
+      }
+    ]
+  },
   "benefits": []
 }

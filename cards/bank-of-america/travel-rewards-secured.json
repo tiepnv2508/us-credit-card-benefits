@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schema/card.schema.json",
+  "id": "boa-travel-rewards-secured",
+  "name": "Travel Rewards Secured",
+  "issuer": "BANK_OF_AMERICA",
+  "network": "visa",
+  "isBusiness": false,
+  "currency": "BANK_OF_AMERICA",
+  "annualFee": 0,
+  "afWaivedFirstYear": false,
+  "discontinued": false,
+  "url": "https://www.bankofamerica.com/credit-cards/products/travel-rewards-secured-credit-card/",
+  "notes": "Secured card: $200 minimum security deposit (maximum $5,000).",
+  "imageUrl": "https://www.bankofamerica.com/content/images/ContextualSiteGraphics/CreditCardArt/en_US/Approved_PCM/8blm_trvcm_v_250x158.png",
+  "lastVerified": "2027-01-01",
+  "sources": [
+    "https://www.bankofamerica.com/credit-cards/products/travel-rewards-secured-credit-card/",
+    "https://www.bankofamerica.com/credit-cards/terms-and-conditions/?campaignid=4079337&productoffercode=5S&locale=en_US",
+    "https://www.bankofamerica.com/credit-cards/"
+  ],
+  "earn": {
+    "unit": "points",
+    "baseRate": 1.5,
+    "lastVerified": "2027-01-01",
+    "notes": "BofA Rewards members earn 10%–75% more points on every purchase (relationship bonus by tier); base rates shown.",
+    "rates": [
+      {
+        "category": "travel",
+        "rate": 3,
+        "channel": "issuer_portal",
+        "note": "Booked through the Bank of America Travel Center; no limit."
+      }
+    ]
+  },
+  "benefits": []
+}

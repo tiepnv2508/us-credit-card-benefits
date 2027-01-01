@@ -15,20 +15,20 @@
     "amount": 750,
     "spend": 6000,
     "days": 180,
-    "asOf": "2026-11-14"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "a9fe40efecc22039a980c039bb6841be"
   ],
-  "lastVerified": "2026-10-20",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://www.usbank.com/business-banking/business-credit-cards/business-triple-cash-back-credit-card.html",
-    "https://www.nerdwallet.com/business/credit-cards/reviews/us-bank-business-triple-cash-rewards-world-elite"
+    "https://rewards.usbank.com/benefits/card/BizTripleCashVBenefits"
   ],
   "earn": {
     "unit": "cashback_percent",
     "baseRate": 1,
-    "lastVerified": "2026-11-11",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "gas",

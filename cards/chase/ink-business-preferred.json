@@ -15,20 +15,20 @@
     "amount": 100000,
     "spend": 8000,
     "days": 90,
-    "asOf": "2026-12-01"
+    "asOf": "2027-01-01"
   },
   "legacyIds": [
     "c80cdb77c3eda940e2a36abb4f943c69"
   ],
-  "lastVerified": "2026-12-01",
+  "lastVerified": "2027-01-01",
   "sources": [
     "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
-    "https://www.doctorofcredit.com/chase-doordash-partnership-details-free-dashpass-10-grocery-5-restaurant-credits/"
+    "https://help.doordash.com/consumers/s/article/Chase-Partnership?language=en_US"
   ],
   "earn": {
     "unit": "points",
     "baseRate": 1,
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2027-01-01",
     "rates": [
       {
         "category": "travel",
